@@ -1,5 +1,3 @@
-# Open NEST Developer Video Conference 13 June 2016
-
 1. Welcome
 
 2. Brief presentation of participants
