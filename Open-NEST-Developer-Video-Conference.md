@@ -1,5 +1,5 @@
-* [Monday 13 June 2016, 11.30-12.30 CEST](Open-NEST-Developer-2016-06-13)
-* [Monday 27 June 2016, 11.30-12.30 CEST](Open-NEST-Developer-2016-06-27)
+* [Monday 13 June 2016, 11.30-12.30 CEST](Open-NEST-Developer-13-June-2016)
+* [Monday 27 June 2016, 11.30-12.30 CEST](Open-NEST-Developer-27-June-2016)
 
 ### Template Agenda
 
