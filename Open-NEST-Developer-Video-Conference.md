@@ -1,12 +1,7 @@
-* [Monday 13 June 2016, 11.30-12.30 CEST](Open-NEST-Developer-13-June-2016)
-* [Monday 27 June 2016, 11.30-12.30 CEST](Open-NEST-Developer-27-June-2016)
-* [Monday 11 July 2016, 11.30-12.30 CEST](Open-NEST-Developer-11-July-2016)
-* [Monday 25 July 2016, 11.30-12.30 CEST](Open-NEST-Developer-25-July-2016)
+* [Monday 13 June 2016, 11.30-12.30 CEST](2016-06-13-Open-NEST-Developer-Video-Conference)
+* [Monday 27 June 2016, 11.30-12.30 CEST](2016-06-27-Open-NEST-Developer-Video-Conference)
+* [Monday 11 July 2016, 11.30-12.30 CEST](2016-07-11-Open-NEST-Developer-Video-Conference)
+* [Monday 25 July 2016, 11.30-12.30 CEST](2016-07-25-Open-NEST-Developer-Video-Conference)
 * next will be: [Monday 8 August 2016, 11.30-12.30 CEST](2016-08-08-Open-NEST-Developer-Video-Conference)
 
-### Template Agenda
-
-1. Welcome
-3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
-4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
-5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+* [template agenda](template-vc-meeting-agenda)
