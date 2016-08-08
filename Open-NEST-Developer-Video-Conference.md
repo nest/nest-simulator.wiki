@@ -2,8 +2,8 @@
 * [Monday 27 June 2016, 11.30-12.30 CEST](2016-06-27-Open-NEST-Developer-Video-Conference)
 * [Monday 11 July 2016, 11.30-12.30 CEST](2016-07-11-Open-NEST-Developer-Video-Conference)
 * [Monday 25 July 2016, 11.30-12.30 CEST](2016-07-25-Open-NEST-Developer-Video-Conference)
-* next will be: [Monday 8 August 2016, 11.30-12.30 CEST](2016-08-08-Open-NEST-Developer-Video-Conference)
-* [Monday 22 August 2016, 11.30-12.30 CEST](2016-08-22-Open-NEST-Developer-Video-Conference)
+* [Monday 8 August 2016, 11.30-12.30 CEST](2016-08-08-Open-NEST-Developer-Video-Conference)
+* next will be: [Monday 22 August 2016, 11.30-12.30 CEST](2016-08-22-Open-NEST-Developer-Video-Conference)
 
 ***
 
