@@ -1,3 +1,6 @@
+[previous](https://github.com/nest/nest-simulator/wiki/2016-08-08-Open-NEST-Developer-Video-Conference) |
+[list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
+[next](https://github.com/nest/nest-simulator/wiki/2016-09-05-Open-NEST-Developer-Video-Conference)
 
 1. Welcome
 2. NEST User Workshop, Karlsruhe, Germany, 3/4 November 2016
