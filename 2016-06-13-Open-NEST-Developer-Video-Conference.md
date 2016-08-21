@@ -1,3 +1,7 @@
+[previous](https://github.com/nest/nest-simulator/wiki/2016-05-30-Open-NEST-Developer-Video-Conference) |
+[list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
+[next](https://github.com/nest/nest-simulator/wiki/2016-06-27-Open-NEST-Developer-Video-Conference)
+
 1. Welcome
 
 2. Brief presentation of participants
