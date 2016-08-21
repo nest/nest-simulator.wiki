@@ -4,6 +4,7 @@
 * [Monday 25 July 2016, 11.30-12.30 CEST](2016-07-25-Open-NEST-Developer-Video-Conference)
 * [Monday 8 August 2016, 11.30-12.30 CEST](2016-08-08-Open-NEST-Developer-Video-Conference)
 * next will be: [Monday 22 August 2016, 11.30-12.30 CEST](2016-08-22-Open-NEST-Developer-Video-Conference)
+* [Monday 5 September 2016, 11.30-12.30 CEST](2016-09-05-Open-NEST-Developer-Video-Conference)
 
 ***
 
