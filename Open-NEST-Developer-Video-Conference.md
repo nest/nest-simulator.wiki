@@ -1,5 +1,6 @@
 ## 2016
 
+* *[Monday 3 October 2016, 11.30-12.30 CEST](2016-10-03-Open-NEST-Developer-Video-Conference)**
 * **[Monday 19 September 2016, 11.30-12.30 CEST](2016-09-19-Open-NEST-Developer-Video-Conference)**
 * [Monday 5 September 2016, 11.30-12.30 CEST](2016-09-05-Open-NEST-Developer-Video-Conference)
 * [Monday 22 August 2016, 11.30-12.30 CEST](2016-08-22-Open-NEST-Developer-Video-Conference)
