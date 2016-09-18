@@ -4,7 +4,7 @@
 
 1. Welcome
 2. Organizational
-    1. Github: New tools for code reviews
+    1. Github: [New tools for code reviews](https://github.com/universe-2016)
     1. More structured PR and Issue reviews
     1. Subnet removal code sprint (see [#480](https://github.com/nest/nest-simulator/issues/480))
 3. Design Decision: How to handle input for conductance-based models with multiple synapses (see #[261](https://github.com/nest/nest-simulator/pull/261), [#439](https://github.com/nest/nest-simulator/pull/439) and [#477](https://github.com/nest/nest-simulator/issues/477))
