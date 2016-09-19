@@ -6,15 +6,14 @@
 2. Organizational
     1. Github: [New tools for code reviews](https://github.com/universe-2016)
        Start using the review tools, helps to open up the write permissions for the branches,
-       try start working 
     1. More structured PR and Issue reviews
        prepare a foccussed list with special PR/issue highlighting 
     1. Subnet removal code sprint (see [#480](https://github.com/nest/nest-simulator/issues/480))
        discuss date when to do the sprint with relevant people, not do this at the HBP-Summit.
 3. Design Decision: How to handle input for conductance-based models with multiple synapses (see #[261](https://github.com/nest/nest-simulator/pull/261), [#439](https://github.com/nest/nest-simulator/pull/439) and [#477](https://github.com/nest/nest-simulator/issues/477))
-    sign is used for selecting the right input buffer, conductance based still possible, multi-synapse models
+    - sign is used for selecting the right input buffer, conductance based still possible, multi-synapse models
 in conductance based models can be modeled as two different ports (excitatory/inhibitory)
-    problem in multi-synapse
+    - problem in multi-synapse models
         - multiple ports, and for each port two buffer
         - better: one port with reversal-potential
         - note: no issues implementing this in NESTML
