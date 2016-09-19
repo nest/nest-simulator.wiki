@@ -28,6 +28,7 @@ in conductance based models can be modeled as two different ports (excitatory/in
            - For conductance-based multisynapse models
                - each receptor port has its own synaptic time constants(s) and a single reversal potential
                - input spikes must have strictly non-negative weights
+         - Implementation: [Project 1](https://github.com/nest/nest-simulator/projects/1) 
 
 3. Philip
    - new device "weight recorder" for synapses
