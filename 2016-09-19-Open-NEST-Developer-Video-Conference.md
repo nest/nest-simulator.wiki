@@ -5,10 +5,36 @@
 1. Welcome
 2. Organizational
     1. Github: [New tools for code reviews](https://github.com/universe-2016)
+       Start using the review tools, helps to open up the write permissions for the branches,
+       try start working 
     1. More structured PR and Issue reviews
+       prepare a foccussed list with special PR/issue highlighting 
     1. Subnet removal code sprint (see [#480](https://github.com/nest/nest-simulator/issues/480))
+       discuss date when to do the sprint with relevant people, not do this at the HBP-Summit.
 3. Design Decision: How to handle input for conductance-based models with multiple synapses (see #[261](https://github.com/nest/nest-simulator/pull/261), [#439](https://github.com/nest/nest-simulator/pull/439) and [#477](https://github.com/nest/nest-simulator/issues/477))
+    sign is used for selecting the right input buffer, conductance based still possible, multi-synapse models
+in conductance based models can be modeled as two different ports (excitatory/inhibitory)
+    problem in multi-synapse
+        - multiple ports, and for each port two buffer
+        - better: one port with reversal-potential
+        - note: no issues implementing this in NESTML
+        - regarding #477, not clear what the proper solution would be
+        - precise models need spikes to arrive in the same buffer. do we need sth. coherent between all models? leave precise models separated for the time being; maybe revise later. otherwise multiple buffers would need to be searched
+        => decision: one buffer for each port in multiple-synapse models
+
+3. Philip
+   - new device "weight recorder" for synapses
+   - normal recorder can not get the post-synaptic ID.
+   - changed event class to have a new field
+   - Q: do we want the WR in the common synapse properties?
+   - Q: every event has another GID field: 'receiver gid', ok? -- better not put it into the base class.
+   - good solution until NEST-io, do PR now, and change later
+
 4. Some ideas for representing parameters, see [#488](https://github.com/nest/nest-simulator/issues/488)
+   - syntax examples, exact syntax needs to be discussed -> setup a work-group to discuss this on the [NEST user workshop](http://karlsruhe.de)
+
+6. AOB: tomorrow new MAC OSX, someone want's to do testing?
+
 5. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
 6. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
 7. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
