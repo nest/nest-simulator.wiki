@@ -3,15 +3,19 @@
 [next](https://github.com/nest/nest-simulator/wiki/2016-10-17-Open-NEST-Developer-Video-Conference)
 
 1. Welcome
-3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
+2. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
+   - Little traffic
+   - SK will contact Robert Hangu
 4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
     1. Second reviewer required for
         - [#466 Improve numerical stability of some tests](https://github.com/nest/nest-simulator/pull/466)
         - [#467 Structural plasticity steering](https://github.com/nest/nest-simulator/pull/467)
+        - Still open for grabs
 5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
-    - [#457 Data races](https://github.com/nest/nest-simulator/issue/457)
     - [#472 Review and improve iaf_psc_*_multisynapse models](https://github.com/nest/nest-simulator/issue/472)
+        - Assigned to @stinebuu and @hakonsbm with @heplesser
     - [#473 hh_cond_exp_traub handles refractory time incorrectly](https://github.com/nest/nest-simulator/issue/473)
-    - [#484 Python bindings crashing on OSX](https://github.com/nest/nest-simulator/issue/484)
-    - [#487 SLI dup function can cause segmentation fault](https://github.com/nest/nest-simulator/issue/487)
+        - Assigned to @Silmathoron
     - [#494 Remove aeif_conf_alpha_RK5 model](https://github.com/nest/nest-simulator/issue/494)
+        - Waiting for more info from @gewaltig
+        - To be discussed finally at NEST workshop
