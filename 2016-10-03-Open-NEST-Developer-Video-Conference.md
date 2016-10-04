@@ -12,10 +12,14 @@
         - [#467 Structural plasticity steering](https://github.com/nest/nest-simulator/pull/467)
         - Still open for grabs
 5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
-    - [#472 Review and improve iaf_psc_*_multisynapse models](https://github.com/nest/nest-simulator/issue/472)
+    - [#472 Review and improve iaf_psc_*_multisynapse models](https://github.com/nest/nest-simulator/issues/472)
         - Assigned to @stinebuu and @hakonsbm with @heplesser
-    - [#473 hh_cond_exp_traub handles refractory time incorrectly](https://github.com/nest/nest-simulator/issue/473)
+    - [#473 hh_cond_exp_traub handles refractory time incorrectly](https://github.com/nest/nest-simulator/issues/473)
         - Assigned to @Silmathoron
-    - [#494 Remove aeif_conf_alpha_RK5 model](https://github.com/nest/nest-simulator/issue/494)
+    - [#494 Remove aeif_conf_alpha_RK5 model](https://github.com/nest/nest-simulator/issues/494)
         - Waiting for more info from @gewaltig
         - To be discussed finally at NEST workshop
+    - [#501 Various names for synaptic current](https://github.com/nest/nest-simulator/issues/501)
+        - Discovered in conjunction with #499
+        - We decided that recordables names for synaptic currents should be standardized to `I_syn_...`.
+        - Assigned to @Simathoron
