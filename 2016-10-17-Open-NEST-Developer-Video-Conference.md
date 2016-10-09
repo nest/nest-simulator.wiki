@@ -8,6 +8,7 @@
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
     - #464
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+    - [#506 Voltage-dependent STDP rules](https://github.com/nest/nest-simulator/issues/506)
     - [#457 Data races](https://github.com/nest/nest-simulator/issue/457)
     - [#484 Python bindings crashing on OSX](https://github.com/nest/nest-simulator/issue/484)
     - [#487 SLI dup function can cause segmentation fault](https://github.com/nest/nest-simulator/issue/487)
