@@ -6,8 +6,8 @@
 3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
 4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
     - Reviewers required: 
-    - Second reviewer required: 526, 496, 476,
-    - Waiting for author action: 483, 491, 492, 496, 524, 467, 464, 436, 280, 421
-    - Waiting for reviewer response: 485, 451
-    - General discussion pending (507, see also 523)
+    - Second reviewer required: 476, 496, 526
+    - Waiting for author action: 280, 421, 436, 464, 467, 483, 491, 492, 496, 524
+    - Waiting for reviewer response: 451, 485
+    - Discussion pending: 507 (see also 523)
 5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
