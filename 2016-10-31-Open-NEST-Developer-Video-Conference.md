@@ -11,3 +11,4 @@
     - Waiting for reviewer response: 451, 485
     - Discussion pending: 507 (see also 523)
 5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+    - Issues labeled "Bug"
