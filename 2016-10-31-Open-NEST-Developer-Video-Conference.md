@@ -22,6 +22,5 @@
         - 473: heplesser will ping assignee
         - 527: heplesser will enter dialog with reporter
 6. Rate-based models in NEST
-    - Jan Hahne reported that a manuscript has been submitted to arxiv.org
-
+    - Jan Hahne reported that a [manuscript has been submitted to arxiv.org](https://arxiv.org/abs/1610.09990)
 
