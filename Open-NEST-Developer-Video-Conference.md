@@ -1,7 +1,14 @@
-## 2016
 
+## 2017
+* [Monday 9 January 2017, 11.30-12.30 CEST](2017-01-09-Open-NEST-Developer-Video-Conference)
+
+## 2016
+* Monday 26 December 2016, 11.30-12.30 CEST
+* [Monday 12 December 2016, 11.30-12.30 CEST](2016-12-12-Open-NEST-Developer-Video-Conference)
+* [Monday 28 November 2016, 11.30-12.30 CEST](2016-11-28-Open-NEST-Developer-Video-Conference)
+* **[Monday 14 November 2016, 11.30-12.30 CEST](2016-11-14-Open-NEST-Developer-Video-Conference)**
 * [Monday 31 October 2016, 11.30-12.30 CEST](2016-10-31-Open-NEST-Developer-Video-Conference)
-* **[Monday 17 October 2016, 11.30-12.30 CEST](2016-10-17-Open-NEST-Developer-Video-Conference)**
+* [Monday 17 October 2016, 11.30-12.30 CEST](2016-10-17-Open-NEST-Developer-Video-Conference)
 * [Monday 3 October 2016, 11.30-12.30 CEST](2016-10-03-Open-NEST-Developer-Video-Conference)
 * [Monday 19 September 2016, 11.30-12.30 CEST](2016-09-19-Open-NEST-Developer-Video-Conference)
 * [Monday 5 September 2016, 11.30-12.30 CEST](2016-09-05-Open-NEST-Developer-Video-Conference)
