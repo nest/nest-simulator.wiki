@@ -54,11 +54,8 @@
      * **A:** The sparse table basically doesn't change, just the contained information is different.
    * **C:** bottleneck is the delivery and it's very difficult to predict the performance of the proposal due to interactions with ring-buffer entries.
      * going to post-synaptic storage would change a lot
-     * proposal would probably be a good improvement (memory-wise) compared to 4g
-       * comparison to 5g difficult, it's a very different approach.
-       * issues handled in this proposal are different to that of 5g, maybe both approaches are merge-able.
-   * **Q:** start prototype of proposal on 4g *or* wait for 5g and implement proposal then
-     * **A:** @alexeyshusharin wants to implement a prototype in 4g, then we can compare performance.
+     * proposal would probably be a good improvement (memory-wise) compared to 4g kernel
+     * **A:** @alexeyshusharin wants to implement a prototype, then we can compare performance.
 4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
    * *-will be handled in issue sorting task force-*
 5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
