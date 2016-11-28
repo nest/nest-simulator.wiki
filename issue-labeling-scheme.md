@@ -17,7 +17,7 @@ Each PR and Issue is labeled along five "dimensions", each with its own color fa
 ### Infrastructure
 ### Installation
 ### Interpreter
-### Kernel
+### ![C: Kernel](https://github.com/terhorstd/nest-labels/blob/master/C:Kernel.png) Kernel
 ### Model
 ### PyNEST
 
@@ -63,7 +63,7 @@ Each PR and Issue is labeled along five "dimensions", each with its own color fa
 
 * Ideas, Wishlist, everything that needs comments from the community or has to be condensed to a more concrete plan
 
-### Enhancement
+### <a href="/nest/nest-simulator/issues?q=is%3Aissue+is%3Aopen+label%3A%22T%3A+Enhancement%22" aria-label="View all T: Enhancement issues" class="label v-align-text-top labelstyle-ffb259 linked-labelstyle-ffb259 tooltipped tooltipped-n" style="background-color: #ffb259; color: #332311;">T: Enhancement</a> Enhancement
 
 ### External bug
 
