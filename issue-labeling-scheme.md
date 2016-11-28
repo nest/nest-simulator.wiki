@@ -9,6 +9,8 @@ Each pull-request (PR) and issue is labeled along five "dimensions", each with i
 * S: Severity
 * T: Type
 
+To get an overview of how often each label is used go to the [labels page](https://github.com/nest/nest-simulator/labels).
+
 **Label Rules**
 
 * the category letters ensure same order in issue list
