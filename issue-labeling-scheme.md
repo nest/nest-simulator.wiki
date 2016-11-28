@@ -3,11 +3,11 @@
 
 
 Each pull-request (PR) and issue is labeled along five "dimensions", each with its own color family:
-* C: Component
-* I: Interface
-* P: Progress
-* S: Severity
-* T: Type
+* [C: Component](#c-component)
+* [I: Interface](#i-interface)
+* [P: Progress](#p-progress)
+* [S: Severity](#s-severity)
+* [T: Type](#t-type)
 
 To get an overview of how often each label is used go to the [labels page](https://github.com/nest/nest-simulator/labels).
 
