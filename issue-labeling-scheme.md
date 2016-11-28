@@ -22,6 +22,7 @@ Each PR and Issue is labeled along five "dimensions", each with its own color fa
 * changes in the build system or CI scripts
 
 ### ![C: Installation](https://github.com/terhorstd/nest-labels/blob/master/C:Installation.png) Installation
+
 ### ![C: Interpreter](https://github.com/terhorstd/nest-labels/blob/master/C:Interpreter.png) Interpreter
 
 * changes in the SLI iterpreter
@@ -29,6 +30,7 @@ Each PR and Issue is labeled along five "dimensions", each with its own color fa
 ### ![C: Kernel](https://github.com/terhorstd/nest-labels/blob/master/C:Kernel.png) Kernel
 
 * changes in the NEST kernel
+
 ### ![C: Model](https://github.com/terhorstd/nest-labels/blob/master/C:Model.png) Model
 
 * new or modified neuron or synapse models
@@ -65,9 +67,21 @@ Each PR and Issue is labeled along five "dimensions", each with its own color fa
 ## P: Progress
 
 ### ![P: Blocked](https://github.com/terhorstd/nest-labels/blob/master/P:Blocked.png) Blocked
+
+* work on this issue is not possible due to another issue
+
 ### ![P: In Progress](https://github.com/terhorstd/nest-labels/blob/master/P:InProgress.png) In progress
-### ![P: Pending](https://github.com/terhorstd/nest-labels/blob/master/P:Pending.png) Pending 
+
+* someone started and is actively working on this issue
+
+### ![P: Pending](https://github.com/terhorstd/nest-labels/blob/master/P:Pending.png) Pending
+
+* new issue where no-one has worked on yet
+
 ### ![P: PR Created](https://github.com/terhorstd/nest-labels/blob/master/P:PRCreated.png) PR Created
+
+* the issue advanced a lot, a solution exists and a corresponding pull request has been created
+
 ### ![P: Reminder](https://github.com/terhorstd/nest-labels/blob/master/P:Reminder.png) Reminder
 
 
