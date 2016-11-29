@@ -153,3 +153,10 @@ The *type* label specifies what this issue actually describes.
 ### ![T: Discussion](https://github.com/terhorstd/nest-labels/blob/master/T:Discussion.png) [Discussion](/nest/nest-simulator/issues?q=is%3Aissue+is%3Aopen+label%3A%22T%3A+Discussion%22)
 
 * ideas, wishlist, everything that needs comments from the community or has to be condensed to a more concrete plan
+
+## References
+
+This scheme was inspired by
+- [Suggestions by Dave Lunny for organizing labels along those three axis](https://medium.com/@dave_lunny/sane-github-labels-c5d2e6004b63#.ve6i7zcou)
+- [Zach Dunn's way of using color to group things](https://robinpowered.com/blog/best-practice-system-for-organizing-and-tagging-github-issues/)
+
