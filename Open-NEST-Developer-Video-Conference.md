@@ -4,8 +4,8 @@
 
 ## 2016
 * Monday 26 December 2016: Merry Christmas, Everyone!
-* [Monday 12 December 2016, 11.30-12.30 CEST](2016-12-12-Open-NEST-Developer-Video-Conference)
-* **[Monday 28 November 2016, 11.30-12.30 CEST](2016-11-28-Open-NEST-Developer-Video-Conference)**
+* **[Monday 12 December 2016, 11.30-12.30 CEST](2016-12-12-Open-NEST-Developer-Video-Conference)**
+* [Monday 28 November 2016, 11.30-12.30 CEST](2016-11-28-Open-NEST-Developer-Video-Conference)
 * [Monday 14 November 2016, 11.30-12.30 CEST](2016-11-14-Open-NEST-Developer-Video-Conference)
 * [Monday 31 October 2016, 11.30-12.30 CEST](2016-10-31-Open-NEST-Developer-Video-Conference)
 * [Monday 17 October 2016, 11.30-12.30 CEST](2016-10-17-Open-NEST-Developer-Video-Conference)
