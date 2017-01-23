@@ -5,6 +5,7 @@
 ### Agenda
 
 1. Welcome
+2. NEST 2.12 Release Status
 3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
 4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 5. squashing commits in PRs : discussion needed
