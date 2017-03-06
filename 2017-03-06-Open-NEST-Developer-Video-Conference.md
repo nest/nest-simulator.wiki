@@ -7,6 +7,7 @@
 1. Welcome
 2. → :birthday: [NEST 2.12](https://github.com/nest/nest-simulator/releases/tag/v2.12.0) released! :notes: :+1:
    * joy and happyness
+   * big thanks to all contributors!
 3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
 
    discussed about
