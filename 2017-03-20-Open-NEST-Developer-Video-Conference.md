@@ -10,6 +10,7 @@
     - [#382](https://github.com/nest/nest-simulator/issues/382), [#684](https://github.com/nest/nest-simulator/issues/684)
 2. Vera++ Conformity
 2. Subnet-Removal Hackathon Report
+2. Help for users : `nest.helpdesk()` vs. web-page vs. ipython ?help
 3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
 4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
