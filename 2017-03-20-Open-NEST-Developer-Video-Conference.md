@@ -5,6 +5,9 @@
 ### Agenda
 
 1. Welcome
+2. NEST 2.12.0 Issues
+    - [#683](https://github.com/nest/nest-simulator/issues/683)
+    - [#382](https://github.com/nest/nest-simulator/issues/382), [#684](https://github.com/nest/nest-simulator/issues/684)
 2. Vera++ Conformity
 2. Subnet-Removal Hackathon Report
 3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2016/date.html)
