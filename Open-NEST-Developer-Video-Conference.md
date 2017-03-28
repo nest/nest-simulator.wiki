@@ -1,7 +1,9 @@
 
 ## 2017
-* [Monday 3 April 2017, 11.30-12.30 CEST](2017-04-03-Open-NEST-Developer-Video-Conference)
-* **[Monday 20 March 2017, 11.30-12.30 CEST](2017-03-20-Open-NEST-Developer-Video-Conference)**
+* [Monday 1 May 2017, 11.30-12.30 CEST](2017-05-01-Open-NEST-Developer-Video-Conference)
+* [Monday 17 April 2017, 11.30-12.30 CEST](2017-04-17-Open-NEST-Developer-Video-Conference)
+* **[Monday 3 April 2017, 11.30-12.30 CEST](2017-04-03-Open-NEST-Developer-Video-Conference)**
+* [Monday 20 March 2017, 11.30-12.30 CEST](2017-03-20-Open-NEST-Developer-Video-Conference)
 * [Monday 6 March 2017, 11.30-12.30 CEST](2017-03-06-Open-NEST-Developer-Video-Conference)
 * [Monday 20 February 2017, 11.30-12.30 CEST](2017-02-20-Open-NEST-Developer-Video-Conference)
 * [Monday 6 February 2017, 11.30-12.30 CEST](2017-02-06-Open-NEST-Developer-Video-Conference)
