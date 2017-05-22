@@ -5,6 +5,8 @@
 ### Agenda
 
 1. Welcome
-3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
+2. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
+2. NEST Desktop (Sebastian Spreizer, Bernstein Center Freiburg)
+2. NEST in threaded applications (see also [#725](https://github.com/nest/nest-simulator/issues/725))
 4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
