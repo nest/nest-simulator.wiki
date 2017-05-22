@@ -3,8 +3,8 @@
 * [Monday 10 July 2017, 11.30-12.30 CEST](2017-07-10-Open-NEST-Developer-Video-Conference)
 * [Monday 26 June 2017, 11.30-12.30 CEST](2017-06-26-Open-NEST-Developer-Video-Conference)
 * [Monday 12 June 2017, 11.30-12.30 CEST](2017-06-12-Open-NEST-Developer-Video-Conference)
-* [Monday 29 May 2017, 11.30-12.30 CEST](2017-05-29-Open-NEST-Developer-Video-Conference)
-* **[Monday 15 May 2017, 11.30-12.30 CEST](2017-05-15-Open-NEST-Developer-Video-Conference)**
+* **[Monday 29 May 2017, 11.30-12.30 CEST](2017-05-29-Open-NEST-Developer-Video-Conference)**
+* [Monday 15 May 2017, 11.30-12.30 CEST](2017-05-15-Open-NEST-Developer-Video-Conference)
 * *No VCs on 17 April (Easter Monday) and 1 May (Labour Day)*
 * [Monday 3 April 2017, 11.30-12.30 CEST](2017-04-03-Open-NEST-Developer-Video-Conference)
 * [Monday 20 March 2017, 11.30-12.30 CEST](2017-03-20-Open-NEST-Developer-Video-Conference)
