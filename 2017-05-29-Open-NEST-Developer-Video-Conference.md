@@ -9,4 +9,5 @@
 2. NEST Desktop (Sebastian Spreizer, Bernstein Center Freiburg)
 2. NEST in threaded applications (see also [#725](https://github.com/nest/nest-simulator/issues/725))
 4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+    - Some comments on [#732](https://github.com/nest/nest-simulator/pulls/732)
 5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
