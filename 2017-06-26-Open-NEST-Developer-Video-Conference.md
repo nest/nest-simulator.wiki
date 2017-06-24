@@ -5,6 +5,10 @@
 ### Agenda
 
 1. Welcome
-3. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
-4. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
-5. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
+1. Report on NEST3: Subnet and SiblingContainerRemoval
+1. Release planning: NEST 2.12.1 and NEST 3
+    1. Pull request and Issue review session
+1. Python test framework (see [#761](https://github.com/nest/nest-simulator/issues/761), [#677](https://github.com/nest/nest-simulator/issues/677) and [#762](https://github.com/nest/nest-simulator/issues/762)
+1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
