@@ -12,6 +12,6 @@ Status
 
 Links
 
-[→ nest-initiative.org](https://www.nest-initiative.org)
+[→ nest-initiative.org](http://www.nest-initiative.org)
 
-[→ nest-simulator.org](https://www.nest-simulator.org)
+[→ nest-simulator.org](http://www.nest-simulator.org)
