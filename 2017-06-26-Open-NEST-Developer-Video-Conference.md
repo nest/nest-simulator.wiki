@@ -22,6 +22,8 @@
    * ability to change resources during the runtime of NEST
    * looked at [prototype implementation](https://github.com/mggasulla/nest-simulator/blob/malleability/nestkernel/simulation_manager.cpp#L646) breaking the one-vp-per-thread concept
    * tests comparing output with same number of vp successful
+   * continue with benchmarking, hpc_benchmark as reference!
+   * include tools to read out cpu performance counters
 1. Release planning: NEST 2.12.1 and NEST 3
     1. Pull request and Issue review session
 1. Python test framework (see [#761](https://github.com/nest/nest-simulator/issues/761), [#677](https://github.com/nest/nest-simulator/issues/677) and [#762](https://github.com/nest/nest-simulator/issues/762))
