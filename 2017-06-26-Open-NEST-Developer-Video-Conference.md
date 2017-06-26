@@ -25,7 +25,10 @@
    * continue with benchmarking, hpc_benchmark as reference!
    * include tools to read out cpu performance counters
 1. Release planning: NEST 2.12.1 and NEST 3
-    1. Pull request and Issue review session
+   * Pull request and Issue review session planned
 1. Python test framework (see [#761](https://github.com/nest/nest-simulator/issues/761), [#677](https://github.com/nest/nest-simulator/issues/677) and [#762](https://github.com/nest/nest-simulator/issues/762))
+   * _postponed to next meeting_
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+   * _postponed to next meeting_
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+   * _postponed to next meeting_
