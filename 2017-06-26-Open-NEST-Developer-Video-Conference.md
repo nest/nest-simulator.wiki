@@ -16,9 +16,12 @@
    * no benchmarks yet
    * huge simplifications in the code
    * integration into `topology` is being worked on
-   * tutorials and howtos for new interfaces will be added
+   * tutorials and HowTos for new interfaces will be added
    * discussion of unnecessary `#ifdef _OPENMP` blocks [in the code](https://github.com/nest/nest-simulator/blob/master/nestkernel/connection_manager.cpp#L1192)
-1. Malleability
+1. Malleability of NEST code
+   * ability to change resources during the runtime of NEST
+   * looked at [prototype implementation](https://github.com/mggasulla/nest-simulator/blob/malleability/nestkernel/simulation_manager.cpp#L646) breaking the one-vp-per-thread concept
+   * tests comparing output with same number of vp successful
 1. Release planning: NEST 2.12.1 and NEST 3
     1. Pull request and Issue review session
 1. Python test framework (see [#761](https://github.com/nest/nest-simulator/issues/761), [#677](https://github.com/nest/nest-simulator/issues/677) and [#762](https://github.com/nest/nest-simulator/issues/762))
