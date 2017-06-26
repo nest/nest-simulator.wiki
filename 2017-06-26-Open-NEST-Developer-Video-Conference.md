@@ -10,6 +10,14 @@
    * Reinforcement Learning discussion ongoing
    * Save+restore of simulation state
 1. Report on NEST3: Subnet and SiblingContainerRemoval
+   * subnet removed in hackathon
+   * SiblingContainerRemoval ongoing, going to complete soon
+   * each thread has their own sparse nodes array, leading to good memory locality
+   * no benchmarks yet
+   * huge simplifications in the code
+   * integration into `topology` is being worked on
+   * tutorials and howtos for new interfaces will be added
+   * discussion of unnecessary `#ifdef _OPENMP` blocks [in the code](https://github.com/nest/nest-simulator/blob/master/nestkernel/connection_manager.cpp#L1192)
 1. Malleability
 1. Release planning: NEST 2.12.1 and NEST 3
     1. Pull request and Issue review session
