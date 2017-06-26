@@ -6,7 +6,11 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
+   * Random Number Generators discussion ongoing
+   * Reinforcement Learning discussion ongoing
+   * Save+restore of simulation state
 1. Report on NEST3: Subnet and SiblingContainerRemoval
+1. Malleability
 1. Release planning: NEST 2.12.1 and NEST 3
     1. Pull request and Issue review session
 1. Python test framework (see [#761](https://github.com/nest/nest-simulator/issues/761), [#677](https://github.com/nest/nest-simulator/issues/677) and [#762](https://github.com/nest/nest-simulator/issues/762))
