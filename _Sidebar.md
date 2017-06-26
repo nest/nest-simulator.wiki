@@ -1,7 +1,17 @@
-[![Build Status](https://travis-ci.org/nest/nest-simulator.svg?branch=master)](https://travis-ci.org/nest/nest-simulator)
+Status
 
-[![License](http://img.shields.io/:license-GPLv2+-green.svg)](http://www.gnu.org/licenses/gpl-2.0.html)
+* [![Build Status](https://travis-ci.org/nest/nest-simulator.svg?branch=master)](https://travis-ci.org/nest/nest-simulator)
 
-[![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.259534.svg)](http://dx.doi.org/10.5281/zenodo.259534) 
+* [![License](http://img.shields.io/:license-GPLv2+-green.svg)](http://www.gnu.org/licenses/gpl-2.0.html)
 
-[Meetings](Open-NEST-Developer-Video-Conference)
+* [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.259534.svg)](http://dx.doi.org/10.5281/zenodo.259534) 
+
+[Documentation](http://www.nest-simulator.org/documentation/)
+
+[Open Video Meetings](Open-NEST-Developer-Video-Conference)
+
+Links
+
+[→ nest-initiative.org](https://www.nest-initiative.org)
+
+[→ nest-simulator.org](https://www.nest-simulator.org)
