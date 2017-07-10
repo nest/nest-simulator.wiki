@@ -21,7 +21,7 @@ Bug fixing in 2.12.1. There are milestones an pull requests on github already.
 last meeting on June 26th. 
 Email: nothing unhandled.
 pull requests: new version of travis causes problem. Have reported. #8048. There is a crude workaround but likely they see this as a bug.
-Issues:
+Issues: decision to have an automatically searched but sanity checked list of nestmodules on the web page.
 
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 
