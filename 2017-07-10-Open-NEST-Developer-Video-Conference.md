@@ -7,6 +7,9 @@ starting a bit late, HEP is excused
 1. Python test framework (see [#761](https://github.com/nest/nest-simulator/issues/761), [#677](https://github.com/nest/nest-simulator/issues/677) and [#762](https://github.com/nest/nest-simulator/issues/762))
    _(from last meeting)_
 
+pytest was used on smaller projects. This may be an alternative to nosetest. Tests seam to be easily transferable. We have examples for unittests. pytest is simpler but we would have to rewrite a lot.
+
+Python tests. Do 2.7 for the full matrix, and 3 only for the maximum build.
 
 1. Report of release planning: NEST 2.12.1 and NEST 3
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
