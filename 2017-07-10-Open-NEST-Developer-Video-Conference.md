@@ -12,6 +12,16 @@ pytest was used on smaller projects. This may be an alternative to nosetest. Tes
 Python tests. Do 2.7 for the full matrix, and 3 only for the maximum build.
 
 1. Report of release planning: NEST 2.12.1 and NEST 3
+
+Bug fixing in 2.12.1. There are milestones an pull requests on github already.
+
+
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
+
+last meeting on June 26th. 
+Email: nothing unhandled.
+Issues: new version of travis causes problem. Have reported. #8048. There is a crude workaround but likely they see this as a bug.
+
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
