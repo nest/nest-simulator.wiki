@@ -2,6 +2,8 @@
 [list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
 [next](https://github.com/nest/nest-simulator/wiki/2017-07-24-Open-NEST-Developer-Video-Conference)
 
+### Agenda
+
 1. Welcome
 
    * starting a bit late, HEP is excused
