@@ -2,8 +2,8 @@
 ## 2017
 * [Monday 21 August 2017, 11.30-12.30 CEST](2017-08-21-Open-NEST-Developer-Video-Conference)
 * [Monday 7 August 2017, 11.30-12.30 CEST](2017-08-07-Open-NEST-Developer-Video-Conference)
-* [Monday 24 July 2017, 11.30-12.30 CEST](2017-07-24-Open-NEST-Developer-Video-Conference)
-* **[Monday 10 July 2017, 11.30-12.30 CEST](2017-07-10-Open-NEST-Developer-Video-Conference)**
+* **[Monday 24 July 2017, 11.30-12.30 CEST](2017-07-24-Open-NEST-Developer-Video-Conference)**
+* [Monday 10 July 2017, 11.30-12.30 CEST](2017-07-10-Open-NEST-Developer-Video-Conference)
 * [Monday 26 June 2017, 11.30-12.30 CEST](2017-06-26-Open-NEST-Developer-Video-Conference)
 * [Monday 12 June 2017, 11.30-12.30 CEST](2017-06-12-Open-NEST-Developer-Video-Conference)
 * [Monday 29 May 2017, 11.30-12.30 CEST](2017-05-29-Open-NEST-Developer-Video-Conference)
