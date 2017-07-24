@@ -9,8 +9,7 @@
    * everything handled
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
    * labeled new PRs, found reviewers
-   * [#745](https://github.com/nest/nest-simulator/pull/745) Rate model review
-     * jointly decided on all open points:
+   * [#745](https://github.com/nest/nest-simulator/pull/745) Rate model review: jointly decided on all open points:
        1. keep abbreviations like `_opn` instead of `_output_noise` in model names (consistent with all other names being abbreviations)
        2. `rate_connection_delayed` instead of `delayed_rate_connection`, appears joint in alphabetical listings.
        3. no quotes around variable names in exception strings
