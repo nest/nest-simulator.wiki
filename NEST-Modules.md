@@ -1,6 +1,4 @@
 
-# NEST-Modules
-
    This page lists user contributed modules that can be found on github. If you
    want your own module to appear in this list, tag the github repository with
    [`nest-module`](https://github.com/search?utf8=%E2%9C%93&q=topic%3Anest-module&type=Repositories) topic.
