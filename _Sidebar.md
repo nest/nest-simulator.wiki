@@ -10,6 +10,8 @@ Status
 
 [Open Video Meetings](Open-NEST-Developer-Video-Conference)
 
+[User Contributed Modules](NEST-Modules)
+
 Links
 
 [→ nest-initiative.org](http://www.nest-initiative.org)
