@@ -10,7 +10,7 @@ Status
 
 [Open Video Meetings](Open-NEST-Developer-Video-Conference)
 
-[User Contributed Modules](NEST-Modules)
+[User contributed Modules](NEST-Modules)
 
 Links
 
