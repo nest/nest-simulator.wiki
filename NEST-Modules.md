@@ -8,5 +8,5 @@
 ## User Contributed Modules:
 
    * [IGITUGraz/spore-nest-module](/IGITUGraz/spore-nest-module)
-   * [/zifeo/nest-stdpmodule](/zifeo/nest-stdpmodule): Generalizable model of spike-timing dependent plasticity
+   * [zifeo/nest-stdpmodule](/zifeo/nest-stdpmodule): Generalizable model of spike-timing dependent plasticity
 
