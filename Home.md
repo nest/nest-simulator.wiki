@@ -9,6 +9,6 @@ On Github we use an [[issue labeling scheme]] to sort and organize issues and pu
 
 ### User contributed modules
 
-The NEST simulator can be extended by external modules that are loaded at runtime. Some users share their work and  you can use the additional functionality of these custom [user contributed NEST-modules](NEST-Modules) in your simulation. For comments and questions regarding the independently developed modules please contact the corresponding developers directly.
+The NEST simulator can be extended by external modules that are loaded at runtime. Some users share their work and  you can use the additional functionality of these custom **[user contributed NEST-modules](NEST-Modules)** in your simulation. For comments and questions regarding the independently developed modules please contact the corresponding developers directly.
 
 If you wrote an extension yourself and want us to link to your repository, just click the "manage topics" button under the title of your main repository page and add the topic [`nest-module`](https://github.com/search?utf8=%E2%9C%93&q=topic%3Anest-module&type=Repositories).
