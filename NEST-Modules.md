@@ -9,5 +9,6 @@
 
    * [IGITUGraz/spore-nest-module](/IGITUGraz/spore-nest-module)
    * [zifeo/nest-stdpmodule](/zifeo/nest-stdpmodule)
+   * [flinz/nest-module-STDPStructplast](/flinz/nest-module-STDPStructplast)
 
 This page was automatically generated.
