@@ -6,5 +6,6 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
+1. Release planning: NEST 2.12.1
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
