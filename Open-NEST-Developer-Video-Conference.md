@@ -1,7 +1,11 @@
 
 ## 2017
-* [Monday 30 October 2017, 11.30-12.30 CEST](2017-10-30-Open-NEST-Developer-Video-Conference)
-* **[Monday 16 October 2017, 11.30-12.30 CEST](2017-10-16-Open-NEST-Developer-Video-Conference)**
+* *Monday 25 December 2017*
+* [Monday 11 December 2017, 11.30-12.30 CEST](2017-12-11-Open-NEST-Developer-Video-Conference)
+* [Monday 27 November 2017, 11.30-12.30 CEST](2017-11-27-Open-NEST-Developer-Video-Conference)
+* [Monday 13 November 2017, 11.30-12.30 CEST](2017-11-13-Open-NEST-Developer-Video-Conference)
+* **[Monday 30 October 2017, 11.30-12.30 CEST](2017-10-30-Open-NEST-Developer-Video-Conference)**
+* *No VCs on 16 October (HBP Summit)*
 * [Monday 2 October 2017, 11.30-12.30 CEST](2017-10-02-Open-NEST-Developer-Video-Conference)
 * [Monday 18 September 2017, 11.30-12.30 CEST](2017-09-18-Open-NEST-Developer-Video-Conference)
 * [Monday 4 September 2017, 11.30-12.30 CEST](2017-09-04-Open-NEST-Developer-Video-Conference)
