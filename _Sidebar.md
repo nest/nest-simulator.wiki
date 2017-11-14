@@ -4,7 +4,7 @@ Status
 
 * [![License](http://img.shields.io/:license-GPLv2+-green.svg)](http://www.gnu.org/licenses/gpl-2.0.html)
 
-* [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.259534.svg)](http://dx.doi.org/10.5281/zenodo.259534) 
+* [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.882971.svg)](http://dx.doi.org/10.5281/zenodo.882971) 
 
 [Documentation](http://www.nest-simulator.org/documentation/)
 
