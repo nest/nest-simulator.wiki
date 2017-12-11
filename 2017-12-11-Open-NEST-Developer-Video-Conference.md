@@ -4,7 +4,9 @@
 
 ### Agenda
 
-1. Welcome
+1. Welcome to
+   * the last meeting 2018 (next Jan 8), and
+   * the last meeting before the **[NEST Conference](https://indico-jsc.fz-juelich.de/event/52)**
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2017/date.html)
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
