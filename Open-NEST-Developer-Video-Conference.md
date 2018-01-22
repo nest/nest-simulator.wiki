@@ -1,5 +1,6 @@
 ## 2018
-* **[Monday 8 January 2018, 11.30-12.30 CET](2018-01-08-Open-NEST-Developer-Video-Conference)**
+* **[Monday 22 January 2018, 11.30-12.30 CET](2018-01-22-Open-NEST-Developer-Video-Conference)**
+* [Monday 8 January 2018, 11.30-12.30 CET](2018-01-08-Open-NEST-Developer-Video-Conference)
 
 ## 2017
 * *No VC on 25 December 2017 (Christmas Day)*
