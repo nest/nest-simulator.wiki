@@ -2,6 +2,8 @@
 [list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
 [next](https://github.com/nest/nest-simulator/wiki/2019-01-21-Open-NEST-Developer-Video-Conference)
 
+### Happy new year 2019!
+
 ### Agenda
 
 1. Welcome
