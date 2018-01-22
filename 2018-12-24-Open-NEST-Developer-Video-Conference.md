@@ -2,4 +2,4 @@
 [list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
 [next](https://github.com/nest/nest-simulator/wiki/2019-01-07-Open-NEST-Developer-Video-Conference)
 
-### Merry Christmas to everyone! 
+## Merry Christmas to everyone! 
