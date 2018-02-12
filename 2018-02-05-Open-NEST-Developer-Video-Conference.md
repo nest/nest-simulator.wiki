@@ -8,6 +8,7 @@
    **NEST CONFERENCE 2018** planning started, probably last week of June
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2018/date.html)
    * all mail in process
+   * consideration to adopt a Code of Conduct like the [GNU Mailman COC](https://www.gnu.org/software/mailman/coc.html)
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
    * all PRs being handled as soon as reviewers find time
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
