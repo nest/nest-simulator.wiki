@@ -1,7 +1,8 @@
 ## 2018
+* [Monday 19 March 2018, 11.30-12.30 CET](2018-03-19-Open-NEST-Developer-Video-Conference)
 * [Monday 5 March 2018, 11.30-12.30 CET](2018-03-05-Open-NEST-Developer-Video-Conference)
-* [Monday 19 February 2018, 11.30-12.30 CET](2018-02-19-Open-NEST-Developer-Video-Conference)
-* **[Monday 5 February 2018, 11.30-12.30 CET](2018-02-05-Open-NEST-Developer-Video-Conference)**
+* **[Monday 19 February 2018, 11.30-12.30 CET](2018-02-19-Open-NEST-Developer-Video-Conference)**
+* [Monday 5 February 2018, 11.30-12.30 CET](2018-02-05-Open-NEST-Developer-Video-Conference)
 * [Monday 22 January 2018, 11.30-12.30 CET](2018-01-22-Open-NEST-Developer-Video-Conference)
 * [Monday 8 January 2018, 11.30-12.30 CET](2018-01-08-Open-NEST-Developer-Video-Conference)
 
