@@ -5,6 +5,10 @@
 ### Agenda
 
 1. Welcome
+1. [NEST Conference 2018 25/26 June](https://indico-jsc.fz-juelich.de/event/71/overview)
+    - Hackathon in connection with conference?
+1. [NEST 5G Merge](https://github.com/nest/nest-simulator/pulls/920)
+1. [NEST 2.16 Release](https://github.com/nest/nest-simulator/milestone/5)
 1. [#761 **PYTEST framework**](https://github.com/nest/nest-simulator/issues/761) discussion+decision
 1. [#833 **Limits of delay distributions**](https://github.com/nest/nest-simulator/issues/833) discussion+decision
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2018/date.html)
