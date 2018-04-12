@@ -1,4 +1,4 @@
-[previous](https://github.com/nest/nest-simulator/wiki/2018-04-02-Open-NEST-Developer-Video-Conference) |
+[previous](https://github.com/nest/nest-simulator/wiki/2018-03-19-Open-NEST-Developer-Video-Conference) |
 [list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
 [next](https://github.com/nest/nest-simulator/wiki/2018-04-30-Open-NEST-Developer-Video-Conference)
 
