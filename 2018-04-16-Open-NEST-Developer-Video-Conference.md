@@ -5,6 +5,7 @@
 ### Agenda
 
 1. Welcome
+1. [BrainHack Ghent](https://brainhackghent.github.io/)
 1. [NEST Conference 2018 25/26 June](https://indico-jsc.fz-juelich.de/event/71/overview)
     - Hackathon in connection with conference?
 1. [NEST 5G Merge](https://github.com/nest/nest-simulator/pulls/920)
