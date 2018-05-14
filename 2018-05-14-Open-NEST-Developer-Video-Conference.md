@@ -10,6 +10,13 @@
     - Post-conference hackathon topics
 1. NEST 5G Merge
 1. NEST 2.16 Release
+1. Comments to [merges since last VC](https://github.com/nest/nest-simulator/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A2018-04-16..2018-05-14)
+   * Updated Topology User Manual for NEST 2.16 (#930)
+   * Added test for spatial kernels in topology (#929)
+   * Add gamma kernel in topology (#823)
+   * Major change in the installation and testing of packages using multiple python versions (#789)
+   * Remove assertion that argv[0] is a non-empty string in slistartup (#947)
+   * *and 5 minor merges…* (typos, warnings, help)
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2018/date.html)
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
