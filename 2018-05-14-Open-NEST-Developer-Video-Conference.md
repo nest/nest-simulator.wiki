@@ -6,10 +6,14 @@
 
 1. Welcome
 1. NEST Conference 2018
-    - Programme
+    - deadlines for registration/accommodation extended due to technical issues
+    - Programme : many interesting contributions
     - Post-conference hackathon topics
-1. NEST 5G Merge
-1. NEST 2.16 Release
+      * NEST-DOC
+      * porting code/models to NEST-3
+      * NEST-i/o / visualization
+1. NEST [5G Merge](https://github.com/jakobj/nest-simulator/issues)
+1. NEST [2.16 Release](https://github.com/nest/nest-simulator/milestone/5)
 1. Comments to [merges since last VC](https://github.com/nest/nest-simulator/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A2018-04-16..2018-05-14)
    * Updated Topology User Manual for NEST 2.16 (#930)
    * Added test for spatial kernels in topology (#929)
