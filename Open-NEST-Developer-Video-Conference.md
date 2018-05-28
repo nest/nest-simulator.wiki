@@ -1,6 +1,6 @@
 ## 2018
-* [Monday 28 May 2018, 11.30-12.30 CEST](2018-05-28-Open-NEST-Developer-Video-Conference)
-* **[Monday 14 May 2018, 11.30-12.30 CEST](2018-05-14-Open-NEST-Developer-Video-Conference)**
+* **[Monday 28 May 2018, 11.30-12.30 CEST](2018-05-28-Open-NEST-Developer-Video-Conference)**
+* [Monday 14 May 2018, 11.30-12.30 CEST](2018-05-14-Open-NEST-Developer-Video-Conference)
 * *No VC on 30 April 2018*
 * [Monday 16 April 2018, 11.30-12.30 CEST](2018-04-16-Open-NEST-Developer-Video-Conference)
 * *No VC on 2 April 2018 (Easter Monday)*
