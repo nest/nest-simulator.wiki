@@ -5,6 +5,7 @@
 ### Agenda
 
 1. Welcome
+1. HBP SGA1 Review
 1. NEST Conference and Hackathon
 1. NEST 2.16
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2018/date.html)
