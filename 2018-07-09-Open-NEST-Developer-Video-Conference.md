@@ -11,7 +11,7 @@
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
    * all PRs handled
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
-1. [Multi-Area-Model Repository](...)
+1. [Multi-Area-Model Repository](https://github.com/INM-6/multi-area-model)
    * executable model description
    * workflow from data to model description
    * see also → [Reproducing polychronization: a guide to maximizing the reproducibility of spiking network models](https://www.frontiersin.org/articles/10.3389/fninf.2018.00046/abstract)
