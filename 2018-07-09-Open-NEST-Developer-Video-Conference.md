@@ -8,4 +8,4 @@
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2018/date.html)
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
-1. Comments to [merges since last VC](https://github.com/nest/nest-simulator/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A2018-06-25..2018-07-09)
+1. Comments to [merges since last VC](https://github.com/nest/nest-simulator/pulls?utf8=%E2%9C%93&q=is%3Apr+merged%3A2018-06-11..2018-07-09)
