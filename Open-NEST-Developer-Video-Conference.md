@@ -1,6 +1,7 @@
 ## 2018
-* [Monday 25 June 2018, 11.30-12.30 CEST](2018-06-25-Open-NEST-Developer-Video-Conference)
-* **[Monday 11 June 2018, 11.30-12.30 CEST](2018-06-11-Open-NEST-Developer-Video-Conference)**
+* **[Monday 9 July 2018, 11.30-12.30 CEST](2018-07-09-Open-NEST-Developer-Video-Conference)**
+* *No VC on 25 June 2018 ([NEST Conference 2018](https://indico-jsc.fz-juelich.de/event/71/))*
+* [Monday 11 June 2018, 11.30-12.30 CEST](2018-06-11-Open-NEST-Developer-Video-Conference)
 * [Monday 28 May 2018, 11.30-12.30 CEST](2018-05-28-Open-NEST-Developer-Video-Conference)
 * [Monday 14 May 2018, 11.30-12.30 CEST](2018-05-14-Open-NEST-Developer-Video-Conference)
 * *No VC on 30 April 2018*
