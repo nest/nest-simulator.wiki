@@ -15,4 +15,5 @@
    * last PRs to be included in 2.16
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
    * review of high-prio issues, current bugs and some other selections
+   * labeling
    * assignments
