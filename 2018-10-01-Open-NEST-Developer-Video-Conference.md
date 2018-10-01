@@ -23,4 +23,5 @@
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
    * updates and discussion of all PRs, explanations and related projects
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+   * brief discussion of currently failing build because of Travis-CI log message issue (to be handled in [Extend and improve CI](https://github.com/nest/nest-simulator/projects/4) project)
    * (discussion skipped due to end of meeting)
