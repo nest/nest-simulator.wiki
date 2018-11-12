@@ -6,5 +6,13 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2018/date.html)
+   * discussion of excessive spam on nest_user-owner
+   * all requests handled
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+   * NEST3 Project discussed
+   * discussed sorting of issues to github Projects
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+
+# NEST Conference 2019
+
+The next NEST Conference will be held on *24.-25. June at Ås, Norway* SAVE THE DATE!
