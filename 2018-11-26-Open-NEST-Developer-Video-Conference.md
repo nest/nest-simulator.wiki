@@ -8,8 +8,10 @@
 1. Review of of [Spike: A GPU Optimised Spiking Neural Network Simulator](https://www.biorxiv.org/content/biorxiv/early/2018/11/06/461160.full.pdf)
    * Comparison of different simulators (including NEST) with a couple of benchmarks (Vogels-Abott, Brunel)
    * NEST @ d175510, 2.16 release
-   * There was a PR making plasticity faster (#1030), what would be the result with this PR 
+   * There was a PR making plasticity faster [#1030](https://github.com/nest/nest-simulator/pull/1030), what would be the result with this PR 
    * Rerun the cases
 1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2018/date.html)
+   * All discussed
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+   * All labeled
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
