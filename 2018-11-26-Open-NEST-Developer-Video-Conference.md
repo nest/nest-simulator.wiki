@@ -15,3 +15,4 @@
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
    * All labeled
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+   * [#1043](https://github.com/nest/nest-simulator/issues/1043) is critical
