@@ -1,7 +1,12 @@
+## 2019
+
+* [Monday 21 January 2019, 11.30-12.30 CEST](2019-01-21-Open-NEST-Developer-Video-Conference)
+* **[Monday 7 January 2019, 11.30-12.30 CEST](2019-01-07-Open-NEST-Developer-Video-Conference)**
+
 ## 2018
 
 * *No VC on 24 December 2018 (Christmas)*
-* **[Monday 10 December 2018, 11.30-12.30 CEST](2018-12-10-Open-NEST-Developer-Video-Conference)**
+* [Monday 10 December 2018, 11.30-12.30 CEST](2018-12-10-Open-NEST-Developer-Video-Conference)
 * [Monday 26 November 2018, 11.30-12.30 CEST](2018-11-26-Open-NEST-Developer-Video-Conference)
 * [Monday 12 November 2018, 11.30-12.30 CEST](2018-11-12-Open-NEST-Developer-Video-Conference)
 * [Monday 29 October 2018, 11.30-12.30 CEST](2018-10-29-Open-NEST-Developer-Video-Conference)
