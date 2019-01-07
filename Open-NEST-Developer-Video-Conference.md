@@ -1,5 +1,7 @@
+
 ## 2019
 
+* [Monday 4 February 2019, 11.30-12.30 CEST](2019-02-04-Open-NEST-Developer-Video-Conference)
 * [Monday 21 January 2019, 11.30-12.30 CEST](2019-01-21-Open-NEST-Developer-Video-Conference)
 * **[Monday 7 January 2019, 11.30-12.30 CEST](2019-01-07-Open-NEST-Developer-Video-Conference)**
 
@@ -38,7 +40,7 @@
 * [Monday 27 November 2017, 11.30-12.30 CET](2017-11-27-Open-NEST-Developer-Video-Conference)
 * [Monday 13 November 2017, 11.30-12.30 CET](2017-11-13-Open-NEST-Developer-Video-Conference)
 * [Monday 30 October 2017, 11.30-12.30 CET](2017-10-30-Open-NEST-Developer-Video-Conference)
-* *No VC on 16 October (HBP Summit)*
+* *No VC on 16 October 2017 (HBP Summit)*
 * [Monday 2 October 2017, 11.30-12.30 CEST](2017-10-02-Open-NEST-Developer-Video-Conference)
 * [Monday 18 September 2017, 11.30-12.30 CEST](2017-09-18-Open-NEST-Developer-Video-Conference)
 * [Monday 4 September 2017, 11.30-12.30 CEST](2017-09-04-Open-NEST-Developer-Video-Conference)
@@ -70,12 +72,10 @@
 * [Monday 19 September 2016, 11.30-12.30 CEST](2016-09-19-Open-NEST-Developer-Video-Conference)
 * [Monday 5 September 2016, 11.30-12.30 CEST](2016-09-05-Open-NEST-Developer-Video-Conference)
 * [Monday 22 August 2016, 11.30-12.30 CEST](2016-08-22-Open-NEST-Developer-Video-Conference)
+* [Monday 15 August 2016, 11.30-12.30 CEST](2016-08-15-Open-NEST-Developer-Video-Conference)
 * [Monday 8 August 2016, 11.30-12.30 CEST](2016-08-08-Open-NEST-Developer-Video-Conference)
 * [Monday 25 July 2016, 11.30-12.30 CEST](2016-07-25-Open-NEST-Developer-Video-Conference)
 * [Monday 11 July 2016, 11.30-12.30 CEST](2016-07-11-Open-NEST-Developer-Video-Conference)
 * [Monday 27 June 2016, 11.30-12.30 CEST](2016-06-27-Open-NEST-Developer-Video-Conference)
 * [Monday 13 June 2016, 11.30-12.30 CEST](2016-06-13-Open-NEST-Developer-Video-Conference)
 
-***
-
-* [template agenda](template-vc-meeting-agenda)

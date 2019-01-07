@@ -1,0 +1,7 @@
+
+agenda:
+    # template agenda (Jinja2 template)
+    template: templates/template-vc-meeting-agenda.md
+
+    # how many weeks to cover when updating the toc
+    update_week_range: 5
