@@ -7,7 +7,6 @@
 
 ## User Contributed Modules:
 
-   * [IGITUGraz/SpikeDetectorFuse](/IGITUGraz/SpikeDetectorFuse) The nest module that implements a spike detector that terminates the simulation on large spiking
    * [IGITUGraz/spore-nest-module](/IGITUGraz/spore-nest-module) Synaptic Plasticity with Online Reinforcement learning
    * [flinz/nest-module-STDPStructplast](/flinz/nest-module-STDPStructplast) Module for the NEST simulator (<a href="https://github.com/nest/nest-simulator">https://github.com/nest/nest-simulator</a>) that adds a combined STDP and structural plast…
    * [zifeo/nest-stdpmodule](/zifeo/nest-stdpmodule) A generalizable model of spike-timing dependent plasticity for the Neural Simulation Tool (NEST).
