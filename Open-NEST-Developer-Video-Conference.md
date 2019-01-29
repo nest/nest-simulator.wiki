@@ -1,6 +1,8 @@
 
 ## 2019
 
+* [Monday 4 March 2019, 11.30-12.30 CEST](2019-03-04-Open-NEST-Developer-Video-Conference)
+* [Monday 18 February 2019, 11.30-12.30 CEST](2019-02-18-Open-NEST-Developer-Video-Conference)
 * **[Monday 4 February 2019, 11.30-12.30 CEST](2019-02-04-Open-NEST-Developer-Video-Conference)**
 * [Monday 21 January 2019, 11.30-12.30 CEST](2019-01-21-Open-NEST-Developer-Video-Conference)
 * [Monday 7 January 2019, 11.30-12.30 CEST](2019-01-07-Open-NEST-Developer-Video-Conference)
