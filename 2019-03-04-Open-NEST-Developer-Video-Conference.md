@@ -2,10 +2,11 @@
 [list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
 [next](https://github.com/nest/nest-simulator/wiki/2019-03-18-Open-NEST-Developer-Video-Conference)
 
-### Agenda
+### Skipped
 
-1. Welcome
-1. Review of [NEST User Mailing List](http://mail.nest-initiative.org/cgi-bin/mailman/private/nest_user/2019/date.html)
-1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
-1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+This monday is [Rosenmontag](https://en.wikipedia.org/wiki/Carnival#%22Rheinische%22_Carnival_(Fasnacht,_Fasnet,_Fastabend,_Fastelovend,_Fasteleer,_Fasching))
+
+🎠 Enjoy 👏 these 🎵 days 🎶!
+
+🍻 HELAU 🎉 and 🍺 ALAAF 🎊!
 
