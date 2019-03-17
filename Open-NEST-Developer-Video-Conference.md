@@ -2,7 +2,7 @@
 ## 2019
 
 * **[Monday 18 March 2019, 11.30-12.30 CEST](2019-03-18-Open-NEST-Developer-Video-Conference)**
-* *No VC on 4 March 2019 (Rosenmontag)*
+* *No VC on 4 March 2019 ([Rosenmontag](https://en.wikipedia.org/wiki/Carnival#%22Rheinische%22_Carnival_(Fasnacht,_Fasnet,_Fastabend,_Fastelovend,_Fasteleer,_Fasching)))*
 * [Monday 18 February 2019, 11.30-12.30 CEST](2019-02-18-Open-NEST-Developer-Video-Conference)
 * [Monday 4 February 2019, 11.30-12.30 CEST](2019-02-04-Open-NEST-Developer-Video-Conference)
 * [Monday 21 January 2019, 11.30-12.30 CEST](2019-01-21-Open-NEST-Developer-Video-Conference)
