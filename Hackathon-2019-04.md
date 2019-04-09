@@ -3,4 +3,4 @@
 Checklist for this hackathon
 
 *  [ ] work on PRs #...
-*  [ ] review of all issues
+*  [x] review of all issues
