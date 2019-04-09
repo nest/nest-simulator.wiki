@@ -1,6 +1,7 @@
-# ToDo
+# Hackathon 2019/04
 
-Checklist for this hackathon
+## Interactive Checklist 
 
-*  [ ] work on PRs #...
-*  [x] review of all issues
+* [ ] review of all issues (done 0-800)
+* [ ] move nest-3 branch to nest/nest-simulator
+* [ ] work on PRs #...
