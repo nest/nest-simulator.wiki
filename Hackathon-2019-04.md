@@ -1,5 +1,3 @@
-# Hackathon 2019/04
-
 ## Interactive Checklist 
 
 * [ ] review of all issues (done 0-800)
