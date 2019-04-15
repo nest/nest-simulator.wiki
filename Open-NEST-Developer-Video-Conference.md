@@ -1,3 +1,4 @@
+Check out the [details how to join](Connection Details)!
 
 ## 2019
 
