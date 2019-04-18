@@ -5,5 +5,6 @@
 * Handle the first issues with Charl (since they come from me) [Tanguy]
 * Source code directory layout reorganisation [Charl]
 * Make sure all conductance-based implementations are up and working, notably with new trigonometric functions ion concentrations [Tanguy]
+* Convert all PyNEST tests to Py.test [Jochen, Charl]
 
 
