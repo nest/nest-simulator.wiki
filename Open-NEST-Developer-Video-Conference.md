@@ -3,8 +3,8 @@ Check out the [details how to join](Connection-Details)!
 ## 2019
 
 * [Monday 13 May 2019, 11.30-12.30 CEST](2019-05-13-Open-NEST-Developer-Video-Conference)
-* [Monday 29 April 2019, 11.30-12.30 CEST](2019-04-29-Open-NEST-Developer-Video-Conference)
-* **[Monday 15 April 2019, 11.30-12.30 CEST](2019-04-15-Open-NEST-Developer-Video-Conference)**
+* **[Monday 29 April 2019, 11.30-12.30 CEST](2019-04-29-Open-NEST-Developer-Video-Conference)**
+* [Monday 15 April 2019, 11.30-12.30 CEST](2019-04-15-Open-NEST-Developer-Video-Conference)
 * [Monday 1 April 2019, 11.30-12.30 CEST](2019-04-01-Open-NEST-Developer-Video-Conference)
 * [Monday 18 March 2019, 11.30-12.30 CEST](2019-03-18-Open-NEST-Developer-Video-Conference)
 * *No VC on 4 March 2019 ([Rosenmontag](https://en.wikipedia.org/wiki/Carnival#%22Rheinische%22_Carnival_(Fasnacht,_Fasnet,_Fastabend,_Fastelovend,_Fasteleer,_Fasching)))*
