@@ -1,3 +1,5 @@
+![NEST Logo](https://nest-simulator.org/downloads/wiki/nest-wiki-open-meeting-page.png)
+
 Check out the [details how to join](Connection-Details)!
 
 ## 2019
