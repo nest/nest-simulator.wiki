@@ -1,3 +1,4 @@
+![NEST Logo](https://nest-simulator.org/downloads/wiki/nest-wiki-main-page.png)
 
 ### Developer Information
 
