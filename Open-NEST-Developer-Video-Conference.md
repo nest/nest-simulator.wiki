@@ -4,6 +4,8 @@ Check out the [details how to join](Connection-Details)!
 
 ## 2019
 
+* [Monday 10 June 2019, 11.30-12.30 CEST](2019-06-10-Open-NEST-Developer-Video-Conference)
+* [Monday 27 May 2019, 11.30-12.30 CEST](2019-05-27-Open-NEST-Developer-Video-Conference)
 * [Monday 13 May 2019, 11.30-12.30 CEST](2019-05-13-Open-NEST-Developer-Video-Conference)
 * **[Monday 29 April 2019, 11.30-12.30 CEST](2019-04-29-Open-NEST-Developer-Video-Conference)**
 * [Monday 15 April 2019, 11.30-12.30 CEST](2019-04-15-Open-NEST-Developer-Video-Conference)
