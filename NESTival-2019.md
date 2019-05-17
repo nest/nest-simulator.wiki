@@ -8,5 +8,7 @@
 * Make sure all conductance-based implementations are up and working, notably with new trigonometric functions ion concentrations [Tanguy]
 * Convert all PyNEST tests to Py.test [Jochen, Charl]
 * All the issues that are assigned to $me (start from the top!) [Charl]
+* PR's and issues assigned to me [Guido]
+* Discussion on NEST internal data structures and opportunities for acceleration [Guido, Susanne, Jari, Markus]
 
 
