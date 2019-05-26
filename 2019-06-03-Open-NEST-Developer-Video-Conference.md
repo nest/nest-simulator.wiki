@@ -1,6 +1,6 @@
 [previous](https://github.com/nest/nest-simulator/wiki/2019-05-13-Open-NEST-Developer-Video-Conference) |
 [list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
-[next](https://github.com/nest/nest-simulator/wiki/2019-06-10-Open-NEST-Developer-Video-Conference)
+[next](https://github.com/nest/nest-simulator/wiki/2019-06-24-Open-NEST-Developer-Video-Conference)
 
 ### Agenda
 
