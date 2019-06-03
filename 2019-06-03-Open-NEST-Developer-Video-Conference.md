@@ -12,7 +12,6 @@
      * scaling and shifting can be done mathematically intuitive `3+4.2*nest.random.exponental(..)` including basic functions taking distributions as parameters.
      * spatial parameters available for modification of random distributions
    * benchmarked node creation and connection times with different types and numbers of parameters
-   * 
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
    * PR for NEST on Mac documentation ongoing #1204
    * modification of back-end parameters will be discussed on Hackathon
