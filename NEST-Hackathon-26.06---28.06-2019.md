@@ -4,7 +4,7 @@ When: 26.06 - 28.06 2019
 
 ## Participants
 
--  Alice
+-  [@AliceGem](https://github.com/AliceGem)
 
 -  [@clinssen](https://github.com/clinssen)
 
