@@ -1,7 +1,3 @@
-# NEST Hackathon
-
-
-
 Where: NMBU, Ås, Norway
 
 When: 26.06 - 28.06 2019
