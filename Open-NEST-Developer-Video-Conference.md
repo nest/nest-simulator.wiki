@@ -5,8 +5,8 @@ Check out the [details how to join](Connection-Details)!
 ## 2019
 
 * [Monday 5 August 2019, 11.30-12.30 CEST](2019-08-05-Open-NEST-Developer-Video-Conference)
-* [Monday 22 July 2019, 11.30-12.30 CEST](2019-07-22-Open-NEST-Developer-Video-Conference)
-* **[Monday 8 July 2019, 11.30-12.30 CEST](2019-07-08-Open-NEST-Developer-Video-Conference)**
+* **[Monday 22 July 2019, 11.30-12.30 CEST](2019-07-22-Open-NEST-Developer-Video-Conference)**
+* [Monday 8 July 2019, 11.30-12.30 CEST](2019-07-08-Open-NEST-Developer-Video-Conference)
 * [Monday 24 June 2019, 11.30-12.30 CEST](2019-06-24-Open-NEST-Developer-Video-Conference) *([NEST Conference 2019](https://www.nest-simulator.org/conference))*
 * *No VC on 10 June 2019 ([Pentecost](https://en.wikipedia.org/wiki/Pentecost))*
 * [Monday 3 June 2019, 11.30-12.30 CEST](2019-06-03-Open-NEST-Developer-Video-Conference) *(out-of-phase)*
