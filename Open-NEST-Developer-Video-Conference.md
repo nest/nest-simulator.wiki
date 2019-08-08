@@ -1,7 +1,11 @@
 ![NEST Logo](https://nest-simulator.org/downloads/wiki/nest-wiki-open-meeting-page.png)
 
+The NEST open user and developer video conference is meant to be a forum for discussing
+open issues and new developments and presenting use cases and their implementation.
+
 Check out the [details how to join](Connection-Details)!
 
+# Protocols of past meetings
 ## 2019
 
 * [Monday 19 August 2019, 11.30-12.30 CEST](2019-08-05-Open-NEST-Developer-Video-Conference)
