@@ -23,3 +23,4 @@ Topic: NEST 3.0
 - nestio stuff?
 - Do we have support for Dry-run mode with nest-3?
 - New random number generator?
+- Any NESTML changes necessary?
