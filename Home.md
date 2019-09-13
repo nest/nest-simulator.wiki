@@ -11,7 +11,7 @@ Occasionally subgroups of developers gather for some days or a week of dedicated
 * [Hackathon 2019/04](https://github.com/nest/nest-simulator/wiki/Hackathon-2019-04) (Jülich)
 * [NESTival 2019/06](https://github.com/nest/nest-simulator/wiki/NESTival-2019) (Meßstetten)
 * [Hackathon 2019/06](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-26.06---28.06-2019) (Aas)
-* [Hackathon 2019/09](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-09.09---13.09-2019) (Juelich)
+* [Hackathon 2019/09](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-09.09-13.09-2019) (Juelich)
 
 On Github we use an [[issue labeling scheme]] to sort and organize issues and pull-requests.
 
