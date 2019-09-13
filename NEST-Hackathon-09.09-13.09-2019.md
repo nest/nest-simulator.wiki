@@ -2,29 +2,6 @@ Where: Jüelich, Germany
 
 When: 09.09 - 13.09 2019
 
-Topic: NEST 3.0
-
-## Hackathon Agenda:
-- Short introduction to NEST 3.0
-- Discussion
-- Hacking
-
-## Things that need to be discussed:
-- How do we best do the review?
-- Remove [RestoreNodes](https://github.com/nest/nest-simulator/issues/1275)?
-- How to fix TODO 480/TODO 481
-- Documentation (with Jessica and those who want)
-- nestio?
-- Go through issues on [NEST 3.0 Milestone](https://github.com/nest/nest-simulator/milestone/2) and see what is addressed, and what should be addressed?
-
-## Things that need to be done:
-- Review everything!
-- All the stuff on the nest-3 branch fixes [project page](https://github.com/nest/nest-simulator/projects/12)
-- nestio stuff?
-- Do we have support for Dry-run mode with nest-3?
-- New random number generator?
-- Any NESTML changes necessary?
-
 ## Participants
 
 - Abigail
@@ -68,11 +45,25 @@ Topic: NEST 3.0
 
 - Removed irrelevant todo @hakonsbm
 
+- Use index instead of long for gid @stinebuu
+
+- Use counter instead of clocktime for fingerprint @stinebuu
+
 - Removed ConnectLayers from PyNEST @hakonsbm
 
 - Moved SLI functions relating to spatial positions @hakonsbm
 
+- PyNEST functions should only take GIDCollections @stinebuu
+
 - Refactored sparse_node_array to use BlockVector @hakonsbm
+
+- Rename cached_ntree_gc_ and cached_vector_gc_ to cached_ntree_md_ and cached_vector_md_ to better illustrate what they are @stinebuu
+
+- Removed outdated documentation @stinebuu
+
+- Iterating a GIDCollection returns a GIDCollection on Python level. @stinebuu
+
+- removed supports precise spikes flag, as we have precise models. @stinebuu
 
 ### Commits for NESTio merge
 
