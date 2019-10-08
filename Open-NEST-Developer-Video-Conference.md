@@ -9,9 +9,12 @@ Below you find the minutes of past meetings.
 
 ## 2019
 
+* [Monday 28 October 2019, 11.30-12.30 CEST](2019-10-28-Open-NEST-Developer-Video-Conference)
+* **[Monday 14 October 2019, 11.30-12.30 CEST](2019-10-14-Open-NEST-Developer-Video-Conference)**
+* [Monday 30 September 2019, 11.30-12.30 CEST](2019-09-30-Open-NEST-Developer-Video-Conference)
 * [Monday 16 September 2019, 11.30-12.30 CEST](2019-09-16-Open-NEST-Developer-Video-Conference)
 * [Monday 2 September 2019, 11.30-12.30 CEST](2019-09-02-Open-NEST-Developer-Video-Conference)
-* **[Monday 19 August 2019, 11.30-12.30 CEST](2019-08-19-Open-NEST-Developer-Video-Conference)**
+* [Monday 19 August 2019, 11.30-12.30 CEST](2019-08-19-Open-NEST-Developer-Video-Conference)
 * [Monday 5 August 2019, 11.30-12.30 CEST](2019-08-05-Open-NEST-Developer-Video-Conference)
 * [Monday 22 July 2019, 11.30-12.30 CEST](2019-07-22-Open-NEST-Developer-Video-Conference)
 * [Monday 8 July 2019, 11.30-12.30 CEST](2019-07-08-Open-NEST-Developer-Video-Conference)
