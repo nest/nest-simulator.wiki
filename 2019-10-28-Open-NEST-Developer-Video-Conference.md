@@ -16,7 +16,7 @@
    * construction time of networks is an important topic for many parameter space searches
    * "Open Source Tools" speed-dating, presented NEST in open-mic session afterwards
 
-1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls
+1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
    * all PRs status discussed, rewiewers pinged
 
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
