@@ -5,6 +5,7 @@
 ### Agenda
 
 1. Welcome
+1. Planning of [HBP High-Level Support Event in Heidelberg](https://www.humanbrainproject.eu/en/education/participatecollaborate/infrastructure-events-trainings/) next month
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
