@@ -36,7 +36,7 @@ rule update_all:
         public = 'Open-NEST-Developer-Video-Conference.md'
     shell:
         '''
-        diff -y {params.public} {input} && echo "Table of contents is current." || cp -iv {input} {params.public}
+        diff -u {params.public} {input} && echo "Table of contents is current." || cp -iv {input} {params.public}
         '''
 
 rule month:
