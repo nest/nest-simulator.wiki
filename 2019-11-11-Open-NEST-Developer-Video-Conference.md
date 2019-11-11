@@ -6,7 +6,10 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
+   * all new emails discussed
+   * spammers were removed from list 
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+   * all PRs handled, merged #1299 and #1244.
 1. News on [NEST-Desktop](https://nest-desktop.readthedocs.io)
    * docs now available
    * available to play around on HBP infrastructure
