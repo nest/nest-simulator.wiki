@@ -7,5 +7,12 @@
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+1. News on [NEST-Desktop](https://nest-desktop.readthedocs.io)
+   * docs now available
+   * available to play around on HBP infrastructure
+   * now in ver 2.2.0
+   * color gradients for spacial activity displays
+   * connectors now support fixed list of targets
+   * uploads/downloads of simulation protocols
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
 
