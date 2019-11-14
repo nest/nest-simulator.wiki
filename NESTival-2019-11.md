@@ -1,7 +1,8 @@
 ## Topics
 
 * documentation infrastructure for NEST, NESTML, NEST-Desktop, …
-  * issue #1317 - missing documentation module > redirect people to NESTML?
+  * issue #1317 - missing documentation module > redirect people to NESTML in docs for 
+     module creation?
   * visibility of NESTML / NESTDesktop on NEST
   * ...
 * automatic generation of images from pynest/examples 
