@@ -3,6 +3,7 @@
 * documentation infrastructure for NEST, NESTML, NEST-Desktop, …
   * issue #1317 - missing documentation module > redirect people to NESTML in docs for 
      module creation?
+  * N.B. NESTML is migrating all documentation to readthedocs; theme will be consistent with NEST-simulator. Work-in-progress PR: https://github.com/nest/nestml/pull/517
   * visibility of NESTML / NESTDesktop on NEST
   * ...
 * automatic generation of images from pynest/examples 
