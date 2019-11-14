@@ -29,6 +29,7 @@
   * add toc 
 * styleguide review, discussion
   * [wip here](https://github.com/jessica-mitchell/nest-simulator/blob/nest_styleguide/doc/styleguide/styleguide.rst)
+  * [output](https://nest-test.readthedocs.io/en/nest_styleguide/styleguide/styleguide.html)
 * contribution guidelines discussion
   * [wip here](https://github.com/jessica-mitchell/nest-simulator/tree/new_user_contribute/doc/contribute)
 * include linting (vale - github action, discussion)
