@@ -27,7 +27,11 @@
   * reorganize/categorize models
   * add toc 
 * styleguide review, discussion
+  * [wip here](https://github.com/jessica-mitchell/nest-simulator/blob/nest_styleguide/doc/styleguide/styleguide.rst)
 * contribution guidelines discussion
+  * [wip here](https://github.com/jessica-mitchell/nest-simulator/tree/new_user_contribute/doc/contribute)
 * include linting (vale - github action, discussion)
+  * example [here](https://github.com/jessica-mitchell/test_the_docs/commit/203b53f4e14fa84d67231082b9cc882890beb4d1)
 * analytics - matomo implementation
 * documentation web page layout
+* reviewing/ editing docs workflow improvement ideas
