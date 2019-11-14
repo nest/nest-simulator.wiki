@@ -1,5 +1,32 @@
 ## Topics
 
 * documentation infrastructure for NEST, NESTML, NEST-Desktop, …
-  * automatic generation of files in doc/examples from changed examples 
-* NEST3 related documentation updates
+  * issue #1317 - missing documentation module > redirect people to NESTML?
+  * visibility of NESTML / NESTDesktop on NEST
+  * ...
+* automatic generation of images from pynest/examples 
+   * how to automatically build images and link them to generated examples
+* NEST3 related documentation updates  
+  * name changes
+  * remove nest3 incompatible documentation (including updating links)
+  * include nestio into guide for nest 3 conversion 
+  * improve text, and general review of nest 3 docs
+  * ensure both html and  pdf build are working
+* integrating documentation into release workflow 
+  * discussion - what all needs to be checked in the documentation before release 
+  * running scripts (convert markup to proper links, check links ...)
+* [PR #1274](https://github.com/nest/nest-simulator/pull/1274) pynest mock 
+* [PR #1262](https://github.com/nest/nest-simulator/pull/1262) install NEST instructions 
+  * FAQ / troubleshooting, discussion
+* [PR #1139](https://github.com/nest/nest-simulator/pull/1139) pynest templates
+* [PR #1336](https://github.com/nest/nest-simulator/pull/1336) autogenerate examples
+  * organize examples/provide description
+* nest models
+  * remove SLI examples
+  * reorganize/categorize models
+  * add toc 
+* styleguide review, discussion
+* contribution guidelines discussion
+* include linting (vale - github action, discussion)
+* analytics - matomo implementation
+* documentation web page layout
