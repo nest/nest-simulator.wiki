@@ -34,4 +34,7 @@
   * example [here](https://github.com/jessica-mitchell/test_the_docs/commit/203b53f4e14fa84d67231082b9cc882890beb4d1)
 * analytics - matomo implementation
 * documentation web page layout
+  * more visually appealing main page (showcase model types, certain topics, etc)
+  * consider EPPO (every page is page one) in structure
+  * better integration of nest-simulator website and docs
 * reviewing/ editing docs workflow improvement ideas
