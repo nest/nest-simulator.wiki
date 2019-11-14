@@ -7,6 +7,8 @@
   * ...
 * automatic generation of images from pynest/examples 
    * how to automatically build images and link them to generated examples
+   * [PR #1336](https://github.com/nest/nest-simulator/pull/1336) autogenerate examples
+     * organize examples/provide description
 * NEST3 related documentation updates  
   * name changes
   * remove nest3 incompatible documentation (including updating links)
@@ -20,8 +22,7 @@
 * [PR #1262](https://github.com/nest/nest-simulator/pull/1262) install NEST instructions 
   * FAQ / troubleshooting, discussion
 * [PR #1139](https://github.com/nest/nest-simulator/pull/1139) pynest templates
-* [PR #1336](https://github.com/nest/nest-simulator/pull/1336) autogenerate examples
-  * organize examples/provide description
+
 * nest models
   * remove SLI examples
   * reorganize/categorize models
