@@ -41,3 +41,7 @@
   * consider EPPO (every page is page one) in structure
   * better integration of nest-simulator website and docs
 * reviewing/ editing docs workflow improvement ideas
+* glossary of terms for NEST
+  * abbreviations/acronyms
+  * terms for comp neuroscience
+  * one glossary for all docs or separate glossaries for specific topics?
