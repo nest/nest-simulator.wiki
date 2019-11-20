@@ -19,6 +19,7 @@
 * integrating documentation into release workflow 
   * discussion - what all needs to be checked in the documentation before release 
   * running scripts (convert markup to proper links, check links ...)
+  * ensure that readthedocs automatically updates master with every merge / likewise for releases
 * [PR #1274](https://github.com/nest/nest-simulator/pull/1274) pynest mock 
 * [PR #1262](https://github.com/nest/nest-simulator/pull/1262) install NEST instructions 
   * FAQ / troubleshooting, discussion
