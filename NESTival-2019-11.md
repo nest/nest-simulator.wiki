@@ -1,5 +1,6 @@
 ## Topics
 
+* go through cii doc related questions
 * documentation infrastructure for NEST, NESTML, NEST-Desktop, …
   * issue #1317 - missing documentation module > redirect people to NESTML in docs for 
      module creation?
