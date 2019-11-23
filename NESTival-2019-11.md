@@ -23,7 +23,7 @@
   * ensure that readthedocs automatically updates master with every merge / likewise for releases
 * [PR #1274](https://github.com/nest/nest-simulator/pull/1274) pynest mock 
 * [PR #1262](https://github.com/nest/nest-simulator/pull/1262) install NEST instructions 
-  * FAQ / troubleshooting, discussion
+  * --> Reviewed and worked on by JME (See [PR](https://github.com/jessica-mitchell/nest-simulator/pull/8))
 * [PR #1139](https://github.com/nest/nest-simulator/pull/1139) pynest templates
 
 * nest models
