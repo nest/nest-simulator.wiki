@@ -14,7 +14,7 @@ When: 21.11 - 25.11.2019
 
 ## Changes to code/docs
 
-### Pull requests ( merged and progress made)
+### Pull requests 
 
 **Merged:**
 
