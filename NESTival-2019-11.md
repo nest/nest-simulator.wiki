@@ -25,6 +25,7 @@
 * [PR #1262](https://github.com/nest/nest-simulator/pull/1262) install NEST instructions 
   * --> Reviewed and worked on by JME (See [PR](https://github.com/jessica-mitchell/nest-simulator/pull/8))
 * [PR #1139](https://github.com/nest/nest-simulator/pull/1139) pynest templates
+  * --> Reviewed by Stine
 
 * nest models
   * remove SLI examples
