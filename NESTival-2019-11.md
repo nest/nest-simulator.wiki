@@ -1,3 +1,65 @@
+Where: Messstetten, Germany
+
+When: 21.11 - 25.11.2019
+
+## Participants
+
+- Dennis
+- Håkon
+- Jessica
+- Jochen
+- Steffen
+- Stine
+
+
+## Changes to code/docs
+
+### Pull requests ( merged and progress made)
+
+**Merged:**
+
+- #1262
+- #1312
+- #1336
+- #1342
+- #1344
+
+**In progress:** 
+
+- #1346
+- #1341
+- #1274
+- #1345
+- #1139
+- #1340
+
+
+### PR/Commits for NEST3 merge
+
+- Renamed GIDCollection to NodeCollection @hakonsbm
+
+- Updated tests for modified ascii output file headers @hakonsbm
+
+- Renamed Connectome to SynapseCollection @hakonsbm
+
+- Renamed GID to node ID @hakonsbm
+
+
+
+
+## Further developments
+
+- improve cpp documentation 
+
+### Discussions
+
+
+
+
+## What's next
+
+- finalize NEST 3 hackathon
+
 ## Topics
 
 * go through cii doc related questions
