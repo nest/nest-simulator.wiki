@@ -18,22 +18,22 @@ When: 21.11 - 25.11.2019
 
 **Merged:**
 
-- [#1262](https://github.com/nest/nest-simulator/pull/1262)
-- [#1312](https://github.com/nest/nest-simulator/pull/1312)
-- [#1336](https://github.com/nest/nest-simulator/pull/1336)
-- [#1342](https://github.com/nest/nest-simulator/pull/1342)
-- [#1344](https://github.com/nest/nest-simulator/pull/1344)
-- [#1346](https://github.com/nest/nest-simulator/pull/1346)
+- [#1262](https://github.com/nest/nest-simulator/pull/1262) @jessica-mitchell
+- [#1312](https://github.com/nest/nest-simulator/pull/1312) @steffengraber
+- [#1336](https://github.com/nest/nest-simulator/pull/1336) @jessica-mitchell
+- [#1342](https://github.com/nest/nest-simulator/pull/1342) @jougs
+- [#1344](https://github.com/nest/nest-simulator/pull/1344) @jessica-mitchell
+- [#1346](https://github.com/nest/nest-simulator/pull/1346) @steffengraber
 
 **In progress:** 
 
 
-- [#1341](https://github.com/nest/nest-simulator/pull/1341)
+- [#1341](https://github.com/nest/nest-simulator/pull/1341) @terhorstd
 - [#1274](https://github.com/nest/nest-simulator/pull/1274) 
    - Pynest mock Python 2 compatibility @hakonsbm 
-- [#1345](https://github.com/nest/nest-simulator/pull/1345)
-- [#1139](https://github.com/nest/nest-simulator/pull/1139)
-- [#1340](https://github.com/nest/nest-simulator/pull/1340)
+- [#1345](https://github.com/nest/nest-simulator/pull/1345) @jougs
+- [#1139](https://github.com/nest/nest-simulator/pull/1139) @jessica-mitchell
+- [#1340](https://github.com/nest/nest-simulator/pull/1340) @steffengraber
 
 
 ### PR/Commits for NEST3 merge
@@ -50,9 +50,9 @@ When: 21.11 - 25.11.2019
 
 ## Further developments
 
-- improve cpp documentation 
+- improve cpp documentation @terhorstd
  [TODO] - update model files based on Jochen's changes
-- update requirements info
+- update requirements info @steffengraber
  [TODO] - update doc/README.rst
 
 ### Discussions
