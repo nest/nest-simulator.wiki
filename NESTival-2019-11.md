@@ -21,6 +21,7 @@ When: 21.11 - 25.11.2019
 - [#1262](https://github.com/nest/nest-simulator/pull/1262) @jessica-mitchell
 - [#1312](https://github.com/nest/nest-simulator/pull/1312) @steffengraber
 - [#1336](https://github.com/nest/nest-simulator/pull/1336) @jessica-mitchell
+- [#1340](https://github.com/nest/nest-simulator/pull/1340) @steffengraber
 - [#1342](https://github.com/nest/nest-simulator/pull/1342) @jougs
 - [#1344](https://github.com/nest/nest-simulator/pull/1344) @jessica-mitchell
 - [#1346](https://github.com/nest/nest-simulator/pull/1346) @steffengraber
@@ -33,7 +34,6 @@ When: 21.11 - 25.11.2019
    - Pynest mock Python 2 compatibility @hakonsbm 
 - [#1345](https://github.com/nest/nest-simulator/pull/1345) @jougs
 - [#1139](https://github.com/nest/nest-simulator/pull/1139) @jessica-mitchell
-- [#1340](https://github.com/nest/nest-simulator/pull/1340) @steffengraber
 
 
 ### PR/Commits for NEST3 merge
