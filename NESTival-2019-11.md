@@ -1,6 +1,7 @@
 Where: Messstetten, Germany
 
 When: 21.11 - 24.11.2019 
+
 (additional work at CodeJam Heidelberg 25.11-28.11.2019)
 
 ## Participants
