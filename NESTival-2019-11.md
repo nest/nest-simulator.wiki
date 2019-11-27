@@ -50,7 +50,8 @@ When: 21.11 - 24.11.2019
 ## Further developments
 
 - improve cpp documentation @jougs 
-   - script written to generate nice restructured text with flexibilty to arrange models wit keywords @terhorstd 
+   - script written to generate nice restructured text with flexibilty to arrange models wit keywords @terhorstd
+   - https://github.com/terhorstd/nest-simulator/tree/nest-3-doc-generator 
 - test installation for nest-3 @steffengraber
 
 * include nestio into guide for nest 3 conversion  (wip)
