@@ -39,6 +39,7 @@ rule update_all:
         diff -u {params.public} {input} && echo "Table of contents is current." || cp -iv {input} {params.public}
         git status
         echo "adding all files to the commit... (press CTRL-C to abort or ENTER to confirm)"
+        read foo
         git add .
         git status
         git ci -m "extended list of video conferences"
