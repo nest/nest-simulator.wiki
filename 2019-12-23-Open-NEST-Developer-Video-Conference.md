@@ -2,10 +2,8 @@
 [list](https://github.com/nest/nest-simulator/wiki/Open-NEST-Developer-Video-Conference) |
 [next](https://github.com/nest/nest-simulator/wiki/2020-01-06-Open-NEST-Developer-Video-Conference)
 
-### Agenda
+## :santa: Ho ho ho... 
 
-1. Welcome
-1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
-1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
-1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+## Merry Christmas to eveyone! 
 
+:candle: :gift_heart: :package: :gift: :candy: :candle: :bell:  :christmas_tree: :snowman_with_snow: :eight_spoked_asterisk: 
