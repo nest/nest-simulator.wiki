@@ -13,5 +13,6 @@ This page lists user contributed modules that can be found on github. If you
    * [IGITUGraz/spore-nest-module](/IGITUGraz/spore-nest-module) Synaptic Plasticity with Online Reinforcement learning
    * [flinz/nest-module-STDPStructplast](/flinz/nest-module-STDPStructplast) Module for the NEST simulator (<a href="https://github.com/nest/nest-simulator">https://github.com/nest/nest-simulator</a>) that adds a combined STDP and structural plast…
    * [zifeo/nest-stdpmodule](/zifeo/nest-stdpmodule) A generalizable model of spike-timing dependent plasticity for the Neural Simulation Tool (NEST).
+   * [dbbs-lab/cereb-nest](/dbbs-lab/cereb-nest) Module for NEST simulator developed in the Project CerebNEST, aiming to recreate and simulate in NEST realistic cerebellar-inspired models.
 
 This page was automatically generated.
