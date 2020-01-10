@@ -40,7 +40,7 @@ rule update_all:
         git status
         echo "adding all files to the commit... (press CTRL-C to abort or ENTER to confirm)"
         read foo
-        git add . --exclude {input}
+        git add .
         git status
         git ci -m "extended list of video conferences"
         echo "ready to push updates to the wiki!"
