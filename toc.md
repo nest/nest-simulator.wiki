@@ -1,0 +1,118 @@
+![NEST Logo](https://nest-simulator.org/downloads/wiki/nest-wiki-open-meeting-page.png)
+
+The NEST open user and developer video conference is meant to be a forum for discussing
+open issues and new developments and presenting use cases and their implementation.
+
+Check out the [details how to join](Connection-Details)!
+
+Below you find the minutes of past meetings.
+
+## 2020
+
+* [Monday 3 February 2020, 11.30-12.30 CEST](2020-02-03-Open-NEST-Developer-Video-Conference)
+* [Monday 20 January 2020, 11.30-12.30 CEST](2020-01-20-Open-NEST-Developer-Video-Conference)
+* [Monday 6 January 2020, 11.30-12.30 CEST](2020-01-06-Open-NEST-Developer-Video-Conference)
+
+## 2019
+
+* *No VC on 23 December 2019 (Christmas)*
+* [Monday 9 December 2019, 11.30-12.30 CEST](2019-12-09-Open-NEST-Developer-Video-Conference)
+* *No VC on 25 November 2019 ([HBP CodeJam#10](https://flagship.kip.uni-heidelberg.de/jss/HBPm?mI=175&m=showAgenda))*
+* [Monday 11 November 2019, 11.30-12.30 CEST](2019-11-11-Open-NEST-Developer-Video-Conference)
+* [Monday 28 October 2019, 11.30-12.30 CEST](2019-10-28-Open-NEST-Developer-Video-Conference)
+* [Monday 14 October 2019, 11.30-12.30 CEST](2019-10-14-Open-NEST-Developer-Video-Conference)
+* [Monday 30 September 2019, 11.30-12.30 CEST](2019-09-30-Open-NEST-Developer-Video-Conference)
+* [Monday 16 September 2019, 11.30-12.30 CEST](2019-09-16-Open-NEST-Developer-Video-Conference)
+* [Monday 2 September 2019, 11.30-12.30 CEST](2019-09-02-Open-NEST-Developer-Video-Conference)
+* [Monday 19 August 2019, 11.30-12.30 CEST](2019-08-19-Open-NEST-Developer-Video-Conference)
+* [Monday 5 August 2019, 11.30-12.30 CEST](2019-08-05-Open-NEST-Developer-Video-Conference)
+* [Monday 22 July 2019, 11.30-12.30 CEST](2019-07-22-Open-NEST-Developer-Video-Conference)
+* [Monday 8 July 2019, 11.30-12.30 CEST](2019-07-08-Open-NEST-Developer-Video-Conference)
+* [Monday 24 June 2019, 11.30-12.30 CEST](2019-06-24-Open-NEST-Developer-Video-Conference) *([NEST Conference 2019](https://www.nest-simulator.org/conference))*
+* *No VC on 10 June 2019 ([Pentecost](https://en.wikipedia.org/wiki/Pentecost))*
+* [Monday 3 June 2019, 11.30-12.30 CEST](2019-06-03-Open-NEST-Developer-Video-Conference) *(out-of-phase)*
+* *No VC on 27 May 2019 (postponed +1 week)*
+* [Monday 13 May 2019, 11.30-12.30 CEST](2019-05-13-Open-NEST-Developer-Video-Conference)
+* [Monday 29 April 2019, 11.30-12.30 CEST](2019-04-29-Open-NEST-Developer-Video-Conference)
+* [Monday 15 April 2019, 11.30-12.30 CEST](2019-04-15-Open-NEST-Developer-Video-Conference)
+* [Monday 1 April 2019, 11.30-12.30 CEST](2019-04-01-Open-NEST-Developer-Video-Conference)
+* [Monday 18 March 2019, 11.30-12.30 CEST](2019-03-18-Open-NEST-Developer-Video-Conference)
+* *No VC on 4 March 2019 ([Rosenmontag](https://en.wikipedia.org/wiki/Carnival#%22Rheinische%22_Carnival_(Fasnacht,_Fasnet,_Fastabend,_Fastelovend,_Fasteleer,_Fasching)))*
+* [Monday 18 February 2019, 11.30-12.30 CEST](2019-02-18-Open-NEST-Developer-Video-Conference)
+* [Monday 4 February 2019, 11.30-12.30 CEST](2019-02-04-Open-NEST-Developer-Video-Conference)
+* [Monday 21 January 2019, 11.30-12.30 CEST](2019-01-21-Open-NEST-Developer-Video-Conference)
+* [Monday 7 January 2019, 11.30-12.30 CEST](2019-01-07-Open-NEST-Developer-Video-Conference)
+
+## 2018
+
+* *No VC on 24 December 2018 (Christmas)*
+* [Monday 10 December 2018, 11.30-12.30 CEST](2018-12-10-Open-NEST-Developer-Video-Conference)
+* [Monday 26 November 2018, 11.30-12.30 CEST](2018-11-26-Open-NEST-Developer-Video-Conference)
+* [Monday 12 November 2018, 11.30-12.30 CEST](2018-11-12-Open-NEST-Developer-Video-Conference)
+* [Monday 29 October 2018, 11.30-12.30 CEST](2018-10-29-Open-NEST-Developer-Video-Conference)
+* *No VC on 15 October 2018 ([HBP Summit](https://www.hbpopendaysummit-2018.org/))*
+* [Monday 1 October 2018, 11.30-12.30 CEST](2018-10-01-Open-NEST-Developer-Video-Conference)
+* [Monday 17 September 2018, 11.30-12.30 CEST](2018-09-17-Open-NEST-Developer-Video-Conference)
+* [Monday 3 September 2018, 11.30-12.30 CEST](2018-09-03-Open-NEST-Developer-Video-Conference)
+* [Monday 20 August 2018, 11.30-12.30 CEST](2018-08-20-Open-NEST-Developer-Video-Conference)
+* [Monday 6 August 2018, 11.30-12.30 CEST](2018-08-06-Open-NEST-Developer-Video-Conference)
+* [Monday 23 July 2018, 11.30-12.30 CEST](2018-07-23-Open-NEST-Developer-Video-Conference)
+* [Monday 9 July 2018, 11.30-12.30 CEST](2018-07-09-Open-NEST-Developer-Video-Conference)
+* *No VC on 25 June 2018 ([NEST Conference 2018](https://indico-jsc.fz-juelich.de/event/71/))*
+* [Monday 11 June 2018, 11.30-12.30 CEST](2018-06-11-Open-NEST-Developer-Video-Conference)
+* [Monday 28 May 2018, 11.30-12.30 CEST](2018-05-28-Open-NEST-Developer-Video-Conference)
+* [Monday 14 May 2018, 11.30-12.30 CEST](2018-05-14-Open-NEST-Developer-Video-Conference)
+* *No VC on 30 April 2018*
+* [Monday 16 April 2018, 11.30-12.30 CEST](2018-04-16-Open-NEST-Developer-Video-Conference)
+* *No VC on 2 April 2018 (Easter Monday)*
+* [Monday 19 March 2018, 11.30-12.30 CET](2018-03-19-Open-NEST-Developer-Video-Conference)
+* [Monday 5 March 2018, 11.30-12.30 CET](2018-03-05-Open-NEST-Developer-Video-Conference)
+* [Monday 19 February 2018, 11.30-12.30 CET](2018-02-19-Open-NEST-Developer-Video-Conference)
+* [Monday 5 February 2018, 11.30-12.30 CET](2018-02-05-Open-NEST-Developer-Video-Conference)
+* [Monday 22 January 2018, 11.30-12.30 CET](2018-01-22-Open-NEST-Developer-Video-Conference)
+* [Monday 8 January 2018, 11.30-12.30 CET](2018-01-08-Open-NEST-Developer-Video-Conference)
+
+## 2017
+* *No VC on 25 December 2017 (Christmas Day)*
+* [Monday 11 December 2017, 11.30-12.30 CET](2017-12-11-Open-NEST-Developer-Video-Conference)
+* [Monday 27 November 2017, 11.30-12.30 CET](2017-11-27-Open-NEST-Developer-Video-Conference)
+* [Monday 13 November 2017, 11.30-12.30 CET](2017-11-13-Open-NEST-Developer-Video-Conference)
+* [Monday 30 October 2017, 11.30-12.30 CET](2017-10-30-Open-NEST-Developer-Video-Conference)
+* *No VC on 16 October 2017 (HBP Summit)*
+* [Monday 2 October 2017, 11.30-12.30 CEST](2017-10-02-Open-NEST-Developer-Video-Conference)
+* [Monday 18 September 2017, 11.30-12.30 CEST](2017-09-18-Open-NEST-Developer-Video-Conference)
+* [Monday 4 September 2017, 11.30-12.30 CEST](2017-09-04-Open-NEST-Developer-Video-Conference)
+* [Monday 21 August 2017, 11.30-12.30 CEST](2017-08-21-Open-NEST-Developer-Video-Conference)
+* [Monday 7 August 2017, 11.30-12.30 CEST](2017-08-07-Open-NEST-Developer-Video-Conference)
+* [Monday 24 July 2017, 11.30-12.30 CEST](2017-07-24-Open-NEST-Developer-Video-Conference)
+* [Monday 10 July 2017, 11.30-12.30 CEST](2017-07-10-Open-NEST-Developer-Video-Conference)
+* [Monday 26 June 2017, 11.30-12.30 CEST](2017-06-26-Open-NEST-Developer-Video-Conference)
+* [Monday 12 June 2017, 11.30-12.30 CEST](2017-06-12-Open-NEST-Developer-Video-Conference)
+* [Monday 29 May 2017, 11.30-12.30 CEST](2017-05-29-Open-NEST-Developer-Video-Conference)
+* [Monday 15 May 2017, 11.30-12.30 CEST](2017-05-15-Open-NEST-Developer-Video-Conference)
+* *No VCs on 17 April (Easter Monday) and 1 May (Labour Day)*
+* [Monday 3 April 2017, 11.30-12.30 CEST](2017-04-03-Open-NEST-Developer-Video-Conference)
+* [Monday 20 March 2017, 11.30-12.30 CEST](2017-03-20-Open-NEST-Developer-Video-Conference)
+* [Monday 6 March 2017, 11.30-12.30 CEST](2017-03-06-Open-NEST-Developer-Video-Conference)
+* [Monday 20 February 2017, 11.30-12.30 CEST](2017-02-20-Open-NEST-Developer-Video-Conference)
+* [Monday 6 February 2017, 11.30-12.30 CEST](2017-02-06-Open-NEST-Developer-Video-Conference)
+* [Monday 23 January 2017, 11.30-12.30 CEST](2017-01-23-Open-NEST-Developer-Video-Conference)
+* [Monday 9 January 2017, 11.30-12.30 CEST](2017-01-09-Open-NEST-Developer-Video-Conference)
+
+## 2016
+* Monday 26 December 2016: Merry Christmas, Everyone!
+* [Monday 12 December 2016, 11.30-12.30 CEST](2016-12-12-Open-NEST-Developer-Video-Conference)
+* [Monday 28 November 2016, 11.30-12.30 CEST](2016-11-28-Open-NEST-Developer-Video-Conference)
+* [Monday 14 November 2016, 11.30-12.30 CEST](2016-11-14-Open-NEST-Developer-Video-Conference)
+* [Monday 31 October 2016, 11.30-12.30 CEST](2016-10-31-Open-NEST-Developer-Video-Conference)
+* [Monday 17 October 2016, 11.30-12.30 CEST](2016-10-17-Open-NEST-Developer-Video-Conference)
+* [Monday 3 October 2016, 11.30-12.30 CEST](2016-10-03-Open-NEST-Developer-Video-Conference)
+* [Monday 19 September 2016, 11.30-12.30 CEST](2016-09-19-Open-NEST-Developer-Video-Conference)
+* [Monday 5 September 2016, 11.30-12.30 CEST](2016-09-05-Open-NEST-Developer-Video-Conference)
+* [Monday 22 August 2016, 11.30-12.30 CEST](2016-08-22-Open-NEST-Developer-Video-Conference)
+* [Monday 15 August 2016, 11.30-12.30 CEST](2016-08-15-Open-NEST-Developer-Video-Conference)
+* [Monday 8 August 2016, 11.30-12.30 CEST](2016-08-08-Open-NEST-Developer-Video-Conference)
+* [Monday 25 July 2016, 11.30-12.30 CEST](2016-07-25-Open-NEST-Developer-Video-Conference)
+* [Monday 11 July 2016, 11.30-12.30 CEST](2016-07-11-Open-NEST-Developer-Video-Conference)
+* [Monday 27 June 2016, 11.30-12.30 CEST](2016-06-27-Open-NEST-Developer-Video-Conference)
+* [Monday 13 June 2016, 11.30-12.30 CEST](2016-06-13-Open-NEST-Developer-Video-Conference)
