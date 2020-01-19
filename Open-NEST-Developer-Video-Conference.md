@@ -9,18 +9,18 @@ Below you find the minutes of past meetings.
 
 ## 2020
 
-* [Monday 17 February 2020, 11.30-12.30 CEST](2020-02-17-Open-NEST-Developer-Video-Conference)
+* [Monday 17 February 2020, 11.30-12.30 CET](2020-02-17-Open-NEST-Developer-Video-Conference)
 * *No VC on 3 February 2020 ([HBP Summit](https://summit2020.humanbrainproject.eu))*
-* **[Monday 20 January 2020, 11.30-12.30 CEST](2020-01-20-Open-NEST-Developer-Video-Conference)**
-* [Monday 6 January 2020, 11.30-12.30 CEST](2020-01-06-Open-NEST-Developer-Video-Conference)
+* **[Monday 20 January 2020, 11.30-12.30 CET](2020-01-20-Open-NEST-Developer-Video-Conference)**
+* [Monday 6 January 2020, 11.30-12.30 CET](2020-01-06-Open-NEST-Developer-Video-Conference)
 
 ## 2019
 
 * *No VC on 23 December 2019 (Christmas)*
-* [Monday 9 December 2019, 11.30-12.30 CEST](2019-12-09-Open-NEST-Developer-Video-Conference)
+* [Monday 9 December 2019, 11.30-12.30 CET](2019-12-09-Open-NEST-Developer-Video-Conference)
 * *No VC on 25 November 2019 ([HBP CodeJam#10](https://flagship.kip.uni-heidelberg.de/jss/HBPm?mI=175&m=showAgenda))*
-* [Monday 11 November 2019, 11.30-12.30 CEST](2019-11-11-Open-NEST-Developer-Video-Conference)
-* [Monday 28 October 2019, 11.30-12.30 CEST](2019-10-28-Open-NEST-Developer-Video-Conference)
+* [Monday 11 November 2019, 11.30-12.30 CET](2019-11-11-Open-NEST-Developer-Video-Conference)
+* [Monday 28 October 2019, 11.30-12.30 CET](2019-10-28-Open-NEST-Developer-Video-Conference)
 * [Monday 14 October 2019, 11.30-12.30 CEST](2019-10-14-Open-NEST-Developer-Video-Conference)
 * [Monday 30 September 2019, 11.30-12.30 CEST](2019-09-30-Open-NEST-Developer-Video-Conference)
 * [Monday 16 September 2019, 11.30-12.30 CEST](2019-09-16-Open-NEST-Developer-Video-Conference)
