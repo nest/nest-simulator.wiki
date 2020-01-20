@@ -7,6 +7,7 @@
 1. Welcome
 1. Preparing NEST 2.20 release
 1. Preparing merge of nest-3 branch into master
+1. NESTML—Synapse with two variables
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
