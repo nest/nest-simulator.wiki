@@ -10,9 +10,9 @@ Below you find the minutes of past meetings.
 ## 2020
 
 * [Monday 2 March 2020, 11.30-12.30 CEST](2020-03-02-Open-NEST-Developer-Video-Conference)
-* [Monday 17 February 2020, 11.30-12.30 CET](2020-02-17-Open-NEST-Developer-Video-Conference)
+* **[Monday 17 February 2020, 11.30-12.30 CET](2020-02-17-Open-NEST-Developer-Video-Conference)**
 * *No VC on 3 February 2020 ([HBP Summit](https://summit2020.humanbrainproject.eu))*
-* **[Monday 20 January 2020, 11.30-12.30 CET](2020-01-20-Open-NEST-Developer-Video-Conference)**
+* [Monday 20 January 2020, 11.30-12.30 CET](2020-01-20-Open-NEST-Developer-Video-Conference)
 * [Monday 6 January 2020, 11.30-12.30 CET](2020-01-06-Open-NEST-Developer-Video-Conference)
 
 ## 2019
