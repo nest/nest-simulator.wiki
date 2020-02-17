@@ -23,5 +23,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
    * all mails handled
 1. Review of [open Github Pull Request](https://github.com/nest/nest-simulator/pulls)
+   *postponed*
 1. Review of [open Github Issues](https://github.com/nest/nest-simulator/issues)
+   *discussed new issues*
 1. Any other business
