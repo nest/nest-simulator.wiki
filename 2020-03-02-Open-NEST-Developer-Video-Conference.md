@@ -16,7 +16,7 @@
 1. expanding MPI buffers in NEST3
    * fine if there is no transient
    * buffers need to be sized correctly
-   * load needs to be balanced with AlltoAll
+   * load needs to be balanced when using AlltoAll
      * given with current distribution of neurons
      * need to re-visit this thinking when going to structured distribution of neurons
    * looking into one-sided communication (memory window defined and remote writes to it)
