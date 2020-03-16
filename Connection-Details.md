@@ -14,7 +14,7 @@ In case you see a dfnconf logo and the phrase "Auf den Meetingveranstalter warte
 
 How to log in with a video conferencing system, depends on you VC system or software.
 
-- Using the H.323 protocol (eg Polycom): vc.dfn.net##97938800 or 194.95.240.2##97938800
+- Using the H.323 protocol (eg Polycom): vc.dfn.de##97938800 or 194.95.240.2##97938800
 
 - Using the SIP protocol:97938800@vc.dfn.de
 
