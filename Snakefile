@@ -155,6 +155,8 @@ rule make_agenda:
     '''
     load the configured template and fill it with appropriate meeting dates
     '''
+    input:
+        'pull.done',
     output:
         '{date}-Open-NEST-Developer-Video-Conference.md'
     run:
@@ -186,3 +188,13 @@ rule make_agenda:
         with open(output[0], 'w') as outfile:
             outfile.write(tmpl.render(**data))
 
+rule pull:
+    '''
+    pull latest updates from github to the local repository
+    '''
+    output:
+        temporary(touch('pull.done')),
+    shell:
+        '''
+        git pull
+        '''
