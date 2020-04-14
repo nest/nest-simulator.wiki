@@ -2,8 +2,6 @@
 
 ### Developer Information
 
-The main page for NEST development infos is the [NEST Developer Space](http://nest.github.io/nest-simulator/index).
-
 There is an open video call every two weeks where developers coordinate their work. The minutes of these meetings are collected on the page [Open NEST Developer Video Conference](Open-NEST-Developer-Video-Conference).
 
 Occasionally subgroups of developers gather for some days or a week of dedicated coding and issue-solving. These events are organized as hackathons.
@@ -14,7 +12,10 @@ Occasionally subgroups of developers gather for some days or a week of dedicated
 * [Hackathon 2019/09](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-09.09-13.09-2019) (Juelich)
 * [NESTival 2019/11](https://github.com/nest/nest-simulator/wiki/NESTival-2019-11) (Meßstetten)
 
-On Github we use an [[issue labeling scheme]] to sort and organize issues and pull-requests.
+#### Issues and pull-requests
+
+On Github we use an [[issue labeling scheme]] and [Projects](https://github.com/nest/nest-simulator/projects) to sort and organize issues and pull-requests. You can easily
+
 
 ### User contributed modules
 
