@@ -2,6 +2,10 @@
 
 ### Developer Information
 
+The main page for NEST development infos is the [NEST Developer Space](http://nest.github.io/nest-simulator/index).
+
+#### Meetings
+
 There is an open video call every two weeks where developers coordinate their work. The minutes of these meetings are collected on the page [Open NEST Developer Video Conference](Open-NEST-Developer-Video-Conference).
 
 Occasionally subgroups of developers gather for some days or a week of dedicated coding and issue-solving. These events are organized as hackathons.
@@ -14,8 +18,7 @@ Occasionally subgroups of developers gather for some days or a week of dedicated
 
 #### Issues and pull-requests
 
-On Github we use an [[issue labeling scheme]] and [Projects](https://github.com/nest/nest-simulator/projects) to sort and organize issues and pull-requests. You can easily
-
+On Github we use an [[issue labeling scheme]] and [Projects](https://github.com/nest/nest-simulator/projects) to sort and organize issues and pull-requests. You can create tailored view on both with the [advanced search syntax](https://help.github.com/articles/searching-issues) and the [filtering project boards](https://help.github.com/en/github/managing-your-work-on-github/filtering-cards-on-a-project-board).
 
 ### User contributed modules
 
