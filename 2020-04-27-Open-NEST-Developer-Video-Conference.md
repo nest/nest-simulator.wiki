@@ -22,6 +22,8 @@ The detailed issue-by-issue work on the other hand, is organized by the project 
 
 ## Project team round
 
+Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
+
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
 
    * …
