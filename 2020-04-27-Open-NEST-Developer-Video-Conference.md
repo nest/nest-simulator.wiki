@@ -26,42 +26,66 @@ Here we discuss topics that need broader attention, for example questions that c
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
 
-   * …
+   * integration of membrane potential continues also during refractory period (#1097)
 
 1. PyNEST
 
-   * …
+   * sunsetting python2 in progress (#1507/#1313)
 
 1. Kernel
 
-   * …
+   * starting to organize work in project
+   * looking for volunteers
 
 1. Installation
 
-   * …
+   * starting to organize work in project
+   * currently quite many issues/PRs
+   * LD_LIBRARY_PATH changes
+   * Arbor / Music switches for installation
 
 1. Infrastructure
 
    * Upload Travis artifacts to S3? (in-depth)
+     * build artifacts are uploaded for merge-commits (not useful for debuging)
+     * additional option for uploading "failed" builds
+     * need discussion if we want to proceed uploads
 
 1. Documentation
 
-   * …
+   * many cards in review, awaiting last reviews
+   * big merge coming up for update of model documentations
+   * updates for Music/Arbor need someone to look at
 
 1. EBRAINS
 
-   * …
+   * little incoming activity
+   * merged #1429
+   * need to establish better links to ebrains.eu support tickets (within the project)
 
 1. (Feature) Random number generation
 
-   * …
+   * RNG PR #1549, explanation for changes and usage, please try give feedback to team
+   * (maybe in-depth in a couple of meetings)
 
 1. (Feature) Automated Testing
 
-   * …
+   * very little activity, more time this week
+   * some issues may need reassignment between teams 'Installation',
+     'Automated Testing' and 'Infrastructure', which will be handled
+     among the teams themselves, when necessary.
 
 ## In-depth discussion
 
-* …
+* *Discussion about S3 upload of build artifacts was moved to a dedicated meeting tomorrow*
 
+## Announcement 
 
+Satellite event this afternoon
+
+> #### A declarative front-end for network and simulation specifications
+>
+>   by *Tom Bugnon* and *Will Mayner*, today, 16.00-17.00 CEST (UTC+2) / 9.00am CDT (UTC-5). 
+>
+
+Everyone is very welcome to join!
