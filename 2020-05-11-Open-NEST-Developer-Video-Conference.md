@@ -8,4 +8,4 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * Define semantics of NodeConnection and Connect() based on discussion in #1570; see also #1539, #1563
+   * Define semantics of `NodeConnection` and `Connect()` based on discussion in [#1570](https://github.com/nest/nest-simulator/issues/1570); see also [#1539](https://github.com/nest/nest-simulator/pull/1539), [#1563](https://github.com/nest/nest-simulator/issues/1563)
