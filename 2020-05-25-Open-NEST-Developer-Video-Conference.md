@@ -8,4 +8,9 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   - Issue [#1579](https://github.com/nest/nest-simulator/issues/1579): Suggests a rename of `spike_detector` to `spike_recorder` to have a more consistent naming of devices. Where do we want to go? *Consistency* vs. *well established naming*.
+
+   - Rewrite Testsuite harness in Python<br>
+     The test suite has grown historically and we would like to have your viewpoints on refactoring the shell scripts to a Python based setup.
+
+
