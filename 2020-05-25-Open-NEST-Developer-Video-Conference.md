@@ -21,7 +21,7 @@
    - *(postponed / not discussed)* Rewrite Testsuite harness in Python<br>
      The test suite has grown historically and we would like to have your viewpoints on refactoring the shell scripts to a Python based setup.
 
-# AOB
+### AOB
 
 - Submission deadline for [NEST Conference 2020](https://nest-simulator.org/conference-2020) next Monday.
 
