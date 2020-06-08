@@ -8,4 +8,11 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+
+   * STDP and delays
+
+     -> [#1604](https://github.com/nest/nest-simulator/pull/1604) maybe split to separate VC
+
+   * Rewrite Testsuite harness in Python (postponed from last meeting)
+
+     The test suite has grown historically and we would like to have your viewpoints on refactoring the shell    scripts to a Python based setup.
