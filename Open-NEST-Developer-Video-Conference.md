@@ -9,8 +9,8 @@ Below you find the minutes of past meetings.
 
 ## 2020
 
-* [Monday 8 June 2020, 11.30-12.30 CEST](2020-06-08-Open-NEST-Developer-Video-Conference)
-* **[Monday 25 May 2020, 11.30-12.30 CEST](2020-05-25-Open-NEST-Developer-Video-Conference)**
+* **[Monday 8 June 2020, 11.30-12.30 CEST](2020-06-08-Open-NEST-Developer-Video-Conference)**
+* [Monday 25 May 2020, 11.30-12.30 CEST](2020-05-25-Open-NEST-Developer-Video-Conference)
 * [Monday 11 May 2020, 11.30-12.30 CEST](2020-05-11-Open-NEST-Developer-Video-Conference)
 * [Monday 27 April 2020, 11.30-12.30 CEST](2020-04-27-Open-NEST-Developer-Video-Conference)
 * *No VC on 13 April 2020 (Easter Monday)*
