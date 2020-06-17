@@ -9,6 +9,7 @@ The main page for NEST development infos is the [NEST Developer Space](http://ne
 There is an open video call every two weeks where developers coordinate their work. The minutes of these meetings are collected on the page [Open NEST Developer Video Conference](Open-NEST-Developer-Video-Conference).
 
 Occasionally subgroups of developers gather for some days or a week of dedicated coding and issue-solving. These events are organized as hackathons.
+* [Hackathon 2020/07](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-01.07---03.07-2020) (Virtual)
 * Hackathon 2019/02 (Aas)
 * [Hackathon 2019/04](https://github.com/nest/nest-simulator/wiki/Hackathon-2019-04) (Jülich)
 * [NESTival 2019/06](https://github.com/nest/nest-simulator/wiki/NESTival-2019) (Meßstetten)
