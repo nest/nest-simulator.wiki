@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a. (Test harness refactoring?)
+   * t.b.a. (pipnest? Test harness refactoring?)
 1. Anouncement: Feature Discussion – STDP and Delays
 
 ## Mailing list
