@@ -20,6 +20,8 @@
 
 - Breakout session regarding `ResetKernel()` and `ResetNetwork()` documentation.
 - Release finalization(s)
+- Normalization in STDP networks
+  - In relation to structural plasticity / volume transmitters
 - Issues/PRs
   - Organize installed examples and documentation [#291](https://github.com/nest/nest-simulator/issues/291)
   - Connect all-to-all with ommiting zero weights? [#1353](https://github.com/nest/nest-simulator/issues/1353)
