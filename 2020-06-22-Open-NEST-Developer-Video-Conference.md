@@ -21,18 +21,32 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * found reviewers
+   * discussed nestml transition of models
 1. PyNEST
+   * discussed model related 
 1. Kernel
+   * looking for developers
 1. Installation
+   * discussed joint issues model and doc teams
 1. Infrastructure
+   * nothing noteworthy
 1. Documentation
+   * reported on the solved readthedocs output issue
+   * new (temporary) version build and master build
+   * inclusion of acknowledgements in front page
 1. EBRAINS
+   * nothing to report
 1. (Feature) Random number generation
+   * many things currently actively being worked on
 1. (Feature) Automated Testing
+   * migration to Python 
 
 ## In-depth discussion
 
-* Rewrite Testsuite harness in Python (postponed from last meeting)
+*had many discussions between project teams in the project team round instead of separate in-depth (postponed to hackathon)*
+
+* everyone is encouraged to actively comment on the [open discussion issues](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22) especially [discussions related to NEST 3.0](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22+milestone%3A%22NEST+3.0%22)
 
 ## Announcement: Feature Discussion – STDP and Delays
 
