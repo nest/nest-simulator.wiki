@@ -1,3 +1,5 @@
+Thursday, June 25, 2020
+
 ## Introduction
 
 In the NEST Meeting on [May 25th](https://github.com/nest/nest-simulator/wiki/2020-05-25-Open-NEST-Developer-Video-Conference) there was a very interesting discussion of handling of delays in NEST, with focus on STDP models. It became obvious, that this topic requires a more in-depth discussion and it was decided to do a separate VC for this discussion.
