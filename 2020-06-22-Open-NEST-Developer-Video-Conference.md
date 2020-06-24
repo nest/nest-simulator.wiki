@@ -48,7 +48,7 @@ Here we discuss topics that need broader attention, for example questions that c
 
 * everyone is encouraged to actively comment on the [open discussion issues](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22) especially [discussions related to NEST 3.0](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22+milestone%3A%22NEST+3.0%22)
 
-## Announcement: Feature Discussion – STDP and Delays
+## Announcement: [[Feature Discussion – STDP and Delays]]
 
 In the NEST Meeting on [May 25th](https://github.com/nest/nest-simulator/wiki/2020-05-25-Open-NEST-Developer-Video-Conference) there was a very interesting discussion of
 handling of delays in NEST, with focus on STDP models. It became
