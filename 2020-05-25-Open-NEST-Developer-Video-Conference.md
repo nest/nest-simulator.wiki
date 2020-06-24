@@ -16,7 +16,7 @@
    - STDP and delays
      * require two different delays: forward and the effect on the input
      * separate axonal and dentritic delays
-     * -> [#1604](https://github.com/nest/nest-simulator/issues/1604) will be discussed in separate VC
+     * -> [#1604](https://github.com/nest/nest-simulator/issues/1604) will be discussed in [separate VC](Feature-Discussion-–-STDP-and-Delays)
 
    - *(postponed / not discussed)* Rewrite Testsuite harness in Python<br>
      The test suite has grown historically and we would like to have your viewpoints on refactoring the shell scripts to a Python based setup.
