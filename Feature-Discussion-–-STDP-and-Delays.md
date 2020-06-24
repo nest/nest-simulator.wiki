@@ -24,7 +24,7 @@ Biological Cybernetics volume 98, pages 459–478 (May 2008), doi: [10.1007/s004
 
 # Discussion
 
-* we should discuss if it is possible to build a framework where the possibility of having axonal delay>dendritic delay can be efficiently reconciled with different choices of pairing.
+* …
 
 […]
 
