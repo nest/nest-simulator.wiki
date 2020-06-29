@@ -2,21 +2,6 @@
 
 **When:** 01.07 - 03.07 2020
 
-## Confirmed participants
-
--  Håkon Mørk ([@hakonsbm](https://github.com/hakonsbm))
-
--  Hans Ekkehard Plesser ([@heplesser](https://github.com/heplesser))
-
--  Stine Brekke Vennemo ([@stinebuu](https://github.com/stinebuu))
-
--  Susanne Kunkel ([@suku248](https://github.com/suku248))
-
--  Sara Konradi ([@sarakonradi](https://github.com/sarakonradi))
-
--  Dennis Terhorst ([@terhorstd](https://github.com/terhorstd))
-
--  Guido Trensch ([@gtrensch](https://github.com/gtrensch)) 
 
 ## Proposed topics
 
