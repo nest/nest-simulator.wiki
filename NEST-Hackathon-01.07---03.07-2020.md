@@ -16,6 +16,8 @@
 
 -  Dennis Terhorst ([@terhorstd](https://github.com/terhorstd))
 
+-  Guido Trensch ([@gtrensch](https://github.com/gtrensch)) 
+
 ## Proposed topics
 
 - Breakout session regarding `ResetKernel()` and `ResetNetwork()` documentation.
