@@ -20,14 +20,20 @@ Biological Cybernetics volume 98, pages 459–478 (May 2008), doi: [10.1007/s004
 
 # Introduction to the topic
 
-[…]
+Bruno Golosio presented an overview and current work on a prototype implementation of different handling of delays. The impact on STDP weight updates was investigated and different mechanisms for handling spike event were suggested.
 
 # Discussion
 
-* …
-
-[…]
+* processing of information on pre- and post-synaptic side distributed to different compute nodes
+* effect of the timing of weight updates
+  * difference of axonal/dendritic delays
+  * mechanisms of weight normalization
+* implementation proposal of spike-buffers
+* effect of spike delivery times on the simulation speed
+* numeric precision of implementations, GPU vs CPU
 
 # Conclusions
 
-[…]
+* the discussed ideas will be looked at further
+* possibilities to realize the implementation also with MPI will be investigated
+* we will schedule another meeting in a couple of weeks
