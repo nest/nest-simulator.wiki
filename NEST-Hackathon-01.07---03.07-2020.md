@@ -7,6 +7,7 @@
 
 - Breakout session regarding `ResetKernel()` and `ResetNetwork()` documentation.
 - Release finalization(s)
+- breakout session regarding characteristic plots in the user-level documentation of models (Sara, Charl, Markus)
 - Normalization in STDP networks
   - In relation to structural plasticity / volume transmitters
 - Issues/PRs
