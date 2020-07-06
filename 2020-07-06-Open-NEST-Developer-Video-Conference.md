@@ -71,5 +71,7 @@ Here we discuss topics that need broader attention, for example questions that c
   * table-based `exp()` may need a different table for different situations (may still be pre-computed during model generation, or when user changes time constant)
 
 
+# Announcement: Virtual Hackathon
 
+In order to find a date for the next hackathon, please note your interest and possible dates in the [Doodle](https://doodle.com/poll/3hy53q3dsyc884v5)
   
