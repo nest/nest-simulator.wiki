@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * Hackathon wrap-up
 
 ## Mailing list
 
@@ -28,6 +28,8 @@ Here we discuss topics that need broader attention, for example questions that c
 1. (Feature) Random number generation
 1. (Feature) Automated Testing
 
-## In-depth discussion
+## In-depth discussion: Hackathon Wrap-Up
 
-* t.b.a.
+* many discussions and decisions 
+* significant progress working on (issues)[https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2020-07-01..2020-07-03) and reviewing and merging (pull-requests)[https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Amerged+merged%3A2020-07-01..2020-07-03]
+* everyone is encouraged to actively comment on the [open discussion issues](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22) especially [discussions related to NEST 3.0](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22+milestone%3A%22NEST+3.0%22)
