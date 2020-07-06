@@ -13,6 +13,7 @@
 ## Mailing list
 
 * <https://nest-simulator.org/mailinglist>
+* all threads answered
 
 ## Project team round
 
@@ -20,17 +21,17 @@ Here we discuss topics that need broader attention, for example questions that c
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
    * no particular points to discuss, some progress during the hackathon
-   * sometimes hard to find second reviewers, e.g. #1672 (Tsodyks)
+   * sometimes hard to find second reviewers, e.g. [#1672](https://github.com/nest/nest-simulator/pull/1672) (Tsodyks)
 1. PyNEST
    * nothing major here, handling remaining 2.20.1 issue
 1. Kernel
-   * #1544 (weight normalization) relates to models
+   * [#1544](https://github.com/nest/nest-simulator/pull/1544) (weight normalization) relates to models
 1. Installation
-   * #1072 decided to close
+   * [#1072](https://github.com/nest/nest-simulator/pull/1072) decided to close
 1. Infrastructure
    * nothing particular to report
    * travis currently without issues
-   * factoring out [https://github.com/nest/nest-extension-module](mymodule) also would need travis checking (#1662)
+   * factoring out [https://github.com/nest/nest-extension-module](mymodule) also would need travis checking ([#1662](https://github.com/nest/nest-simulator/pull/1662))
 1. Documentation
    * many updates during the hackathon (Debian, Homebrew)
    * rendering issue fixed in kernel docs
@@ -49,9 +50,9 @@ Here we discuss topics that need broader attention, for example questions that c
 * significant progress in the [work on issues](https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2020-07-01..2020-07-03) and reviewed and [merged pull-requests](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Amerged+merged%3A2020-07-01..2020-07-03)
 * everyone is encouraged to actively comment on the [open discussion issues](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22) especially [discussions related to NEST 3.0](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22+milestone%3A%22NEST+3.0%22)
 
-### Models with `exp()` function
+## In-depth discussion: Models with `exp()` function
 
-#795 discusses various faster/less acurate implementations for the `exp()` function
+[#795](https://github.com/nest/nest-simulator/pull/795) discusses various faster/less acurate implementations for the `exp()` function
 
 * neuron models that do many calls may become slow with the default implementation
 * how to let the user choose?
