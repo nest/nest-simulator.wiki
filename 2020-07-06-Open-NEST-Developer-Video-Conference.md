@@ -48,3 +48,28 @@ Here we discuss topics that need broader attention, for example questions that c
 * many discussions and decisions 
 * significant progress in the [work on issues](https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2020-07-01..2020-07-03) and reviewed and [merged pull-requests](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Amerged+merged%3A2020-07-01..2020-07-03)
 * everyone is encouraged to actively comment on the [open discussion issues](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22) especially [discussions related to NEST 3.0](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22+milestone%3A%22NEST+3.0%22)
+
+### Models with `exp()` function
+
+#795 discusses various faster/less acurate implementations for the `exp()` function
+
+* neuron models that do many calls may become slow with the default implementation
+* how to let the user choose?
+* must be model specific
+  * for some models, the calculation of `exp()` can be moved to pre-compile time.
+  * check explicitly if this is optimized by compiler, may not be recognized
+  * some models have `1-exp(~0)` which requires very accurate evaluation (std. library has a dedicated `expm1()` function, which usually requires human thought and often can not automatically be optimized)
+  * usually the argument of `exp` is not constant, but only evaluated on certain grid points, this can also benefit from pre-computation.
+  * neuron model should come with its best integrator, during these thoughts it becomes 
+  * also implementations of `exp()` in FPGA available
+    * usually no hardware support for `exp()`, but if available and sufficient accuracy, then it should be used.
+  * use `fastexp()`? hint to solver?
+  * implementation of `exp()` must be choose-able by the model implementor.
+    * considering general configuraion for these choices when calling NESTML
+* usually choice of implementation also entangled with choice of solver
+* place of implementation within NEST should be in `libnestutil`
+  * table-based `exp()` may need a different table for different situations (may still be pre-computed during model generation, or when user changes time constant)
+
+
+
+  
