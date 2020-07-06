@@ -31,5 +31,5 @@ Here we discuss topics that need broader attention, for example questions that c
 ## In-depth discussion: Hackathon Wrap-Up
 
 * many discussions and decisions 
-* significant progress working on (issues)[https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2020-07-01..2020-07-03) and reviewing and merging (pull-requests)[https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Amerged+merged%3A2020-07-01..2020-07-03]
+* significant progress working on [issues](https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2020-07-01..2020-07-03) and reviewing and merging [pull-requests](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Amerged+merged%3A2020-07-01..2020-07-03)
 * everyone is encouraged to actively comment on the [open discussion issues](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22) especially [discussions related to NEST 3.0](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22+milestone%3A%22NEST+3.0%22)
