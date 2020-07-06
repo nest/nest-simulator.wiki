@@ -19,14 +19,29 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * no particular points to discuss, some progress during the hackathon
+   * sometimes hard to find second reviewers, e.g. #1672 (Tsodyks)
 1. PyNEST
+   * nothing major here, handling remaining 2.20.1 issue
 1. Kernel
+   * #1544 (weight normalization) relates to models
 1. Installation
+   * #1072 decided to close
 1. Infrastructure
+   * nothing particular to report
+   * travis currently without issues
+   * factoring out [https://github.com/nest/nest-extension-module](mymodule) also would need travis checking (#1662)
 1. Documentation
+   * many updates during the hackathon (Debian, Homebrew)
+   * rendering issue fixed in kernel docs
+   * many model doc updates
 1. EBRAINS
+   * no updates
 1. (Feature) Random number generation
+   * no updates
 1. (Feature) Automated Testing
+   * mymodule factoring out many in progress or in review
+   * work in progress
 
 ## In-depth discussion: Hackathon Wrap-Up
 
