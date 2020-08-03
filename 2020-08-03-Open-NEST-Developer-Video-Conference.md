@@ -22,6 +22,7 @@ Here we discuss topics that need broader attention, for example questions that c
    * nothing to report (vacation)
 1. PyNEST
    * nothing to report (vacation)
+   * #1539 progress?
 1. Kernel
    * no report (vacation)
 1. Installation
@@ -41,5 +42,20 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
-* badges
-* #1289
+## Badges in NEST Readme.md
+
+  * not too many numbers
+  * also put / move badges into other parts of the documentation
+  * social buttons may be useful only for the redirect
+
+## #1289 Create a Stack Overflow tag
+  * stack overflow answers are really well visible
+  * stack overflow is much more searchable than the mailing list
+  * who would maintain answers on stack overflow
+  * currently few people with SO account
+  * could create nest tag "nest-simulator"
+  * requirements for tag to stay alive: https://stackoverflow.com/help/privileges/create-tags
+  * would reduce traffic on mailing list
+
+**Conclusion:** We all should get StackOverflow accounts.
+
