@@ -12,7 +12,7 @@
 
 ## Mailing list
 
-* <https://nest-simulator.org/mailinglist>
+<https://nest-simulator.org/mailinglist>
 
  * discussion of "Saving and loading entire network"
    * has been tried various times
@@ -71,7 +71,15 @@ Discussion of possible implementations for [#1651](https://github.com/nest/nest-
     * user notices automatically
 * no matter what, the user needs to handle it. making this explicit with an exception is the robust solution.
 * having a known data type that you would expect can be as useful
+  * always returning the same data type makes the API behave more "as expected"
+  * currently `GetStatus()` may return a number of different types, depending on many aspects.
 * could happen with
   * stochastic networks
   * getNodes() with an attribute selects only nodes with that attribute (may be none.)
+* new feature, difficult to estimate the usage in the past.
 
+**Conclusion: throw exception, that's safe, then if return types are defined better, this may be lossened.**
+
+## AOB
+
+* Hackathon page and organization is ongoing, add topics there, beginning of hackathon we will go through/sort everything.
