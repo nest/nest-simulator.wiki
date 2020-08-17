@@ -8,7 +8,9 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * *Return types of getters on empty collections*
+1. AOB
+   * Hackathon preparations
 
 ## Mailing list
 
@@ -24,6 +26,7 @@
      * loaded (maybe user provided) extensions, ...
    * **new idea**: no more `Simulate()` after `save()`, so reliably restart, but no *continue*
    * **point of discussion at next [Hackathon](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-14.09-18.09-2020)**
+     * should result at least in a document detailing our current understanding
 
 
 ## Project team round
