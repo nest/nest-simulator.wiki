@@ -16,7 +16,7 @@ Occasionally subgroups of developers gather for some days or a week of dedicated
 * [Hackathon 2019/09](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-09.09-13.09-2019) (Juelich)
 * [NESTival 2019/11](https://github.com/nest/nest-simulator/wiki/NESTival-2019-11) (Meßstetten)
 * [Hackathon 2020/07](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-01.07---03.07-2020) (Virtual)
-* [Hackathon 2020/09](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-14.09-18.09-2020) (Virtual)
+* [Hackathon 2020/09](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-14.09---18.09-2020) (Virtual)
 
 #### Issues and pull-requests
 
