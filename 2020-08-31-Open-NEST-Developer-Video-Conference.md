@@ -22,7 +22,7 @@ Here we discuss topics that need broader attention, for example questions that c
    * most activity on https://github.com/nest/nestml
    * working on NESTML 4.0, adding more documentation
    * ODE toolbox development ongoing
-   * open PR #1697 since long, reviewers assigned
+   * [PR #1697](https://github.com/nest/nest-simulator/pull/1697) is open since long and requires high-level overview, reviewers assigned
 1. PyNEST
    * lots of progress in the past two weeks
    * no major things to discuss
@@ -50,8 +50,8 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion: Test for STDP dopamine synapses
 
-* test case #820 links to manual tests that were removed
-* new test are to be written
+* [issue #820](https://github.com/nest/nest-simulator/issues/820) links to manual tests that were removed in a former PR as they were not suited for automated testing.
+* new *automated* test are to be written
 * discussed also a first/new test
-* formed group of people to work on implementation of automated version of former manual tests. Ref #820.
+* formed group of people to work on implementation of automated version of former manual tests. Further discussion will be in [issue #820](https://github.com/nest/nest-simulator/issues/820).
 
