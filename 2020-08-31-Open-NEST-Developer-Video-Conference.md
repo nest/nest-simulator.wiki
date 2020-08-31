@@ -36,11 +36,22 @@ Here we discuss topics that need broader attention, for example questions that c
    * nest-simulator.org server upload space is now available and could receive Travis build artifacts
    * integration with Travis (configuration) still needs work 
 1. Documentation
-   * 
+   * `nest.help()` need different mechanism for model documentation, instead of SLI help.
+   * link to online documentation
+   * nest server API also could serve static HTML snippets
+   * [NEST Conference HBP Press release](https://www.humanbrainproject.eu/en/follow-hbp/news/the-nest-conference-went-online-and-it-will-not-be-the-last-time/)
 1. EBRAINS
+   * nothing major to report
 1. (Feature) Random number generation
+   * no updates yet
 1. (Feature) Automated Testing
+   * new people recruiting for working on test for STDP dopamine synapses
 
-## In-depth discussion
 
-* t.b.a.
+## In-depth discussion: Test for STDP dopamine synapses
+
+* test case #820 links to manual tests that were removed
+* new test are to be written
+* discussed also a first/new test
+* formed group of people to work on implementation of automated version of former manual tests. Ref #820.
+
