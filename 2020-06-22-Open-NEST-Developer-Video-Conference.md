@@ -10,7 +10,7 @@
 1. In-depth discussion
    * t.b.a. (pipnest? Test harness refactoring?)
    * see also [NEST 3.0 related discussion issues](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22T%3A+Discussion%22+milestone%3A%22NEST+3.0%22)
-1. Anouncement: Feature Discussion – STDP and Delays
+1. Anouncement: [[Feature Discussion – STDP and Delays]]
 
 ## Mailing list
 
