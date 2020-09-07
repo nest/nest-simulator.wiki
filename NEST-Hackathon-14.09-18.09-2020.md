@@ -7,7 +7,7 @@ When: 14.09 - 18.09.2020
 
 ## TODO
 **Automatic testing**
-  - Part of NEST is missing tests (structural plasticity, dopamine, ...)
+  - Part of NEST is missing tests (structural plasticity, dopamine, ...) [CL will look at dopamine synapse test]
   - Need discussions and who-does-what
 
 **ResetNetwork / dumping & loading**
@@ -17,8 +17,9 @@ When: 14.09 - 18.09.2020
 
 **general**
   - get number of PRs down
-  - discuss how to handle modules in future
+     - evaluate GitHub projects efficacy, evaluate project-based updates replacing PR-based updates in Open NEST Meeting
+  - discuss how to handle modules in future [JE, cL]
 
 **if time**
-  - look at JIT for NESTML
+  - look at JIT for NESTML [CL]
 
