@@ -3,7 +3,10 @@ Where: Online
 When: 14.09 - 18.09.2020
 
 ## Participants
-* ..
+* CL
+* DT
+* JE
+* [add your name here!]
 
 ## TODO
 **Automatic testing**
@@ -18,7 +21,7 @@ When: 14.09 - 18.09.2020
 **general**
   - get number of PRs down
      - evaluate GitHub projects efficacy, evaluate project-based updates replacing PR-based updates in Open NEST Meeting
-  - discuss how to handle modules in future [JE, cL]
+  - discuss how to handle modules in future [JE, CL]
 
 **if time**
   - look at JIT for NESTML [CL]
