@@ -3,10 +3,10 @@ Where: Online
 When: 14.09 - 18.09.2020
 
 ## Participants
-* CL
-* DT
-* JE
-* [add your name here!]
+* [@clinssen](https://github.com/clinssen)
+* [@terhorstd](https://github.com/terhorstd)
+* [@jougs](https://github.com/jougs)
+* [add your GitHub! name here!]
 
 ## TODO
 **Automatic testing**
@@ -21,7 +21,7 @@ When: 14.09 - 18.09.2020
 **general**
   - get number of PRs down
      - evaluate GitHub projects efficacy, evaluate project-based updates replacing PR-based updates in Open NEST Meeting
-  - discuss how to handle modules in future [JE, CL]
+  - discuss how to handle modules in future ([#1717](https://github.com/nest/nest-simulator/issues/1717), [@clinssen](https://github.com/clinssen), [@jougs](https://github.com/jougs))
 
 **if time**
   - look at JIT for NESTML [CL]
