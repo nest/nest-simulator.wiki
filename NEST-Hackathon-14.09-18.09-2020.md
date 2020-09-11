@@ -19,6 +19,10 @@ When: 14.09 - 18.09.2020
   - Discuss new idea from [Open VC 17. august](https://github.com/nest/nest-simulator/wiki/2020-08-17-Open-NEST-Developer-Video-Conference)
   - Should result at least in a document detailing our current understanding
 
+**Create sub-folders in nestkernel directory**
+  - The directory is very messy, it would be nice to clean it up by organizing the different files into different folders
+  - Create separate folders for connecting, recording backend etc.
+
 **general**
   - get number of PRs down
      - evaluate GitHub projects efficacy, evaluate project-based updates replacing PR-based updates in Open NEST Meeting
