@@ -27,6 +27,7 @@ When: 14.09 - 18.09.2020
   - get number of PRs down
      - evaluate GitHub projects efficacy, evaluate project-based updates replacing PR-based updates in Open NEST Meeting
   - discuss how to handle modules in future ([#1717](https://github.com/nest/nest-simulator/issues/1717), [@clinssen](https://github.com/clinssen), [@jougs](https://github.com/jougs))
+  - NEST 2.20.1
 
 **if time**
   - look at JIT for NESTML [CL]
