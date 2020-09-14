@@ -7,6 +7,7 @@ When: 14.09 - 18.09.2020
 * [@terhorstd](https://github.com/terhorstd)
 * [@jougs](https://github.com/jougs)
 * [@stinebuu](https://github.com/stinebuu)
+* [@sarakonradi](https://github.com/sarakonradi)
 * [add your GitHub! name here!]
 
 ## TODO
