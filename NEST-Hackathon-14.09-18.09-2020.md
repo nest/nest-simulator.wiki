@@ -25,6 +25,9 @@ When: 14.09 - 18.09.2020
   - The directory is very messy, it would be nice to clean it up by organizing the different files into different folders
   - Create separate folders for connecting, recording backend etc.
 
+**Other discussions**
+  - Badges discussion https://github.com/nest/nest-simulator/pull/1698
+
 **general**
   - get number of PRs down
      - evaluate GitHub projects efficacy, evaluate project-based updates replacing PR-based updates in Open NEST Meeting
