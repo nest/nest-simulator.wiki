@@ -9,6 +9,7 @@ When: 14.09 - 18.09.2020
 * [@stinebuu](https://github.com/stinebuu)
 * [@sarakonradi](https://github.com/sarakonradi)
 * [@steffengraber](https://github.com/steffengraber)
+* [@hakonsbm](https://github.com/hakonsbm)
 * [add your GitHub! name here!]
 
 ## TODO
