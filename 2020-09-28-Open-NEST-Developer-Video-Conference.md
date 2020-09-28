@@ -19,15 +19,52 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * no report
 1. PyNEST
+   * please have a look at #1773, note your ideas/comments in the issue
 1. Kernel
+   * nothing to report
 1. Installation
+   * nothing to report, closed couple of issues, still looking for MacOS developers.
 1. Infrastructure
+   * no report
 1. Documentation
+   * no major updates, cleaup and PRs as usual
 1. EBRAINS
+   * nothing to report
 1. (Feature) Random number generation
+   * still waiting, currently no updates
 1. (Feature) Automated Testing
+   * no report
 
-## In-depth discussion
+## In-depth discussion: Benchmarking setups for CoSim and NRP–NEST coupling
 
-* t.b.a.
+Special guests are Kim Sontheimer and Cristian Jimenez-Romero of the SimLab Neuroscience (Jülich)
+
+### Benchmarking setups for CoSim
+
+*Introduction of the discussion by Kim Sontheimer*
+
+* In-transit coupling of NEST and Elephant, stream simulation output into a synchronous analysis with Elephant
+* Current Implementation, MPI send spikeevents to in-transit server (sorting, transposition, …) coupled to down-stream analysis
+* Plans are to scale up to test till which size of network the synchronous analysis can keep pace
+
+#### Discussion
+
+* neurons per rank are known
+* clarification of "real-time" meaning, that simulation time advances at the same speed as the wall-clock.
+* which scalable model could be used for testing?
+  - `hpc_benchmark` long known 
+  - structured models available, but difficult to scale. need to keep reasonable activity
+* real-time not relevant for analysis, but only for real-world applications like robotics, sound-click, …
+
+
+### NEST–NRP interface architecture
+
+*Introduction of the context by Cristian Jimenez-Romero*
+
+#### Discussion
+
+* is a NEST simulator-simulator available for testing?
+* NRP is free of real-time constraint. closed-loop as fast as possible.
+* 
