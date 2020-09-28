@@ -7,8 +7,8 @@
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
-1. In-depth discussion
-   * Benchmarking setups for CoSim and the NRP-NEST coupling. Special guests will be Kim Sontheimer and Cristian Jimenez-Romero of the SimLab Neuroscience
+1. In-depth discussion **Benchmarking setups for CoSim and the NRP-NEST coupling** (Kim Sontheimer and Cristian Jimenez-Romero)
+
 
 ## Mailing list
 
@@ -62,7 +62,7 @@ Special guests are Kim Sontheimer and Cristian Jimenez-Romero of the SimLab Neur
 
 ### NEST–NRP interface architecture
 
-*Introduction of the context by Cristian Jimenez-Romero*
+*Introduction of the discussion by Cristian Jimenez-Romero*
 
 #### Discussion
 
