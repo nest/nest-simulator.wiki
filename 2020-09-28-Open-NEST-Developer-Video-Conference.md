@@ -13,6 +13,7 @@
 ## Mailing list
 
 * <https://nest-simulator.org/mailinglist>
+* all threads answered since last meeting
 
 ## Project team round
 
