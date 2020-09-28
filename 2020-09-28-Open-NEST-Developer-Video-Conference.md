@@ -65,6 +65,6 @@ Special guests are Kim Sontheimer and Cristian Jimenez-Romero of the SimLab Neur
 
 #### Discussion
 
-* is a NEST simulator-simulator available for testing?
-* NRP is free of real-time constraint. closed-loop as fast as possible.
-* 
+* is a NEST simulator-simulator available for testing? – not necessary, computationally inexpensive simulations can create sufficiently large streams of data. NEST's dry-run mode is not yet usable for this in the new versions.
+* NRP is free of real-time constraint. closed-loop simulations should be able to run as fast as possible in a simulated environment.
+* interactions with NEST are coordinated also with [NEST Desktop](https://github.com/babsey/NEST-Desktop)
