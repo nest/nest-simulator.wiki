@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * Module system refactoring
 
 ## Mailing list
 
@@ -27,6 +27,7 @@ Here we discuss topics that need broader attention, for example questions that c
 1. EBRAINS
 1. (Feature) Random number generation
 1. (Feature) Automated Testing
+1. 🌠 **NEW:** (Feature) Extension Module System
 
 ## In-depth discussion
 
