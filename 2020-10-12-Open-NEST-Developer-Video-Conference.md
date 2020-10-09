@@ -9,6 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * Module system refactoring
+   * Issue [#1773](https://github.com/nest/nest-simulator/issues/1773): wrapper around `Prepare` and `Run`
 
 ## Mailing list
 
