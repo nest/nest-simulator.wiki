@@ -8,7 +8,8 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * Module system refactoring
+   * [HBP CodeJam #11](https://www.humanbrainproject.eu/en/education/participatecollaborate/infrastructure-events-trainings/codejam-11/)
+   * [Extension Module System](https://github.com/nest/nest-simulator/projects/22)
    * Issue [#1773](https://github.com/nest/nest-simulator/issues/1773): wrapper around `Prepare` and `Run`
 
 ## Mailing list
