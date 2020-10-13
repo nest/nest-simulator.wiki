@@ -5,4 +5,5 @@ When: 09.11 - 13.11.2020
 ## Participants
 
 ## TODO
-- Lots of cool stuff!
+- nestkernel directory reorganization 
+    - see also: [#1790](https://github.com/nest/nest-simulator/issues/1790), [#1798](https://github.com/nest/nest-simulator/pull/1798), [#1175](https://github.com/nest/nest-simulator/issues/1175)
