@@ -23,6 +23,8 @@ Occasionally subgroups of developers gather for some days or a week of dedicated
 
 On Github we use an [[issue labeling scheme]] and [Projects](https://github.com/nest/nest-simulator/projects) to sort and organize issues and pull-requests. You can create tailored view on both with the [advanced search syntax](https://help.github.com/articles/searching-issues) and the [filtering project boards](https://help.github.com/en/github/managing-your-work-on-github/filtering-cards-on-a-project-board).
 
+New to NEST and want to contribute? Have a look at our [good first issue](https://github.com/nest/nest-simulator/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22) label for issues that are suitable for beginners.
+
 ### User contributed modules
 
 The NEST simulator can be extended by external modules that are loaded at runtime. Some users share their work and  you can use the additional functionality of these custom **[user contributed NEST-modules](NEST-Modules)** in your simulation. For comments and questions regarding the independently developed modules please contact the corresponding developers directly.
