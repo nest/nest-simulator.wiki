@@ -8,11 +8,10 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * Issue #1773 <https://github.com/nest/nest-simulator/issues/1773>:
-wrapper around |Prepare| and |Run| (postponed from last time)
+   * Issue [#1773](https://github.com/nest/nest-simulator/issues/1773):
+wrapper around `Prepare` and `Run` (postponed from last time)
+   * organizing [HBP CodeJam#11](https://www.humanbrainproject.eu/en/education/participatecollaborate/infrastructure-events-trainings/codejam-11/) activities
 
-   * organizing HBP CodeJam#11 activities
-<https://www.humanbrainproject.eu/en/education/participatecollaborate/infrastructure-events-trainings/codejam-11/>
 
 
 ## Mailing list
