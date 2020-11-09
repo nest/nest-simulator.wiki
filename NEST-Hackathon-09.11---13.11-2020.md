@@ -20,3 +20,8 @@ When: 09.11 - 13.11.2020
 - STDP documentation
 - "Recording from simulations" guide and ``spike_recorder``
 - Integrating build systems
+
+## PRs merged, issues closed
+For PRs merged, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aclosed+closed%3A2020-11-09..2020-11-13+)!
+
+For issues closed, see [here](https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2020-11-09..2020-11-13+)!
