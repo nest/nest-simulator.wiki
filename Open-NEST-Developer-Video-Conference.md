@@ -10,8 +10,8 @@ Below you find the minutes of past meetings.
 ## 2020
 
 * [Monday 23 November 2020, 11.30-12.30 CEST](2020-11-23-Open-NEST-Developer-Video-Conference)
-* [Monday 9 November 2020, 11.30-12.30 CEST](2020-11-09-Open-NEST-Developer-Video-Conference)
-* **[Monday 26 October 2020, 11.30-12.30 CEST](2020-10-26-Open-NEST-Developer-Video-Conference)**
+* **[Monday 9 November 2020, 11.30-12.30 CEST](2020-11-09-Open-NEST-Developer-Video-Conference)**
+* [Monday 26 October 2020, 11.30-12.30 CEST](2020-10-26-Open-NEST-Developer-Video-Conference)
 * [Monday 12 October 2020, 11.30-12.30 CEST](2020-10-12-Open-NEST-Developer-Video-Conference)
 * [Monday 28 September 2020, 11.30-12.30 CEST](2020-09-28-Open-NEST-Developer-Video-Conference)
 * [Monday 14 September 2020, 11.30-12.30 CEST](2020-09-14-Open-NEST-Developer-Video-Conference)
