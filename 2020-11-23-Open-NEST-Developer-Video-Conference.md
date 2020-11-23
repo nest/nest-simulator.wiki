@@ -30,15 +30,15 @@ Here we discuss topics that need broader attention, for example questions that c
    * Timers being finalized for last barriers being removed, CI needs to rerun.
 1. Installation
    * no major updates
-   * discussed Fedora libpython linking #1630
+   * discussed Fedora libpython linking [#1630](https://github.com/nest/nest-simulator/issues/1630)
 1. Infrastructure
    * Travis is up and working again
    * fixed the warning reporting and included ignore-list for unsolvable SLI warnings. *now at zero warnings*, build will fail if you introduce new ones. Look into the Travis build log, the summary contains the list of files that contains the warnings.
-   * need review of the CI pipeline documentation #1837
+   * need review of the CI pipeline documentation [#1837](https://github.com/nest/nest-simulator/issues/1837)
 1. Documentation
    * closed ~10 documentation related PRs in the last weeks
    * NEST Server documentation updated, expect PR soon.
-   * build system refactored to unify build and doc system. Requires more testing/review. #1843
+   * build system refactored to unify build and doc system. Requires more testing/review. [#1843](https://github.com/nest/nest-simulator/issues/1843)
 1. EBRAINS
    * nothing to report
 1. (Feature) Random number generation
@@ -48,7 +48,7 @@ Here we discuss topics that need broader attention, for example questions that c
    * nothing to report
 1. (Feature) Extension Module System
    * see *kernel*
-   * ConnGen refactoring done and reviewed #1830, works since MacOS fix is in.
+   * ConnGen refactoring done and reviewed [#1830](https://github.com/nest/nest-simulator/issues/1830), works since MacOS fix is in.
    * SLI dependencies are now all gone
    * planning a hack-a-day for implementing first ideas of new extension module system.
 
@@ -78,6 +78,7 @@ Comments:
 * alternatives are coming up everywhere, investigating current possibilities.
   * GitHub actions
   * GitLab runners
+  * Jenkins
   * …
 * sunset of travis-ci.org till end of the year.
 
