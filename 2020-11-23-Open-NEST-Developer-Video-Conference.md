@@ -49,7 +49,36 @@ Here we discuss topics that need broader attention, for example questions that c
 1. (Feature) Extension Module System
    * see *kernel*
    * ConnGen refactoring done and reviewed #1830, works since MacOS fix is in.
+   * SLI dependencies are now all gone
+   * planning a hack-a-day for implementing first ideas of new extension module system.
 
 ## In-depth discussion
 
-* t.b.a.
+### Compiler variants vs. MPI implementations
+
+* investigating performance comparison to 2.14
+* @akurth saw `SetStatus()` calls not terminating with large enough number of neurons (368 for serial, 210 for parallel)
+* works with `gcc`, but `mpicc` does not, intel compilers neither.
+
+Comments:
+* maybe bisect between 2.14 and master, may not be a compiler problem
+* try plain intel compiler without MPI
+* if point of fix is found, back-port could be possible.
+
+
+### Proposed topic: OSS plans on Travis CI for NEST and NESTML
+
+* Travis was bought, now changing payment plans
+* now credits for build jobs (translating to minutes of build time)
+* open-source projects can change plan for different resource allocation
+  * applied for NESTML and for NEST
+  * not clear what the OSS plan would actually be
+  * https://blog.travis-ci.com/2019-01-23-travis-ci-joins-idera-inc points out that:
+    > Project must not be sponsored by a commercial company or organization (monetary or with employees paid to work on the project)
+* alternatives are coming up everywhere, investigating current possibilities.
+  * GitHub actions
+  * GitLab runners
+  * …
+* sunset of travis-ci.org till end of the year.
+
+*=> investigate options*
