@@ -72,4 +72,5 @@ Here we discuss topics that need broader attention, for example questions that c
 * handle creation and connection generation on C++ level
 * hand Projection objects to C++ from Python level
 * Models handled as classes on Python level and instantiation is possible to parallelize on kernel level.
+
 **=> Separate break-out VC next week**
