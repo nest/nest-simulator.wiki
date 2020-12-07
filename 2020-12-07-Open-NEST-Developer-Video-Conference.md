@@ -57,7 +57,7 @@ Here we discuss topics that need broader attention, for example questions that c
 * difficult to separate small(squash) and medium(non-squash)
 * Github already treats source-branch squashed force-pushes correctly, i.e. developers can squash commits even after filing the PR.
 
-*=> Only squash if requested by the author and squash makes sense. Generally stick with plain merges to preserve smaller changes for bisections.*
+**=> Only squash if requested by the author and squash makes sense. Generally stick with plain merges to preserve smaller changes for bisections.**
 
 ### Naming of *main* branch of the repository
 
@@ -72,4 +72,4 @@ Here we discuss topics that need broader attention, for example questions that c
 * handle creation and connection generation on C++ level
 * hand Projection objects to C++ from Python level
 * Models handled as classes on Python level and instantiation is possible to parallelize on kernel level.
-* **=> Separate break-out VC next week**
+**=> Separate break-out VC next week**
