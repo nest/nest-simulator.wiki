@@ -45,15 +45,16 @@ rule update_all:
         git ci -m "extended list of video conferences"
         echo "ready to push updates to the wiki!"
         cat <<EOT
-
-Update complete.
-
-To see the changes that you are about to push type
-    git diff origin/HEAD..
-
-If everything is fine run
-    git push
-
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
+* Update complete.                                          *
+*                                                           *
+*   To see the changes that you are about to push type      *
+*   $ git diff origin/HEAD..                                *
+*                                                           *
+*   If everything is fine run                               *
+*   $ git push                                              *
+*                                                           *
+* * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 EOT
         '''
 
