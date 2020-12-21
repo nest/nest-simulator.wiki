@@ -43,6 +43,8 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
+### NeuronGPU
+
 * Presentation on "NeuronGPU" by Bruno Golosio
 * comparing NEST with NeuronGPU (and with GeNN, CarlSim) w.r.t.
   * average firing rate
