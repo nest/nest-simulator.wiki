@@ -19,16 +19,39 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * working on STDP support requests
 1. PyNEST
+   * nothing major to report
 1. Kernel
+   * nothing major to report
 1. Installation
+   * nothing major to report
 1. Infrastructure
+   * no further response from Travis team
+   * experimenting with alternative solution
 1. Documentation
+   * nothing major to report
 1. EBRAINS
+   * nothing to report
 1. (Feature) Random number generation
+   * no report
 1. (Feature) Automated Testing
+   * no report
 1. (Feature) Extension Module System
+   * no report
 
 ## In-depth discussion
 
-* t.b.a.
+### Proper install of NEST Python module
+
+* currently one nest install vs. many Python installs (eg. IDE environment, conda, venv, …)
+  * python module loadable e.g. via PYTHONPATH (bad!!!)
+  * python module can be compiled for each environment (and installed into the environment)
+  * NEST may be compiled with different features in different environments
+    ```
+    conda activate someenv
+    cmake -DCMAKE_INSTALL_PREFIX=$CONDA_PREFIX /path/to/source
+    ```
+  * https://github.com/arbor-sim/arbor/blob/master/python/CMakeLists.txt
+    python -c "import sysconfig; print(sysconfig.get_path('platlib'))"
+    https://github.com/arbor-sim/arbor/pull/1277/files
