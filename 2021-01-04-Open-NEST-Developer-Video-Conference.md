@@ -52,7 +52,8 @@ Here we discuss topics that need broader attention, for example questions that c
     conda activate someenv
     cmake -DCMAKE_INSTALL_PREFIX=$CONDA_PREFIX /path/to/source
     ```
-  * https://github.com/arbor-sim/arbor/blob/master/python/CMakeLists.txt
+  * posible solution similar to Arbor (see [CMakeLists.txt](https://github.com/arbor-sim/arbor/blob/master/python/CMakeLists.txt) and [Arbor-PR#1277](https://github.com/arbor-sim/arbor/pull/1277/files)) using the Python
+    [sysconfig module](https://docs.python.org/3/library/sysconfig.html#installation-paths)
+    ```bash
     python -c "import sysconfig; print(sysconfig.get_path('platlib'))"
-    https://github.com/arbor-sim/arbor/pull/1277/files
-    https://docs.python.org/3/library/sysconfig.html#installation-paths
+    ```
