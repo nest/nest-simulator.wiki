@@ -55,3 +55,4 @@ Here we discuss topics that need broader attention, for example questions that c
   * https://github.com/arbor-sim/arbor/blob/master/python/CMakeLists.txt
     python -c "import sysconfig; print(sysconfig.get_path('platlib'))"
     https://github.com/arbor-sim/arbor/pull/1277/files
+    https://docs.python.org/3/library/sysconfig.html#installation-paths
