@@ -3,6 +3,15 @@ Where: Online
 When: 09.11 - 13.11.2020
 
 ## Participants
+* [@clinssen](https://github.com/clinssen)
+* [@terhorstd](https://github.com/terhorstd)
+* [@jougs](https://github.com/jougs)
+* [@stinebuu](https://github.com/stinebuu)
+* [@sarakonradi](https://github.com/sarakonradi)
+* [@steffengraber](https://github.com/steffengraber)
+* [@hakonsbm](https://github.com/hakonsbm)
+* [@gtrensch](https://github.com/gtrensch)
+* [@lekshmideepu](https://github.com/lekshmideepu)
 
 ## TODO
 - nestkernel directory reorganization 
