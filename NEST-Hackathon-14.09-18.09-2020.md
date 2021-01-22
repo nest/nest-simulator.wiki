@@ -14,6 +14,7 @@ When: 14.09 - 18.09.2020
 * [@gtrensch](https://github.com/gtrensch)
 * [@suku248](https://github.com/suku248)
 * [@heplesser](https://github.com/heplesser)
+* [@lekshmideepu](https://github.com/lekshmideepu)
 
 ## TODO
 **Automatic testing**
