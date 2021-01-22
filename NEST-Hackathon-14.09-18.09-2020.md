@@ -12,6 +12,8 @@ When: 14.09 - 18.09.2020
 * [@hakonsbm](https://github.com/hakonsbm)
 * [@bsvogler](https://github.com/bsvogler)
 * [@gtrensch](https://github.com/gtrensch)
+* [@suku248](https://github.com/suku248)
+* [@heplesser](https://github.com/heplesser)
 
 ## TODO
 **Automatic testing**
