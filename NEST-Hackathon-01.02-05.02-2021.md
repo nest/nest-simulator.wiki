@@ -4,7 +4,21 @@ When: 01.02 - 05.02.2021
 
 ## Participants
 
-[@steffengraber](https://github.com/steffengraber)
+## The plan!
+
+* Get NEST3 as ready to go as possible
+  * freeze features
+
+* review all PRs
+  * RNG PR (mainly documentation, @plesser)
+  * install instructions, esp. for Mac (@plesser)
+  * NEST input-side PR (@jougs)
+    * documentation changes (@jougs, @sarakonradi)
+    * hashmaps for IO (not NEST3, needs discussion, @gtrensch)
+  * Vector neurons, via NESTML and also changes in multimeter (needs discussion)
+  * tidy up make target names (@jougs)
+  * NEST Server docs (@jougs)
+  * PyNEST examples (@terhorstd)
 
 
 ## TODO
