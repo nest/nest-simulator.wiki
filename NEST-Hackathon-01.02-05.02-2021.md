@@ -7,7 +7,6 @@ When: 01.02 - 05.02.2021
 * @terhorstd
 * @heplesser
 * @gtrensch
-* @Steffengraber
 
 ## The plan!
 
@@ -24,6 +23,7 @@ When: 01.02 - 05.02.2021
   * tidy up make target names (@jougs)
   * NEST Server docs (@jougs)
   * PyNEST examples (@terhorstd)
+  * instrumentation vs. connectivity generation
 
 
 ## TODO
