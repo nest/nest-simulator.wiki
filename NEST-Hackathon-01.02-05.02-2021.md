@@ -4,6 +4,9 @@ When: 01.02 - 05.02.2021
 
 ## Participants
 
+* @terhorstd
+
+
 ## The plan!
 
 * Get NEST3 as ready to go as possible
