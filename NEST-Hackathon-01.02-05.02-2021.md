@@ -4,7 +4,7 @@ When: 01.02 - 05.02.2021
 
 ## Participants
 
-@steffengraber
+[@steffengraber](https://github.com/steffengraber)
 
 
 ## TODO
