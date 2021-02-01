@@ -8,6 +8,8 @@ When: 01.02 - 05.02.2021
 * @heplesser
 * @gtrensch
 * @clinssen
+* @steffengraber
+* @stinebuu
 
 ## The plan!
 
