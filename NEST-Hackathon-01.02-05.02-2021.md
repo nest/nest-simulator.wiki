@@ -6,6 +6,7 @@ When: 01.02 - 05.02.2021
 
 * @terhorstd
 * @heplesser
+* @gtrensch
 
 ## The plan!
 
