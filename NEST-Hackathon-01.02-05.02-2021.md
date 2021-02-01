@@ -10,6 +10,7 @@ When: 01.02 - 05.02.2021
 * @clinssen
 * @steffengraber
 * @stinebuu
+* @jessica-mitchell
 
 ## The plan!
 
