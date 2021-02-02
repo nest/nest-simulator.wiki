@@ -41,4 +41,6 @@ When: 01.02 - 05.02.2021
 ## PRs merged, issues closed
 For PRs merged, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aclosed+closed%3A2021-02-01..2021-02-07+)!
 
+For PRs opened, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aopen+created%3A2021-02-01..2021-02-07+)!
+
 For issues closed, see [here](https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2021-02-01..2021-02-07+)!
