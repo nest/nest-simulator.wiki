@@ -17,6 +17,7 @@ When: 01.02 - 05.02.2021
 * @suku248
 * @pnbabu
 * @babsey
+* @lekshmideepu
 
 ## The plan!
 
