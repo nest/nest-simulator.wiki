@@ -59,3 +59,24 @@ Here we discuss topics that need broader attention, for example questions that c
       * test environment
     * nest-server (always built, but doesn't run without runtime dependencies)
   * which packaging to support? (conda, native(apt,pip), brew?)
+
+What use-cases do we see, e.g. on the mailing list
+* run-only
+* build nest-simulator locally
+* build documentation
+* deploy on resources (e.g. [EBRAINS](https://ebrains.eu))
+
+One setup that contains all
+* low maintenance
+* many components not needed
+separate X for each UC
+* difficult/more complex for many users
+
+Is a central specification possible from which different env specs can be built?
+* not want to maintain own package database for different names in brew vs. apt vs. conda vs. …
+* pip-only solution possible? `pip install cmake`
+* security updates usually do not come into user-built environments (at least not by admins)
+  * need to leave this choice to the user
+  * updating environments *is* possible (`conda env update`)
+* what needs to be possible by "power-users"?
+* large combinatorial space is very difficult to test
