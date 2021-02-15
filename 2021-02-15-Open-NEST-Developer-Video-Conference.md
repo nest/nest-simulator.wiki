@@ -52,4 +52,10 @@ Here we discuss topics that need broader attention, for example questions that c
 
 * extractor for dependencies (a la `grep import`)
 * many different environments required
-* 
+* [#1612](https://github.com/nest/nest-simulator/issues/1612) is still open, but how to document for the different cases? Currently different descriptions for docs, tests, build, runtime, …
+  * multiple requirements files needed?!
+    * doc system
+    * build-time environment
+      * test environment
+    * nest-server (always built, but doesn't run without runtime dependencies)
+  * which packaging to support? (conda, native(apt,pip), brew?)
