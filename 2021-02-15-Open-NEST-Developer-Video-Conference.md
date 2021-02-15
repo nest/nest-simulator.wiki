@@ -80,3 +80,4 @@ Is a central specification possible from which different env specs can be built?
   * updating environments *is* possible (`conda env update`)
 * what needs to be possible by "power-users"?
 * large combinatorial space is very difficult to test
+* **one path that works for all** and let users deviate from that.
