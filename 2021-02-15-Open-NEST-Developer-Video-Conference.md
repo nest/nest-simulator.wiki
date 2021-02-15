@@ -6,6 +6,8 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
+   * documentation of items asked for on the mailing list has to be made more prominent
+   * all messages handled
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * t.b.a.
@@ -19,16 +21,35 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * working on STDP testcases
 1. PyNEST
+   * nothing to report
 1. Kernel
+   * waiting for reviewers to merge instrumentation PR
+   * #1549 "revised RNGs" now under review
 1. Installation
+   * nothing major to report
+   * discussing different ways of dependency/environment specifications
 1. Infrastructure
+   * when to switch on the Github actions on master
+   * run Travis in parallel for some time to compare results, then turn off Travis.
 1. Documentation
+   * much progress on doc build system, pynest examples, RNG documentation
+   * fixes and maintenance
 1. EBRAINS
+   * nothing to report
 1. (Feature) Random number generation
+   * see kernel
 1. (Feature) Automated Testing
+   * nothing to report
 1. (Feature) Extension Module System
+   * nothing to report
+
 
 ## In-depth discussion
 
-* t.b.a.
+### Different ways of dependency/environment specifications
+
+* extractor for dependencies (a la `grep import`)
+* many different environments required
+* 
