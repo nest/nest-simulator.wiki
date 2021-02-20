@@ -8,6 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
+   * Minimal Python version required: hike to 3.7 or 3.8 ([see #1932](https://github.com/nest/nest-simulator/pull/1932#issuecomment-782710952) 
    * t.b.a.
 
 ## Mailing list
