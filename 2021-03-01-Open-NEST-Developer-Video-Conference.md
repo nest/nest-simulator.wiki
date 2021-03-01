@@ -9,6 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * Minimal Python version required: hike to 3.7 or 3.8 ([see #1932](https://github.com/nest/nest-simulator/pull/1932#issuecomment-782710952))?
+   * Resolve PR dependencies
    * What is the meaning of "make all".
    * Removing large binary blobs from repository
 
@@ -49,7 +50,26 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
-### Resolve PR dependencies
 ### Minimal Python version required: hike to 3.7 or 3.8 ([see #1932](https://github.com/nest/nest-simulator/pull/1932#issuecomment-782710952))?
-### What is the meaning of "make all".
+
+  Discussed minimally required Python version. Especially for new Python constructs the version requirement would need to be >=3.7.
+  * **DECISION:** minimum requirement 3.8\*
+
+### Resolve PR dependencies
+
+  * PR dependencies seem to block merging for several PRs
+  * closed abandoned/resolved PRs
+  * discussed blocks from reviewer side
+  * dependencies in documentation generation for different target formats [#1899](https://github.com/nest/nest-simulator/issues/1899)
+    * HTML output (parsed RST)
+    * API help (unparsed RST? Markdown?)
+    * …
+
+
+### What is the meaning of "make all"
+
+  *discussion postponed*
+
 ### Removing large binary blobs from repository
+
+  *discussion postponed*
