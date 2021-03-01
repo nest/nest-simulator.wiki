@@ -9,7 +9,8 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * Minimal Python version required: hike to 3.7 or 3.8 ([see #1932](https://github.com/nest/nest-simulator/pull/1932#issuecomment-782710952))?
-   * t.b.a.
+   * What is the meaning of "make all".
+   * Removing large binary blobs from repository
 
 ## Mailing list
 
@@ -20,16 +21,35 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * singularities issue between Doc and Model teams
+   * preparing sprint for hackathon for NESTML 4.0
 1. PyNEST
+   * request input from other teams on [#1821](https://github.com/nest/nest-simulator/issues/1821)
+     * behaviour is as expected, may need to update error message to be more understandable.
 1. Kernel
+   * nothing to report
 1. Installation
+   * discussed different "all" "nodoc" etc. make targets, proposal: change to cmake configurations
 1. Infrastructure
+   * created environment files for everything in one file.
 1. Documentation
-1. EBRAINS
+   * IDE instructions and MacOS install instructions being written
+   * extraction of Microcircuit, postponed discussion
+   * worked on documentation style guide
+1. EBRAINS & StackOverflow
+   * nothing major to report
 1. (Feature) Random number generation
+   * checking/validating with real-world models
+   * PR [#1549](https://github.com/nest/nest-simulator/issues/1548) review is progressing
 1. (Feature) Automated Testing
+   * nothing to report
 1. (Feature) Extension Module System
+   * joining NESTML hackaton to get things done.
+
 
 ## In-depth discussion
 
-* t.b.a.
+### Resolve PR dependencies
+### Minimal Python version required: hike to 3.7 or 3.8 ([see #1932](https://github.com/nest/nest-simulator/pull/1932#issuecomment-782710952))?
+### What is the meaning of "make all".
+### Removing large binary blobs from repository
