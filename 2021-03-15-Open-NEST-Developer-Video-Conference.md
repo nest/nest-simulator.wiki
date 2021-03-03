@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * Python installation of NEST, see [#1948](https://github.com/nest/nest-simulator/issues/1948), [#1959](https://github.com/nest/nest-simulator/pull/1959)
 
 ## Mailing list
 
