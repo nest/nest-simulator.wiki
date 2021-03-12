@@ -11,6 +11,7 @@ When: 19.04 - 23.04.2021
 
 ## Discussion points
 * The terms "connection" and "synapse" are used somewhat interchangeably. It would be great to discuss making this more consistent across the code and docs.
+* How to permanently remove large binary blobs from a git repository
 
 
 ## PRs merged, issues closed
