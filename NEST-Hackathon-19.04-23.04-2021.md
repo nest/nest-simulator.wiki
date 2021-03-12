@@ -8,6 +8,9 @@ When: 19.04 - 23.04.2021
 ## The plan!
 *
 
+## Discussion points
+* The terms "connection" and "synapse" are used somewhat interchangeably. It would be great to discuss making this more consistent across the code and docs.
+
 
 ## PRs merged, issues closed
 For PRs merged, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aclosed+closed%3A2021-04-19..2021-04-23+)
