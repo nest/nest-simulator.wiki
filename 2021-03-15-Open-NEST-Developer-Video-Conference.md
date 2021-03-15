@@ -6,7 +6,9 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
-   * regarding StackOverflow answers … 
+   * regarding StackOverflow answers: Important Q&A from the mailing list will be transfered to SO to gain better visibility.  @helveg, volunteered to keep an eye on this.
+   * Documentation will be adequately linked from the SO answers
+   * SO team is working on solutions to float more up-to-date information up in search results (as to not show ancient install bug-fixes, etc…)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * Python installation of NEST, see [#1948](https://github.com/nest/nest-simulator/issues/1948), [#1959](https://github.com/nest/nest-simulator/pull/1959)
