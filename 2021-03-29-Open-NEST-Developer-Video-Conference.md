@@ -9,7 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * CMake targets vs. CMake flags #1905 Microhackathon
-   * Dump/reload discussion (*not* checkpointing!)
+   * Discuss dump/reload of connectivity (*not* checkpointing!)
 
 ## Mailing list
 
