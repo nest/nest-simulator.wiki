@@ -9,7 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * Single vs double quotes for Python strings?
-   * NEST Documentation Style Guide [#1986](https://github.com/nest/nest-simulator/pull/1986)
+   * NEST Documentation Style Guide ([#1986](https://github.com/nest/nest-simulator/pull/1986))
    
 ## Mailing list
 
