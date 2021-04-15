@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * Single vs double quotes for Python strings?
+   * Single vs double quotes for Python strings? See also [this discussion](https://github.com/nest/nest-simulator/pull/1986#discussion_r610373605)
    * NEST Documentation Style Guide ([#1986](https://github.com/nest/nest-simulator/pull/1986))
    
 ## Mailing list
