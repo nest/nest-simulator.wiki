@@ -21,6 +21,7 @@ When: 19.04 - 23.04.2021
 * NEST error messages page in documentation - Jochen, Jessica, Sara
 * Blockvector vs namedvector - Jochen, Håkon
 * Common access points for documentation (non-NEST) - HEP, Sara, Steffen
+* NEST pip install - Charl, Jochen, Robin de Schepper, Guido
 
 
 ## PRs merged, issues closed
