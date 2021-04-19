@@ -3,7 +3,20 @@ Where: Online
 When: 19.04 - 23.04.2021
 
 ## Participants
-* 
+* Jochen
+* Jessica
+* Sara
+* Steffen
+* Charl
+* Pooja
+* Guido
+* Håkon
+* Susanne
+* Hans Ekkehard
+* Stine
+* Anno
+* Jasper
+* Sebastian
 
 ## The plan!
 * [#1840](https://github.com/nest/nest-simulator/pull/1840) (@clinssen)
