@@ -22,6 +22,7 @@ When: 19.04 - 23.04.2021
 * Blockvector vs namedvector - Jochen, Håkon
 * Common access points for documentation (non-NEST) - HEP, Sara, Steffen
 * NEST pip install - Charl, Jochen, Robin de Schepper, Guido
+* Calibrate, what it does and what it should do - Charl, Pooja, Jochen
 
 
 ## PRs merged, issues closed
