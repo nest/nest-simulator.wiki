@@ -17,6 +17,7 @@ When: 19.04 - 23.04.2021
 * Anno
 * Jasper
 * Sebastian
+* Dennis
 
 ## The plan!
 * [#1840](https://github.com/nest/nest-simulator/pull/1840) (@clinssen)
@@ -27,15 +28,24 @@ When: 19.04 - 23.04.2021
 * Module system refactoring - review in joint session on Friday
 
 ## Discussion points
-* The terms "connection" and "synapse" are used somewhat interchangeably. It would be great to discuss making this more consistent across the code and docs. - Charl, Jessica, Sara, Jochen
-* Names: what are extensions, components, ++. Need good names! - Jochen, Jessica
-* How to permanently remove large binary blobs from a git repository - Charl
-* How are secondary events registered - Jochen, Susi, HEP, Charl, Pooja (around 2 hours)
-* NEST error messages page in documentation - Jochen, Jessica, Sara
-* Blockvector vs namedvector - Jochen, Håkon
-* Common access points for documentation (non-NEST) - HEP, Sara, Steffen
-* NEST pip install - Charl, Jochen, Robin de Schepper, Guido
-* Calibrate, what it does and what it should do - Charl, Pooja, Jochen
+* The terms "connection" and "synapse" are used somewhat interchangeably. It would be great to discuss making this more consistent across the code and docs.
+  - Charl, Jessica, Sara, Jochen
+* Names: what are extensions, components, ++. Need good names!
+  - Jochen, Jessica
+* How to permanently remove large binary blobs from a git repository
+  - Charl
+* How are secondary events registered
+  - Jochen, Susi, HEP, Charl, Pooja (around 2 hours)
+* NEST error messages page in documentation
+  - Jochen, Jessica, Sara
+* Blockvector vs namedvector
+  - Jochen, Håkon
+* Common access points for documentation (non-NEST)
+  - HEP, Sara, Steffen
+* NEST pip install
+  - Charl, Jochen, Robin de Schepper, Guido
+* Calibrate, what it does and what it should do
+  - Charl, Pooja, Jochen
 
 
 ## PRs merged, issues closed
