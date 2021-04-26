@@ -57,6 +57,11 @@ Here we discuss topics that need broader attention, for example questions that c
 ## In-depth discussion
 
 ### NEST Documentation Style Guide ([#1986](https://github.com/nest/nest-simulator/pull/1986))
-### Single vs double quotes for Python strings? See also [this discussion](https://github.com/nest/nest-simulator/pull/1986#discussion_r610373605)
-   * Which well-established style guide to build on? See also [this discussion](https://github.com/nest/nest-simulator/pull/1986#discussion_r613510749)
+
+* made some general style decisions for documentation (will be included in the style guide)
+  * do not use contractions
+  * punctuation: ", for example," with commas, …
+  * always use `sec_`/`fig_`/… reference prefixes
+  * …
+* started discussion will be continued in separate meeting focusing on NEST documentation first
 
