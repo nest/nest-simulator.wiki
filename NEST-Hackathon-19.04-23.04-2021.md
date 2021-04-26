@@ -43,7 +43,7 @@ When: 19.04 - 23.04.2021
   - Jochen, Håkon
 * Common access points for documentation (non-NEST)
   - HEP, Sara, Steffen
-* NEST pip install
+* NEST in virtual environments (pip install)
   - Charl, Jochen, Robin de Schepper, Guido
 * Calibrate, what it does and what it should do
   - Charl, Pooja, Jochen
