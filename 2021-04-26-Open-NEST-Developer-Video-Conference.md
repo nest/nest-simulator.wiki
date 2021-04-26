@@ -46,7 +46,7 @@ Here we discuss topics that need broader attention, for example questions that c
 1. EBRAINS
    * discussion for EBRAINS High-level support team (HLST) contact person of NEST Simulator
    * invitation for talk about NEST on ICEI infrastructure (contact @heplesser)
-   * currently ongoing [ANDA Course]() can provide feed-back about usage of EBRAINS resources soon. (preliminary: works but slow and few resources)
+   * currently ongoing [ANDA Course](https://www.bernstein-network.de/en/news/events/anda-2020-g-node-advanced-neural-data-analysis-course) can provide feed-back about usage of EBRAINS resources soon. (preliminary: works but slow and few resources)
 1. (Feature) Random number generation
    * Closed Project.
 1. (Feature) Automated Testing
