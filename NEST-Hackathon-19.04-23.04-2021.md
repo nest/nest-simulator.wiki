@@ -24,6 +24,7 @@ When: 19.04 - 23.04.2021
 * [#820](https://github.com/nest/nest-simulator/issues/820) (@clinssen, @YounesBouhadjar)
 * [#1549](https://github.com/nest/nest-simulator/issues/1549) (@heplesser)
 * [#1986](https://github.com/nest/nest-simulator/issues/1986)
+* [#1959](https://github.com/nest/nest-simulator/pull/1959) (@gtrensch, @Helveg)  
 * NEST Server documentation - Jochen, Sara
 * Module system refactoring - review in joint session on Friday
 
