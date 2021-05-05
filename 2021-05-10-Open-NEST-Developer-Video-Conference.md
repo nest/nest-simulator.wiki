@@ -8,7 +8,8 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * Interactively debugging [GitHub Actions](https://github.com/nest/nest-simulator/actions) failures
+   * Discussion of STDP synapse unit testing [#1840](https://github.com/nest/nest-simulator/pull/1840)
 
 ## Mailing list
 
