@@ -52,6 +52,7 @@ Here we discuss topics that need broader attention, for example questions that c
    * adding a stages that includes https://github.com/mxschmitt/action-tmate allows to SSH into the VM.
    * uses tmate.io service
    * potentially exposes tokens in the environment of the VM
+   * remove the extra stages before creating a pull-request!
 
 ### Discussion of STDP synapse unit testing [#1840](https://github.com/nest/nest-simulator/pull/1840)
 
