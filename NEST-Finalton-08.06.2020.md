@@ -31,6 +31,7 @@ When: 08.06.2020
      - do `make html` and install until it works!
 - Fix catching build warnings in GitHub Actions [#2056](https://github.com/nest/nest-simulator/pull/2056)
   - Jochen, Håkon, Stine short session, then merge
+  - Merged!
 
 ### Other issues/PRs
 - Calibrate
