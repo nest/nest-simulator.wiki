@@ -2,6 +2,16 @@ Where: Online
 When: 08.06.2020
 
 ## Participants
+- Jochen
+- Dennis
+- Charl
+- Guido
+- Steffen
+- Håkon
+- Younes
+- Pooja
+- Susanne
+- Stine
 
 ## THE PLAN
 **Get the NEST 3.0 [milestone](https://github.com/nest/nest-simulator/milestone/2) down to zero!**
