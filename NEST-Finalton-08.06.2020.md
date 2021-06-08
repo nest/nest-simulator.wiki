@@ -36,7 +36,9 @@ When: 08.06.2020
 - Calibrate
   - After lunch, with Pooja
   - Help solve #1773?
+  - See also [#2060](https://github.com/nest/nest-simulator/issues/2060)
 - [1773](https://github.com/nest/nest-simulator/issues/1773) (Jochen, Stine, public) After lunch
+  - Closed. Follow up issue [#2060](https://github.com/nest/nest-simulator/issues/2060) will solve the problems.
 - [1959](https://github.com/nest/nest-simulator/issues/1959) (Dennis, Guido) Will book a slot
 - [2007](https://github.com/nest/nest-simulator/issues/2007)
   - DECISION: Use `nest-simulator`, not `nest`
