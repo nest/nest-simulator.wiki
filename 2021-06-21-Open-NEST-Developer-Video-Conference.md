@@ -7,12 +7,12 @@
 1. Welcome
    * Releases
      * NEST 3.0 is out!
-       > Hahne, Jan et al. (2021). NEST 3.0. Zenodo. 10.5281/zenodo.4739103. The full citation is available in different formats on Zenodo.
+       > Hahne, Jan et al. (2021). NEST 3.0. Zenodo. [doi:10.5281/zenodo.4739103](https://doi.org/10.5281/zenodo.4739103). The full citation is available in different formats on Zenodo.
      * NESTML 4.0 is out! 
-       > Pooja Nagendra Babu, Charl Linssen, Jochen Martin Eppler, Tobias Schulte to Brinke, Abolfazl Ziaeemehr, Tanguy Fardet, Younes Bouhadjar, Renato Duarte, Bernhard Rumpe and Abigail Morrison (2021). *NESTML 4.0.* Zenodo. doi:10.5281/zenodo.4740083 <https://doi.org/10.5281/zenodo.4740083>.
+       > Pooja Nagendra Babu, Charl Linssen, Jochen Martin Eppler, Tobias Schulte to Brinke, Abolfazl Ziaeemehr, Tanguy Fardet, Younes Bouhadjar, Renato Duarte, Bernhard Rumpe and Abigail Morrison (2021). *NESTML 4.0.* Zenodo. [doi:10.5281/zenodo.4740083](https://doi.org/10.5281/zenodo.4740083).
 
      * ODE-toolbox 2.3 is also out!
-       > Charl Linssen, Shraddha Jain, Abigail Morrison and Jochen M. Eppler (2020) *ODE-toolbox: Automatic selection and generation of integration schemes for systems of ordinary differential equations.* Zenodo. doi:10.5281/zenodo.4245012 <https://doi.org/10.5281/zenodo.4245012>.
+       > Charl Linssen, Shraddha Jain, Abigail Morrison and Jochen M. Eppler (2020) *ODE-toolbox: Automatic selection and generation of integration schemes for systems of ordinary differential equations.* Zenodo. [doi:10.5281/zenodo.4245012](https://doi.org/10.5281/zenodo.4245012).
      * NEST Desktop *very soon*
    * NEST Conference 2021 next week!
      * today last day to register!!!
