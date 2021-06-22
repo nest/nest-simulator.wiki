@@ -1,6 +1,6 @@
 Where: Online
 
-When: 30.06 - 02.06.2021
+When: 30.06 - 02.07.2021
 
 ## Participants
 
