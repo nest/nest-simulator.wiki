@@ -11,6 +11,10 @@ When: 30.06 - 02.06.2021
 
 ## The Plan!
 
+* STDP unit test [#1840](https://github.com/nest/nest-simulator/pull/1840) [CL]
+  * Moving offset from Event to Time class (discussion/benchmarking) [CL]
+
+
 ## PRs merged, issues closed
 For PRs merged, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aclosed+closed%3A2021-06-30..2021-07-04+)
 
