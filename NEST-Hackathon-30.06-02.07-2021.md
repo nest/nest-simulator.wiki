@@ -8,6 +8,10 @@ When: 30.06 - 02.07.2021
 * pip install nest-simulator ([#2073](https://github.com/nest/nest-simulator/pull/2073)) -> test, discuss ++
 * Installation in virtual environments, some issues fixed and merged (see [#1959](https://github.com/nest/nest-simulator/pull/1959) and [#2080](https://github.com/nest/nest-simulator/pull/2080))
   * What do we do about release?
+* documentation
+    * intersphinx - set up / how to use it effectively
+    * (discussion) improving workflow for handling documentation, how to ensure documentation is considered by developers, what kinds of guidelines are needed and where should they be made accessible
+
 
 ## The Plan!
 
