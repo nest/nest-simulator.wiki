@@ -12,6 +12,9 @@ When: 30.06 - 02.07.2021
     * intersphinx - set up / how to use it effectively
     * (discussion) improving workflow for handling documentation, how to ensure documentation is considered by developers, what kinds of guidelines are needed and where should they be made accessible
 * Connection prototype
+* Code generation
+* New releases -> timebased release?
+    
 
 
 ## The Plan!
