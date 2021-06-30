@@ -3,6 +3,16 @@ Where: Online
 When: 30.06 - 02.07.2021
 
 ## Participants
+* Pooja
+* Charl
+* Jochen
+* Steffen
+* Jessica
+* Sebastian
+* Dennis
+* Stine
+* Hans Ekkehard
+* Håkon
 
 ## Planned topics
 * pip install nest-simulator ([#2073](https://github.com/nest/nest-simulator/pull/2073)) -> test, discuss ++
