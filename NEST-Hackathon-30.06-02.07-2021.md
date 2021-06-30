@@ -4,7 +4,7 @@ When: 30.06 - 02.07.2021
 
 ## Participants
 
-## Planed topics
+## Planned topics
 * pip install nest-simulator ([#2073](https://github.com/nest/nest-simulator/pull/2073)) -> test, discuss ++
 * Installation in virtual environments, some issues fixed and merged (see [#1959](https://github.com/nest/nest-simulator/pull/1959) and [#2080](https://github.com/nest/nest-simulator/pull/2080))
   * What do we do about release?
@@ -18,7 +18,12 @@ When: 30.06 - 02.07.2021
 ## The Plan!
 
 * STDP unit test [#1840](https://github.com/nest/nest-simulator/pull/1840) [CL]
-  * Moving offset from Event to Time class (discussion/benchmarking) [CL]
+  * Moving offset from Event to Time class (discussion/benchmarking) [CL, HEP, Pooja]
+* pip install and install in virtual environments (Guido, Steffen, Robin, Dennis, Pooja)
+* Intersphinx (Jessica, Jochen)
+* Documentation guidelines (Jessica, Charl, Hans Ekkehard (if time))
+* Wang model (Stine, HEP, Charl, Pooja)
+* ntree problems (HEP, Håkon)
 
 ## Discussions
 * New releases -> timebased release?
