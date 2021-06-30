@@ -34,6 +34,7 @@ When: 30.06 - 02.07.2021
 * Documentation guidelines (Jessica, Charl, Hans Ekkehard (if time))
 * Wang model (Stine, HEP, Charl, Pooja)
 * ntree problems (HEP, Håkon)
+* Issue sorting session (all)
 
 ## Discussions
 * New releases -> timebased release?
