@@ -13,14 +13,19 @@ When: 30.06 - 02.07.2021
     * (discussion) improving workflow for handling documentation, how to ensure documentation is considered by developers, what kinds of guidelines are needed and where should they be made accessible
 * Connection prototype
 * Code generation
-* New releases -> timebased release?
-    
 
 
 ## The Plan!
 
 * STDP unit test [#1840](https://github.com/nest/nest-simulator/pull/1840) [CL]
   * Moving offset from Event to Time class (discussion/benchmarking) [CL]
+
+## Discussions
+* New releases -> timebased release?
+    * Code breaking ok, the version is the version.
+    * Drop deprecation warnings completely?
+    * When we make a change -> write in documentation something like "behavior changed with NEST x.y".
+    * Next hackathon (portaton): invite users who need help to port their models to NEST 3.0
 
 
 ## PRs merged, issues closed
