@@ -25,7 +25,6 @@ Here we discuss topics that need broader attention, for example questions that c
 1. Infrastructure
 1. Documentation
 1. EBRAINS
-1. (Feature) Random number generation
 1. (Feature) Automated Testing
 1. (Feature) Extension Module System
 
