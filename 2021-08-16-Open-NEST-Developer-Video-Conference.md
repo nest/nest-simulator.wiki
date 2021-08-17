@@ -47,7 +47,7 @@ Here we discuss topics that need broader attention, for example questions that c
 
 Various short discussion points
 * 2.20.2 and 2.14.1 milestones are completed, release meeting planned next week.
-* Hackathon preparation
+* [Hackathon](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-30.08-03.09-2021) preparation
   * 30.8.-3.9. GatherTown
     * Start Monday 9am (CEST) with overview what to do
   * concretization of NEST 3.1
