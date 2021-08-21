@@ -1,4 +1,4 @@
-NESTs hackathons are organized either in person or digitally and take place over several days with both core developers and NEST users participating. Notes for upcoming and previous hackathons can be found below.
+NEST's hackathons are organized either in person or digitally and take place over several days with both core developers and NEST users participating. Notes for upcoming and previous hackathons can be found below.
 
 ## Upcomming hackathon
 * [Hackathon 2021/09](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-30.08-03.09-2021) (Virtual)
