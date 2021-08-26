@@ -10,10 +10,10 @@ When: 30.08 - 03.09.2021
 * MPI testing
 * NEST docs: main page, installation page, benchmarking 
 * EXABRAINPREP meeting on Thursday
-* NEST Sonata
 
 ## Discussion points
 * Update: Package dependency information in documentation
+* NESTSONATA
 
 
 ## PRs merged, issues closed
