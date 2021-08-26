@@ -9,6 +9,8 @@ When: 30.08 - 03.09.2021
 * Finalize [NEST 3.1](https://github.com/nest/nest-simulator/milestone/11)
 * MPI testing
 * NEST docs: main page, installation page, benchmarking 
+* EXABRAINPREP meeting on Thursday
+* NEST Sonata
 
 ## Discussion points
 * Update: Package dependency information in documentation
