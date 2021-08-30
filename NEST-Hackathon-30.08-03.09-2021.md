@@ -21,7 +21,7 @@ When: 30.08 - 03.09.2021
 * NEST docs: main page, installation page - _Jochen, Jessica, Steffen_
 * NEST docs: benchmarking - _Jochen, Jessica, Stine, Steffen_
 * NEST docs: get/set attributes - _Jochen, Jessica, Steffen, Stine, Håkon, HEP_
-* EXABRAINPREP meeting on Thursday - HEP, Dennis, Håkon, Stine
+* EXABRAINPREP meeting on Thursday - _HEP, Dennis, Håkon, Stine_
 * MPI testing + catching seg-faults and assertions - _Jochen, Håkon, HEP_
   * Python installation in test setup (mpi4py not installed when testing on Github)
 * Static code analysis scripts - _Jochen, Guido, Lekshmi, Dennis_
