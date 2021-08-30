@@ -19,15 +19,34 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * nothing to report
 1. PyNEST
+   * nothing to report, working at hackathon
 1. Kernel
+   * no report
 1. Installation
+   * working on pip-install PR
 1. Infrastructure
+   * nothing to report, working at hackathon
 1. Documentation
+   * nothing to report, working at hackathon
 1. EBRAINS
+   * nothing to report
 1. (Feature) Automated Testing
+   * working at hackathon
 1. (Feature) Extension Module System
+   * still some test failing, needs looking into
+
 
 ## In-depth discussion
 
-* t.b.a.
+* GENERAL ANNOUNCEMENT: please have a look at your PRs and review :)
+
+### Documentation of versions from the pre-RTD era
+
+* How to make e.g. 2.14 docs available on readthedocs?
+* Need only comparability with present versions
+  * timers, kernel options for 4g benchmarking
+  * main purpose is that developers have access to docs
+  * papers reference 2.14 documentation
+* Can also go to 3.1 docs/Benchmarking page and refer backwards, instead of fixing ancient releases.
