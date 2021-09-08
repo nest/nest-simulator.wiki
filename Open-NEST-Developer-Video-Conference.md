@@ -8,9 +8,9 @@ Check out the [details how to join](Connection-Details)!
 Below you find the minutes of past meetings.
 
 ## 2021
-* [Monday 13 September 2021, 11.30-12.30 CEST](2021-09-13-Open-NEST-Developer-Video-Conference)
+* **[Monday 13 September 2021, 11.30-12.30 CEST](2021-09-13-Open-NEST-Developer-Video-Conference)**
 * [Monday 30 August 2021, 11.30-12.30 CEST](2021-08-30-Open-NEST-Developer-Video-Conference)
-* **[Monday 16 August 2021, 11.30-12.30 CEST](2021-08-16-Open-NEST-Developer-Video-Conference)**
+* [Monday 16 August 2021, 11.30-12.30 CEST](2021-08-16-Open-NEST-Developer-Video-Conference)
 * [Monday 2 August 2021, 11.30-12.30 CEST](2021-08-02-Open-NEST-Developer-Video-Conference)
 * [Monday 19 July 2021, 11.30-12.30 CEST](2021-07-19-Open-NEST-Developer-Video-Conference)
 * [Monday 5 July 2021, 11.30-12.30 CEST](2021-07-05-Open-NEST-Developer-Video-Conference)
