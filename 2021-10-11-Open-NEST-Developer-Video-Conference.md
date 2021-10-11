@@ -22,10 +22,10 @@ Here we discuss topics that need broader attention, for example questions that c
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
    * STDP DOPA synapse now proof-of-concept exists
-   * clopath synapse
+   * Clopath synapse
      * needs support for delayed values in ODEs, requires extension of NESTML `x[t-delay]`, work in progress
-     * native C++ code has a very boiled down ODE that is much simpler, so full-general "delayed value" might not be needed
-     * currently only fixed delays are being looked at in NESTML
+       * comment: native C++ code has a very boiled down ODE that is much simpler, so full-general "delayed value" might not be needed
+       * answer: currently only fixed delays are being looked at in NESTML, very much like in the C++ code.
 1. PyNEST
    * nothing to report
 1. Kernel
