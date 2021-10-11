@@ -67,15 +67,15 @@ ref. https://github.com/dbbs-lab/cereb-nest and https://www.ncbi.nlm.nih.gov/pmc
 * currently cmake prefix `./install`
 * need hackathon for 2021-10-22
 
-General wheel-buil
+General wheel-building walk-through
 
 builder to build binary extension
-usually setuptools builder using `setup.py`
-* specify "binary extension", need to override some classes when using `cmake` (see #2170)
+* usually setuptools builder using `setup.py`
+* specify "binary extension" in `setup.py`, need to override some classes when using `cmake` (see [#2170](https://github.com/nest/nest-simulator/pulls/2170))
 * putting files in the right locations is usually tricky (dir up / dir down / magic names)
 * will build binary packages inside the "many-linux image", for each distribution
 * wheel is built on the github CI and can be automatically uploaded to PyPI
-  * pypi 
+  * better upload to pypi testing environment first (test.pipy.org), cross-check package, upload to real pypi when package works.
 
 ### NESTML grammars
 
