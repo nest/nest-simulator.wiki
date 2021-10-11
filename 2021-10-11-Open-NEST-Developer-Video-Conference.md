@@ -6,6 +6,7 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
+   * new EBRAINS support ticket
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * (maybe: plasticity models via NESTML)
@@ -20,15 +21,44 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * STDP DOPA synapse now proof-of-concept exists
+   * clopath synapse
+     * needs support for delayed values in ODEs, requires extension of NESTML `x[t-delay]`, work in progress
+     * native C++ code has a very boiled down ODE that is much simpler, so full-general "delayed value" might not be needed
+     * currently only fixed delays are being looked at in NESTML
 1. PyNEST
+   * nothing to report
 1. Kernel
+   * nothing to report
 1. Installation
+   * found issue in conda-forge packaging in NEST-3.x packages (not for nest-2.x packages)
+     * related to `sli-init.sli` paths causing exception
+   * NEST on wheels (see in-depth)
 1. Infrastructure
+   * deployment of NESTML now also via pypi, help appreciated with Many-Linux setup of wheels.
 1. Documentation
+   * nothing to report
 1. EBRAINS
+   * support request on mailing list (only arrived at Charl)
+     `nest.Create("volume_transmitter")´ 
 1. (Feature) Automated Testing
+   * nothing to report
 1. (Feature) Extension Module System
+   * nothing to report
+
 
 ## In-depth discussion
 
-* t.b.a.
+### Plasticity models via NESTML
+
+* goal is to move the models for Cerebellum from nest-2.x to nest-3.x
+* requires special kernel for update of spikes
+* custom `volume_transmitter`
+* currently an extension module that would need to be migrated to the new layout, but possibly implementable in NESTML
+
+ref. https://github.com/dbbs-lab/cereb-nest and https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4773604/
+
+
+### NEST wheels
+
+
