@@ -9,8 +9,8 @@
    * new EBRAINS support ticket
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * (maybe: plasticity models via NESTML)
-   * (maybe: NEST wheels)
+   * Plasticity models via NESTML
+   * NEST-on-wheels (Python packaging)
 
 ## Mailing list
 
