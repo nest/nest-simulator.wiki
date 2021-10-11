@@ -9,6 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * (maybe: plasticity models via NESTML)
+   * (maybe: NEST wheels)
 
 ## Mailing list
 
