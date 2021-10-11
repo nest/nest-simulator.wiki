@@ -71,7 +71,7 @@ General wheel-building walk-through
 
 builder to build binary extension
 * usually setuptools builder using `setup.py`
-* specify "binary extension" in `setup.py`, need to override some classes when using `cmake` (see [#2170](https://github.com/nest/nest-simulator/pulls/2170))
+* specify "binary extension" in `setup.py`, need to override some classes when using `cmake` (see [#2170](https://github.com/nest/nest-simulator/pull/2170))
 * putting files in the right locations is usually tricky (dir up / dir down / magic names)
 * will build binary packages inside the "many-linux image", for each distribution
 * wheel is built on the github CI and can be automatically uploaded to PyPI
