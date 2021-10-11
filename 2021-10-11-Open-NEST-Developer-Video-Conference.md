@@ -58,7 +58,26 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ref. https://github.com/dbbs-lab/cereb-nest and https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4773604/
 
-
 ### NEST wheels
 
+* worked on wheels
+  * nest has to belinked against static python
+  * changing prefix
+  * currently using legacy setuptools builder, might need to change
+* currently cmake prefix `./install`
+* need hackathon for 2021-10-22
 
+General wheel-buil
+
+builder to build binary extension
+usually setuptools builder using `setup.py`
+* specify "binary extension", need to override some classes when using `cmake` (see #2170)
+* putting files in the right locations is usually tricky (dir up / dir down / magic names)
+* will build binary packages inside the "many-linux image", for each distribution
+* wheel is built on the github CI and can be automatically uploaded to PyPI
+  * pypi 
+
+### NESTML grammars
+
+* Q: why generate parser and lexer with Python2
+* A: Should work with Python3. Please report if it doesn't.
