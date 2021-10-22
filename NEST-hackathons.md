@@ -1,7 +1,7 @@
 NEST's hackathons are organized either in person or digitally and take place over several days with both core developers and NEST users participating. Notes for upcoming and previous hackathons can be found below.
 
 ## Upcomming hackathon
-* [Hackathon 2021/12](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon--6-10.12-2021) (Christmas hackathon) (virtual)
+* [Hackathon 2021/12](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon--6.12.–10.12-2021) (Christmas hackathon) (virtual)
 * [Hackathon 2021/10/26](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-26-10-2021) (test suite refactoring) (virtual)
 
 ## Previous hackathons
