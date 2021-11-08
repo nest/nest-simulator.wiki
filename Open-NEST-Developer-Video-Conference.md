@@ -9,8 +9,8 @@ Below you find the minutes of past meetings.
 
 ## 2021
 * [Monday 22 November 2021, 11.30-12.30 CEST](2021-11-22-Open-NEST-Developer-Video-Conference)
-* [Monday 8 November 2021, 11.30-12.30 CEST](2021-11-08-Open-NEST-Developer-Video-Conference)
-* **[Monday 25 October 2021, 11.30-12.30 CEST](2021-10-25-Open-NEST-Developer-Video-Conference)**
+* **[Monday 8 November 2021, 11.30-12.30 CEST](2021-11-08-Open-NEST-Developer-Video-Conference)**
+* [Monday 25 October 2021, 11.30-12.30 CEST](2021-10-25-Open-NEST-Developer-Video-Conference)
 * [Monday 11 October 2021, 11.30-12.30 CEST](2021-10-11-Open-NEST-Developer-Video-Conference)
 * [Monday 27 September 2021, 11.30-12.30 CEST](2021-09-27-Open-NEST-Developer-Video-Conference)
 * [Monday 13 September 2021, 11.30-12.30 CEST](2021-09-13-Open-NEST-Developer-Video-Conference)
