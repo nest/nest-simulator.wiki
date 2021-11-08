@@ -8,6 +8,7 @@ Check out the [details how to join](Connection-Details)!
 Below you find the minutes of past meetings.
 
 ## 2021
+* [Monday 6 December 2021, 11.30-12.30 CEST](2021-12-06-Open-NEST-Developer-Video-Conference)
 * [Monday 22 November 2021, 11.30-12.30 CEST](2021-11-22-Open-NEST-Developer-Video-Conference)
 * **[Monday 8 November 2021, 11.30-12.30 CEST](2021-11-08-Open-NEST-Developer-Video-Conference)**
 * [Monday 25 October 2021, 11.30-12.30 CEST](2021-10-25-Open-NEST-Developer-Video-Conference)
