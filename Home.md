@@ -2,7 +2,7 @@
 
 ### Developer Information
 
-The main page for NEST development infos is the [NEST Developer Space](http://nest.github.io/nest-simulator/index).
+To contribute to NEST itself, have a look at the [**Getting Involved**](https://nest-simulator.readthedocs.io/en/latest/contents.html#table-of-contents) section of the documentation! Join the [community](https://nest-simulator.readthedocs.io/en/latest/community.html) and learn how to best [contribute](https://nest-simulator.readthedocs.io/en/latest/contribute/index.html).
 
 #### Meetings
 
