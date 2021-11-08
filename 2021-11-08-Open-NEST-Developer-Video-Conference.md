@@ -9,7 +9,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * PyNN and NEST 3
 
 ## NEST Conference 2022
 
@@ -17,10 +17,10 @@
          Juni          
   So Mo Di Mi Do Fr Sa  
             1  2  3  4  
-   5 X6X 7  8  9 10 11  <<<<<< LIVE HACKATHON
-  12 13 14 15-16-17 18  <<< release week
-  19>20-21-22 23 24<25  <<<<<<  SAVE THE DATE -- NEST Conference 2022
-  26x27x28x29x30xxxxxx       
+   5(?6)-7--8--9-10 11  <<<<<< LIVE HACKATHON
+  12 13 14 15 16 17 18  <<< release week
+  19>20-21-22-23-24<25  <<<<<<  SAVE THE DATE -- NEST Conference 2022
+  26 27 28 29 30
 ```
 
 ## Mailing list
