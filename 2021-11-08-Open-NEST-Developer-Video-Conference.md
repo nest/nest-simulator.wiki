@@ -19,7 +19,7 @@
             1  2  3  4  
    5 X6X 7  8  9 10 11  <<<<<< LIVE HACKATHON
   12 13 14 15-16-17 18  <<< release week
-  19>20-21-22 23 24<25  <<<<<<  SAVE THE DATE
+  19>20-21-22 23 24<25  <<<<<<  SAVE THE DATE -- NEST Conference 2022
   26x27x28x29x30xxxxxx       
 ```
 
