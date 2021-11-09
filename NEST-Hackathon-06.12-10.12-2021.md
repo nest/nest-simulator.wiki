@@ -1,0 +1,24 @@
+Where: Gathertown
+
+When: 06.12 - 10.12.2021
+
+## Participants
+
+* 
+
+## The plan!
+
+* Get NEST 3.2 ready
+* review all PRs
+
+
+## TODO
+
+* 
+
+## PRs merged, issues closed
+For PRs merged, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aclosed+closed%3A2021-12-06..2021-12-12+)
+
+For PRs opened, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aopen+created%3A2021-12-06..2021-12-12+)
+
+For issues closed, see [here](https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2021-12-06..2021-12-12+)
