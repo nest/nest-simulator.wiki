@@ -10,11 +10,16 @@ When: 06.12 - 10.12.2021
 
 ## The plan!
 
-* Get NEST 3.2 ready
+* Get [NEST 3.2](https://github.com/nest/nest-simulator/milestone/12) ready
+    * Go through list and sort milestone
 * review all PRs
 * NEST CI testing
 * Discuss CI integration of NEST and PyNN and long-term responsibility of PyNN-NEST
 * Discuss concepts and doc pages 
+* De-couple SLI/PyNEST
+* Model defaults that involve time (e.g. noise generator)
+    * How to document
+    * Initialization as time objects vs. doubles
 
 
 ## TODO
