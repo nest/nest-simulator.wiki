@@ -20,6 +20,8 @@ When: 06.12 - 10.12.2021
 * Model defaults that involve time (e.g. noise generator)
     * How to document
     * Initialization as time objects vs. doubles
+* documentation - check versions, and ensure essential updates are complete
+* Website theme discussion
 
 
 ## TODO
