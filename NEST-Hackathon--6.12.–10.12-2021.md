@@ -29,7 +29,7 @@ When: 06.12 - 10.12.2021
         * conda no build for 3 problem   
     * dicussion - key performance indicators (LOC, SoftWipe (https://www.nature.com/articles/s41598-021-89495-8),...)     
 * Website theme discussion
-* Discussion with Benedikt about 2nd order synapse dynamics: Monday 16:00
+* Discussion with Benedikt about 2nd order synapse dynamics: Monday 16:00 [CL]
 
 
 ## TODO
