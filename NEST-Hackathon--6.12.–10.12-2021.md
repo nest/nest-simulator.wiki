@@ -27,7 +27,7 @@ When: 06.12 - 10.12.2021
         * whats happening to pip
         * add updates for docker, fedora, ppa, spac?, neuro fedora?
         * conda no build for 3 problem   
-    * dicussion - key performance indicators (LOC, SoftWipe (https://www.nature.com/articles/s41598-021-89495-8))     
+    * dicussion - key performance indicators (LOC, SoftWipe (https://www.nature.com/articles/s41598-021-89495-8),...)     
 * Website theme discussion
 
 
