@@ -20,7 +20,13 @@ When: 06.12 - 10.12.2021
 * Model defaults that involve time (e.g. noise generator)
     * How to document
     * Initialization as time objects vs. doubles
-* documentation - check versions, and ensure essential updates are complete
+* documentation
+    * check versions, and ensure essential updates are complete
+        * virtual image - renaming of file before release?
+    * update the installation instruction
+        * whats happening to pip
+        * add updates for docker, fedora, ppa, spac?, neuro fedora?
+        * conda no build for 3 problem        
 * Website theme discussion
 
 
