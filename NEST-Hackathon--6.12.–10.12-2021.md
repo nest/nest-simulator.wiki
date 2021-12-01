@@ -30,7 +30,7 @@ When: 06.12 - 10.12.2021
     * dicussion - key performance indicators (LOC, SoftWipe (https://www.nature.com/articles/s41598-021-89495-8),...)     
 * Website theme discussion
 * Discussion with Benedikt about 2nd order synapse dynamics: Monday 16:00 [CL]
-
+* Release-a-thon (NESTML 5.0-rc1, ODE-toolbox 4.4, pygsl 2.3.1) [CL]
 
 ## TODO
 
