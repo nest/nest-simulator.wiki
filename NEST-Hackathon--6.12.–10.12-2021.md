@@ -13,23 +13,23 @@ When: 06.12 - 10.12.2021
 * Get [NEST 3.2](https://github.com/nest/nest-simulator/milestone/12) ready
     * Go through list and sort milestone
 * review all PRs
-* NEST CI testing
-* Discuss CI integration of NEST and PyNN and long-term responsibility of PyNN-NEST
-* Discuss concepts and doc pages 
-* De-couple SLI/PyNEST
-* Model defaults that involve time (e.g. noise generator)
+* NEST CI testing - Dennis, Jochen, Pooja, Stine
+* Discuss CI integration of NEST and PyNN and long-term responsibility of PyNN-NEST - Delay
+* De-couple SLI/PyNEST - Håkon, HEP, Jochen
+    * Replace SLI data types with C++ types
+* Model defaults that involve time (e.g. noise generator) - Jochen, HEP, all
     * How to document
     * Initialization as time objects vs. doubles
 * documentation
-    * check versions, and ensure essential updates are complete
+    * check versions, and ensure essential updates are complete - Jessica, Steffen, Jochen, Dennis
         * virtual image - renaming of file before release?
-    * update the installation instruction
+    * update the installation instruction - Jessica, Steffen, Jochen, Dennis
         * whats happening to pip
         * add updates for docker, debian, fedora, ppa, spac?, neuro fedora?
         * conda no build for 3 problem   
-    * dicussion - key performance indicators (LOC, SoftWipe (https://www.nature.com/articles/s41598-021-89495-8),...)     
-* Website theme discussion
-* Discussion with Benedikt about 2nd order synapse dynamics: Monday 16:00 [CL]
+    * dicussion - key performance indicators (LOC, SoftWipe (https://www.nature.com/articles/s41598-021-89495-8),...) - all     
+* Website theme discussion - Jessica, Jochen, all who is interested
+* Discussion with Benedikt about 2nd order synapse dynamics: Monday 16:00 [CL, Jochen, Pooja]
 * Release-a-thon (NESTML 5.0-rc1, ODE-toolbox 4.4, pygsl 2.3.1) [CL]
 
 ## TODO
