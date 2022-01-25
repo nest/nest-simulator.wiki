@@ -1,14 +1,16 @@
 NEST's hackathons are organized either in person or digitally and take place over several days with both core developers and NEST users participating. Notes for upcoming and previous hackathons can be found below.
 
 ## Upcomming hackathon
-* [Hackathon 2021/12](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon--6.12.–10.12-2021) (Christmas hackathon) (virtual)
-* [Hackathon 2021/10/26](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-26-10-2021) (test suite refactoring) (virtual)
+* [Hackathon 2022/03](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-07.03–11.03.2022) (3.3 release run-up) (virtual)
 
 ## Previous hackathons
+
 ### 2021
+* [Hackathon 2021/12](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon--6.12.–10.12-2021) (Christmas hackathon, for 3.2) (virtual)
+* [Hackathon 2021/10/26](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-26-10-2021) (test suite refactoring) (virtual)
 * [Hackathon 2021/09](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-30.08-03.09-2021) (virtual)
 * [Conference hackathon 2021/07](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-30.06-02.07-2021) (virtual)
-* [Finalton 2021/06](https://github.com/nest/nest-simulator/wiki/NEST-Finalton-08.06.2020) (virtual)
+* [Finalton 2021/06](https://github.com/nest/nest-simulator/wiki/NEST-Finalton-08.06.2020) (for 3.1 release) (virtual)
 * [Hackathon 2021/04](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-19.04-23.04-2021) (virtual)
 * [Hackathon 2021/02](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-01.02-05.02-2021) (virtual)
 ### 2020
