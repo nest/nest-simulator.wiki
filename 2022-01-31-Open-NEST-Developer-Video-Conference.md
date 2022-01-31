@@ -25,7 +25,9 @@ Here we discuss topics that need broader attention, for example questions that c
 1. PyNEST
    * nothing to report, install topics handled by install team
 1. NEST-Desktop
-   * about to release next version of NEST-Desktop, featuring online views of data using `insite` in-situ visualization framework
+   * about to release next version of NEST-Desktop
+     * compatible to NEST 3.2
+     * featuring online views of data using `insite` in-situ visualization framework
 1. Kernel
    * proceeding with blocked PRs now that 3.2 was released [#2208](https://github.com/nest/nest-simulator/issues/2208)
    * module refactoring ongoing
