@@ -20,6 +20,7 @@ Here we discuss topics that need broader attention, for example questions that c
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
 1. PyNEST
+1. NEST-Desktop
 1. Kernel
 1. Installation
 1. Infrastructure
