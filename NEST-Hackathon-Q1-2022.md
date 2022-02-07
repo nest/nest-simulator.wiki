@@ -16,7 +16,7 @@ When: 2022-03-07 to 2022-03-11
 * NEST CI testing
 * Discuss CI integration of NEST and PyNN and long-term responsibility of PyNN-NEST
 * Versions in NEST
-* CMake configurable C++ version
+* CMake configurable C++ version  (GT)
 
 
 ## TODO
