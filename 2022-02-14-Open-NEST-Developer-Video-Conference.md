@@ -5,6 +5,8 @@
 ### Agenda
 
 1. Welcome
+   * NEST [Spring Hackathon](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-07.03%E2%80%9311.03.2022) 2022-03-07 to 2022-03-11
+   * [NEST Conference](https://nest-simulator.org/conferece)
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
