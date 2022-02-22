@@ -18,3 +18,4 @@ This hackathon will result in the next time-based release.
      * ResetKernel
      * CI integration
      * JIT semantics for Connect
+     * Documentation: #2283 #2288 #2289
