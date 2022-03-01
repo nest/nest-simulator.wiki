@@ -9,7 +9,8 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. Hackathon planning
 1. In-depth discussion
-   * t.b.a.
+   * Hackathon planning
+   * CNS Tutorial planning
 
 ## Mailing list
 
