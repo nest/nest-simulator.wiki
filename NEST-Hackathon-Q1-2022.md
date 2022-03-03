@@ -10,6 +10,9 @@ When: 2022-03-07 to 2022-03-11
 
 ## The plan!
 
+* solve NEST 3 series multi-threading performance problem not presented in 2.14 and not depending on MPI
+    * Anno, Dennis, Jari and others have prepared this work by ruling out obvious potential causes, identifying a relevant 
+      section of the cause catched by a timer, and providing real-world test scenario with short turn-around times
 * Get [NEST 3.3](https://github.com/nest/nest-simulator/milestone/13) ready
     * Go through list and sort milestone
 * review all PRs
