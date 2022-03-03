@@ -18,6 +18,11 @@ When: 2022-03-07 to 2022-03-11
 * Versions in NEST
 * CMake configurable C++ version  (GT)
 * https://github.com/nest/nest-simulator/issues/2060 (CL, PB)
+* ResetKernel, ResetNetwork
+  * "Save and restore" was a spinoff from this, but is fundamentally more difficult. We just want a "reset to simulation time zero".
+  * Can use get- and set-status calls for the model state. But would still have to clear the spikes "in flight" (and other internal state and buffers in the NEST kernel, as far as this is not already covered by ``SimulationManager::initialize()``)
+  * Add testing that repeated runs are bit-for-bit replicable
+  * @apdavison will join us for discussion (Thursday 11AM)
 
 ## TODO
 
