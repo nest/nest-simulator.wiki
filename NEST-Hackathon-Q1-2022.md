@@ -26,6 +26,8 @@ When: 2022-03-07 to 2022-03-11
   * Can use get- and set-status calls for the model state. But would still have to clear the spikes "in flight" (and other internal state and buffers in the NEST kernel, as far as this is not already covered by ``SimulationManager::initialize()``)
   * Add testing that repeated runs are bit-for-bit replicable
   * @apdavison will join us for discussion (Thursday 11AM)
+* Setup NEST docker testing in gitlab CI/CD (Steffen)
+* Automatic testing of code snippets in install instruction (see what Dennis has done so far) (Steffen) 
 
 ## TODO
 
