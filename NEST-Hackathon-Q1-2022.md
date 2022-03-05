@@ -28,7 +28,6 @@ When: 2022-03-07 to 2022-03-11
   * @apdavison will join us for discussion (Thursday 11AM)
 * Setup NEST docker testing in gitlab CI/CD (Steffen)
 * Automatic testing of code snippets in install instruction (see what Dennis has done so far) (Steffen) 
-* many core performance
 * JIT semantics for Connect
 * Documentation: #2283 #2288 #2289    
 
