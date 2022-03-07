@@ -8,6 +8,7 @@ When: 2022-03-07 to 2022-03-11
 
 * Steffen Graber
 * Markus Diesmann
+* Jessica Mitchell
 
 ## The plan!
 
