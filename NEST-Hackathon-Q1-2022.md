@@ -7,6 +7,7 @@ When: 2022-03-07 to 2022-03-11
 ## Participants
 
 * Steffen Graber
+* Markus Diesmann
 
 ## The plan!
 
