@@ -18,19 +18,20 @@ When: 2022-03-07 to 2022-03-11
     * Go through list and sort milestone
 * review all PRs
 * NEST CI testing
-* Discuss CI integration of NEST and PyNN and long-term responsibility of PyNN-NEST
-* Versions in NEST
-* CMake configurable C++ version  (GT)
+  * CMake configurable C++ version (#2319) was merged; next: discuss CI integration (GT)
+  * Discuss CI integration of NEST and PyNN and long-term responsibility of PyNN-NEST
+  * Setup NEST docker testing in gitlab CI/CD (Steffen)
+* Versions of NEST dependencies (also documentation links)
 * https://github.com/nest/nest-simulator/issues/2060 (CL, PB)
 * ResetKernel, ResetNetwork
   * "Save and restore" was a spinoff from this, but is fundamentally more difficult. We just want a "reset to simulation time zero".
   * Can use get- and set-status calls for the model state. But would still have to clear the spikes "in flight" (and other internal state and buffers in the NEST kernel, as far as this is not already covered by ``SimulationManager::initialize()``)
   * Add testing that repeated runs are bit-for-bit replicable
   * @apdavison will join us for discussion (Thursday 11AM)
-* Setup NEST docker testing in gitlab CI/CD (Steffen)
 * Automatic testing of code snippets in install instruction (see what Dennis has done so far) (Steffen) 
-* JIT semantics for Connect
-* Documentation: #2283 #2288 #2289    
+* JIT semantics for Connect (https://github.com/nest/nestml/issues/721)
+* Documentation: #2283 #2288 #2289
+* NEST3 installation via Conda (strange behaviour; memory leaks?)  
 
 ## TODO
 
