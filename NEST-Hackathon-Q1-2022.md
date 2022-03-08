@@ -15,6 +15,8 @@ When: 2022-03-07 to 2022-03-11
 * Susanne Kunkel
 * Jochen Eppler
 * Dennis Terhorst
+* Charl Linssen
+* Pooja Babu
 
 ## The plan!
 
