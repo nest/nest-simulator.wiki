@@ -17,6 +17,7 @@ When: 2022-03-07 to 2022-03-11
 * Dennis Terhorst
 * Charl Linssen
 * Pooja Babu
+* Guido Trensch
 
 ## The plan!
 
