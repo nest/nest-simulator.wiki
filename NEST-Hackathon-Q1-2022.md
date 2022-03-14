@@ -43,9 +43,19 @@ When: 2022-03-07 to 2022-03-11
 * Documentation: #2283 #2288 #2289
 * NEST3 installation via Conda (strange behaviour; memory leaks?)  
 
-## TODO
+## Short report
 
-* 
+- NEST 3.3 milestone: 4 issues and 2 PRs left to resolve
+- 14 PRs merged; 7 new ones opened
+- Very productive discussions:
+    - ResetNetwork semantics: reached agreement within NEST dev team and with Andrew Davison (PyNN) (https://github.com/nest/nest-simulator/issues/2337)
+    - Vectorization of neurons: exploratory discussions
+    - New variable names mapping API call syntax/format for JIT agreed on (https://github.com/nest/nestml/issues/721)
+    - revamping the CI pipeline: a lot more static checks; some static checks still skipped ("suppressed"), which will be re-enabled gradually. Fixed single clang-format version. Better staging. Documentation checks. Deployment (building wheels, etc.) will be taken up next hackathon.
+    - Debugging runtime performance issues: work is ongoing
+    - Group discussion on revamping documentation pages and nest-simulator.org: major re-org (planned for 3.3) and new theme (planned for 3.4).
+    - Conda fix: work in progress.
+    
 
 ## PRs merged, issues closed
 
