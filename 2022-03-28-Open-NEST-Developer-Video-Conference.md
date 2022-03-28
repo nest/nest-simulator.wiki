@@ -5,11 +5,19 @@
 ### Agenda
 
 1. Welcome
-   * Announcement: [NEST 3.3](https://github.com/nest/nest-simulator/releases/tag/v3.3)
+   * Announcements
+
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * Inclusion of NEST-GPU by Golosio et al.
+
+### Announcements
+
+* **[NEST 3.3](https://github.com/nest/nest-simulator/releases/tag/v3.3)** is available for testing, DOI will be attached soon.
+* **Register for the [NEST Conference 2022](https://nest-simulator.org/conference)**
+* Look out for NEST related talks and workshops at the **[CNS*2022](https://www.cnsorg.org/cns-2022-quick)**
+
 
 ## Mailing list
 
@@ -60,8 +68,3 @@ Here we discuss topics that need broader attention, for example questions that c
 
 * Moved golosio/neurongpu branch `nestgpu` to `nest/nest-gpu`, currently not public even though original repo is public
 * add note to `nest/nest-gpu`, that CI and things are being updated.
-
-## Any other business
-
-* **Register for the [NEST Conference 2022](https://nest-simulator.org/conference)
-* Look out for NEST related talks and workshops at the [CNS*2022](https://www.cnsorg.org/cns-2022-quick)
