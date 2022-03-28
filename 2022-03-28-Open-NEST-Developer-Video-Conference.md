@@ -5,10 +5,11 @@
 ### Agenda
 
 1. Welcome
+   * Announcement: [NEST 3.3](https://github.com/nest/nest-simulator/releases/tag/v3.3)
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * Inclusion of NEST-GPU by Golosio et al.
 
 ## Mailing list
 
