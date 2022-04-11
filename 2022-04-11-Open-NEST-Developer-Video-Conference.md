@@ -5,10 +5,16 @@
 ### Agenda
 
 1. Welcome
+   * Announcements
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * t.b.a.
+
+### Announcements
+
+* **Register for the [NEST Conference 2022](https://nest-simulator.org/conference)**
+* Look out for NEST related talks and workshops at the **[CNS*2022](https://www.cnsorg.org/cns-2022-quick)**
 
 ## Mailing list
 
