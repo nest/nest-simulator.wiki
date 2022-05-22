@@ -5,6 +5,7 @@
 ### Agenda
 
 1. Welcome
+   * Ad: In our [next meeting](https://github.com/nest/nest-simulator/wiki/2022-06-06-Open-NEST-Developer-Video-Conference) we will start with a spotlight talk on "Vectorization support in just-in-time compiled models" from the NESTML team
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
