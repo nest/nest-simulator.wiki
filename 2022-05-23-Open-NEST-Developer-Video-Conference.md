@@ -21,12 +21,16 @@ Here we discuss topics that need broader attention, for example questions that c
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
 1. NEST GPU
+    - Looking at porting non-blocking MPI communication from NEST GPU to NEST
 1. PyNEST
 1. NEST Desktop
+    - Prototype for connecting NEST Desktop to NRP via NEST Server
 1. Kernel
 1. Installation
+    - Some issues/prs closed
 1. Infrastructure
 1. Documentation
+    - Documentation directories restructured by merge of [#2283](https://github.com/nest/nest-simulator/pull/2283)
 1. EBRAINS
 
 
