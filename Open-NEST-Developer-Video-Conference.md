@@ -11,8 +11,8 @@ Below you find the minutes of past meetings.
 
 * [Monday 1 August 2022, 11.30-12.30 CEST](2022-08-01-Open-NEST-Developer-Video-Conference)
 * [Monday 18 July 2022, 11.30-12.30 CEST](2022-07-18-Open-NEST-Developer-Video-Conference)
-* [Monday 4 July 2022, 11.30-12.30 CEST](2022-07-04-Open-NEST-Developer-Video-Conference)
-* **[Monday 20 June 2022, 11.30-12.30 CEST](2022-06-20-Open-NEST-Developer-Video-Conference)**
+* **[Monday 4 July 2022, 11.30-12.30 CEST](2022-07-04-Open-NEST-Developer-Video-Conference)**
+* [Monday 20 June 2022, 11.30-12.30 CEST](2022-06-20-Open-NEST-Developer-Video-Conference)
 * *No VC on 6 June 2022 ([Pentecost](https://en.wikipedia.org/wiki/Pentecost))*
 * [Monday 23 May 2022, 11.30-12.30 CEST](2022-05-23-Open-NEST-Developer-Video-Conference)
 * [Monday 9 May 2022, 11.30-12.30 CEST](2022-05-09-Open-NEST-Developer-Video-Conference)
