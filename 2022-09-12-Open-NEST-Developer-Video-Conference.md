@@ -19,7 +19,7 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
-    - Nothing major to report.
+    - HEP created new model, 
 1. NEST GPU
     - Nothing major to report.
 1. PyNEST
