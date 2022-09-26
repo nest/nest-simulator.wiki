@@ -21,9 +21,18 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * working on SpiNNaker backend with higher priority
+     * in contact with experts for fix-point math implementation
 1. NEST GPU
+   * work on building phase ongoing
+   * improving docs and CI setup
 1. PyNEST
+   * no major updates, work as usual
 1. NEST Desktop
+   * no major updates
+   * presented NEST Desktop on Bernstein Conference
+   * [YouTube Video](https://www.youtube.com/watch?v=lQHppErKoG4)
+   * planning to improve interfa
 1. Kernel
 1. Installation
 1. Infrastructure
@@ -33,4 +42,4 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
-* t.b.a.
+* #2416 models
