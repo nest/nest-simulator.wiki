@@ -163,7 +163,7 @@ rule update_toc:
 
 
 
-rule make_agenda:
+checkpoint make_agenda:
     '''
     load the configured template and fill it with appropriate meeting dates
     '''
