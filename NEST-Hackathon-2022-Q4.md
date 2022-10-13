@@ -1,0 +1,26 @@
+This hackathon will result in the next time-based release: version 3.4.
+
+Where: Jülich Research Centre, building 15.9 big top seminar room
+- 12 people can be present without masks
+
+When: 2022-11-28 to 2022-12-02
+
+## Participants
+
+* ...
+
+
+## The plan!
+
+* Get [NEST 3.4](https://github.com/nest/nest-simulator/milestone/14) ready
+    * Go through list and sort milestone
+* review all PRs; reduce number of open PRs
+
+
+## Short report
+
+- ...
+
+
+## PRs merged, issues closed
+
