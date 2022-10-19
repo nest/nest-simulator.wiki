@@ -15,6 +15,7 @@ When: 2022-11-28 to 2022-12-02
 * Get [NEST 3.4](https://github.com/nest/nest-simulator/milestone/14) ready
     * Go through list and sort milestone
 * review all PRs; reduce number of open PRs
+* review what needs to happen for NESTML to replace all NEST built-in models
 
 
 ## Short report
