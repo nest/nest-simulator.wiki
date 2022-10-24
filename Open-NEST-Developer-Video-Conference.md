@@ -9,6 +9,7 @@ Below you find the minutes of past meetings.
 
 ## 2022
 
+* [Monday 21 November 2022, 11.30-12.30 CEST](2022-11-21-Open-NEST-Developer-Video-Conference)
 * [Monday 7 November 2022, 11.30-12.30 CEST](2022-11-07-Open-NEST-Developer-Video-Conference)
 * [Monday 24 October 2022, 11.30-12.30 CEST](2022-10-24-Open-NEST-Developer-Video-Conference)
 * **[Monday 10 October 2022, 11.30-12.30 CEST](2022-10-10-Open-NEST-Developer-Video-Conference)**
