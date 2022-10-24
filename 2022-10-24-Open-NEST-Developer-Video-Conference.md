@@ -51,9 +51,38 @@ Here we discuss topics that need broader attention, for example questions that c
    * model updates [#2416]() re-review
    * Thu 2pm, HiRSE seminar on "Docs as Code"
 1. EBRAINS
-   * token handling for cloud+hpc installations being worked on
+   * token handling for cloud+HPC installations with NEST Desktop is being worked on
+   * test option requested for HPC operations staff (as discussed under Infrastructure)
 
 
 ## In-depth discussion
 
-### Compressed spikes (@heplesser)
+### Compressed Spikes (@heplesser)
+
+* with some updates bug that connection information was not passed to pre-synaptic side
+* lengthy debugging due to issues only showing up in multi-threaded mode
+* **conclusion:** need a new aproach handling compressed spikes
+  * till now update connection infrastructure postponed "compressed/not-compressed" decision to the latest point
+  * not optimal, many things "come for free" with compressed spikes
+* Discussed code around:
+  * `update_connection_infrastructure()`
+  * `EventDeliveryManager::gather target_data_compressed()` L795
+  * `EventDeliveryManager::collocate_target_data_buffers_()` L871
+  Now exploit that when preparing compression all selection work was already done: only need to call new method `fill_target_buffer()' in `ConnectionManager` L1643
+  * avoids multiple insertion
+  * only needs compressed spike data map (`csd_maps`)
+  * no find/search operations required
+  * Works on single thread
+  * failing weight recorder test fixed
+  * failing volume transmitter test fixed
+  * `SourceTable::collect_compressible_sources()` L455, thread parallel, check if multiple targets on thread, now done for free
+  * `SourceTable::fill_compressed_spike_data()` L481, check if source neuron has connection on any thread, later used for spike delivery to unpack the structure
+    * still requires a "find" operation, which might not be strictly necessary since we have sorted data (potential for optimization)
+  Currently choose
+  * "sorted connections" (per thread compression)
+  * "spike compression" (per rank compression)
+  Maybe both or none is enough choice. In principle heuristic possible, e.g. "use compression only if 99% of neurons have targets on other threads".
+
+Next steps:
+* re-enable multiple rounds of connectivity communication
+* with MPI some tests still fail
