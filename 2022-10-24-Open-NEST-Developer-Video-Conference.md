@@ -68,7 +68,7 @@ Here we discuss topics that need broader attention, for example questions that c
   * `update_connection_infrastructure()`
   * `EventDeliveryManager::gather target_data_compressed()` L795
   * `EventDeliveryManager::collocate_target_data_buffers_()` L871
-    * Now exploit that when preparing compression all selection work was already done: only need to call new method `fill_target_buffer()' in `ConnectionManager` L1643
+    * Now exploit that when preparing compression all selection work was already done: only need to call new method `fill_target_buffer()` in `ConnectionManager` L1643
       * avoids multiple insertion
       * only needs compressed spike data map (`csd_maps`)
       * no find/search operations required
