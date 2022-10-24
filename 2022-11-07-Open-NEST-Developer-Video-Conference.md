@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * eProp in NEST
 
 ## Mailing list
 
@@ -31,4 +31,4 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
-* to.be.added.
+* eProp in NEST
