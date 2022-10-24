@@ -64,23 +64,23 @@ Here we discuss topics that need broader attention, for example questions that c
 * **conclusion:** need a new aproach handling compressed spikes
   * till now update connection infrastructure postponed "compressed/not-compressed" decision to the latest point
   * not optimal, many things "come for free" with compressed spikes
-* Discussed code around:
+* Discussed code in [temporary branch](https://github.com/heplesser/nest-simulator/tree/def_direct_buffer_fill) of @heplesser. Look for:
   * `update_connection_infrastructure()`
   * `EventDeliveryManager::gather target_data_compressed()` L795
   * `EventDeliveryManager::collocate_target_data_buffers_()` L871
-  Now exploit that when preparing compression all selection work was already done: only need to call new method `fill_target_buffer()' in `ConnectionManager` L1643
-  * avoids multiple insertion
-  * only needs compressed spike data map (`csd_maps`)
-  * no find/search operations required
-  * Works on single thread
-  * failing weight recorder test fixed
-  * failing volume transmitter test fixed
+    * Now exploit that when preparing compression all selection work was already done: only need to call new method `fill_target_buffer()' in `ConnectionManager` L1643
+      * avoids multiple insertion
+      * only needs compressed spike data map (`csd_maps`)
+      * no find/search operations required
+      * Works on single thread
+    * failing weight recorder test fixed
+    * failing volume transmitter test fixed
   * `SourceTable::collect_compressible_sources()` L455, thread parallel, check if multiple targets on thread, now done for free
   * `SourceTable::fill_compressed_spike_data()` L481, check if source neuron has connection on any thread, later used for spike delivery to unpack the structure
     * still requires a "find" operation, which might not be strictly necessary since we have sorted data (potential for optimization)
-  Currently choose
-  * "sorted connections" (per thread compression)
-  * "spike compression" (per rank compression)
+  Conceptually one currently has the choice of
+  * "sorted connections" yes/no (per thread compression)
+  * "spike compression" yes/no (per rank compression)
   Maybe both or none is enough choice. In principle heuristic possible, e.g. "use compression only if 99% of neurons have targets on other threads".
 
 Next steps:
