@@ -6,12 +6,12 @@
 
 1. Welcome
    * [Simulate with EBRAINS](https://flagship.kip.uni-heidelberg.de/jss/HBPm?m=showAgenda&meetingID=242) (ongoing)
-   * NEST Hackathon
-   * [HBP CodeJam #13]
+   * [NEST Hackathon](https://github.com/nest/nest-simulator/wiki/NEST-hackathons)
+   * [HBP CodeJam #13](https://flagship.kip.uni-heidelberg.de/jss/HBPm?meetingID=243)
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * eProp in NEST
+   * Eligibility Propagation (E-PROP) in NEST
 
 ## Mailing list
 
@@ -50,4 +50,27 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ###  Eligibility Propagation (E-PROP) in NEST
 
-(Presentation by @akorgor)
+(Presentation by [@akorgor](https://github.com/orgs/nest/people/akorgor) and [@jespinoza])
+
+#### Discussion
+
+Is it possible to prevent delivery of (specific) secondary events?
+
+* currently update once per time-step is quite wasteful
+  * looked into delivery of secondary events
+* communication code could maybe provide suitable mechanisms for different time interval communications
+
+Is it possible to declare "shared" variables that can be used by neurons *and* synapses?
+
+* similar problems in the Urbanczik-Senn model where certain values need to be equal in neurons and synapses
+* maybe implementation of "shared" variables could be done in the kernel (?)
+* NESTML could make sure that implementation is always consistent
+  * depends on the nature of the variables, especially if the implementation is in the neuron or synapse properties
+  * could also be a kernel property (get/set kernel status), similar to Structural Plasticity Manager, set in dictionary from one place, read out on the others.
+* currently much of the users interaction is on the level of front-end dictionaries (Python)
+
+Is it a problem that the only supported time resolution is 1 ms?
+
+* …
+
+~ discussion continued at the upcoming [Hackaton](https://github.com/nest/nest-simulator/wiki/NEST-hackathons) ~
