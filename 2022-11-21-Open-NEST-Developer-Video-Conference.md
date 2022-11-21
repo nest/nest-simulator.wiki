@@ -9,7 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * An idea concerning Tsodyks-style synapses
-   * t.b.d.
+
 
 ## Mailing list
 
@@ -45,4 +45,16 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ### An idea concerning Tsodyks-style synapses
 
-* 
+Presentation of Concept
+
+* dynamics of $x, y, z, u$ are exclusively determined by pre-synaptic neuron
+* could possibly reduce synaptic integration effort by the fan-out factor, possibly $O(10k)$, since only needs to be done once
+* would require special "tsodyks"-variant of source neuron model
+* additional variable to communicate could use float `offset` parameter for testing
+  * more general and much cleaner way would be to allow for a data payload in spike events
+
+Discussion
+
+* could be similar to Urbanczyk-Senn and Clopath updates
+* need looking into specific (source) neuron models
+* Comments and ideas appreciated!
