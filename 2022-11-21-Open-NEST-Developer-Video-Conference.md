@@ -20,16 +20,29 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * no updates, work as usual
+   * see also in-depth discussion below
 1. NEST GPU
+   * nothing to report, work as usual
 1. PyNEST
+   * working on wheel installation
+   * porting tests from SLI to C++ or Python
+     * clean-up test style to modern mechanisms
 1. NEST Desktop
+   * no report
 1. Kernel
+   * nothing to report, work as usual
 1. Installation
+   * spontaneous mini-hackathon on Spack install last Friday
 1. Infrastructure
+   * HPC centers working on EBRAINS software deployment
 1. Documentation
+   * work as ususal
 1. EBRAINS
-
+   * Two HBP Summit 2023 satellite events planned
 
 ## In-depth discussion
 
-* t.b.a.
+### An idea concerning Tsodyks-style synapses
+
+* 
