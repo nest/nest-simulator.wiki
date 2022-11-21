@@ -200,7 +200,7 @@ checkpoint make_agenda:
         with open(output[0], 'w') as outfile:
             outfile.write(tmpl.render(**data))
 
-rule pull:
+checkpoint pull:
     '''
     pull latest updates from github to the local repository
     '''
