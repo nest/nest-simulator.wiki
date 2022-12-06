@@ -53,9 +53,9 @@ When: 2022-11-28 to 2022-12-02
 
 Kernel architecture
 
-- Decision: typedefs without `_t`
-- Decision: unify internally used types to standard definitions, especially: `size_t` for everything used as an array index. Packing into bitfields for MPI transit or packed memory is an independent step and can raise exceptions when corresponding manager sees a problem.
-- Development branch of NEST kernel without SLI dependency is now available, paving the way for cleaned Python and C++ APIs
+- Decision: typedefs without `_t`, as this is reserved by POSIX for system types.
+- Decision: unify internally used types to standard definitions, especially: `size_t` for everything used as an array index. Packing into bitfields for MPI transit or packed memory is an independent step and can raise exceptions when corresponding manager sees a problem (e.g. when using `CopyModel()`, `Create()`, `SetKernelStatus(nvp=10000)`, …)
+- Development branch of NEST kernel without SLI dependency is now available, paving the way for cleaned Python and C++ APIs.
 
 Install / Infrastructure
 
