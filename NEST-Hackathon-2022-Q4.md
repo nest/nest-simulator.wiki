@@ -19,8 +19,8 @@ When: 2022-11-28 to 2022-12-02
 * Jochen Eppler
 * Jose Villamar
 * Markus Diesmann
-* Pooja Babu
 * Robin De Schepper
+* Pooja Babu
 * Steffen Graber
 * Susanne Kunkel
 * ... ?
