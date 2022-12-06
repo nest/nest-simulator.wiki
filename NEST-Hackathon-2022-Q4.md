@@ -8,6 +8,7 @@ When: 2022-11-28 to 2022-12-02
 ## Participants
 
 * Abigail Morrison
+* Ayssar Benelhedi
 * Dennis Terhorst
 * Charl Linssen
 * Guido Trensch
