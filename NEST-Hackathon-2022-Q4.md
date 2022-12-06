@@ -15,9 +15,11 @@ When: 2022-11-28 to 2022-12-02
 * Guido Trensch
 * Hans Ekkehard Plesser
 * Håkon Mørk
+* Jan-Eirik Welle Skaar
 * Jessica Mitchell
 * Jochen Eppler
 * Jose Villamar
+* Nicolai Haug
 * Markus Diesmann
 * Pooja Babu
 * Robin De Schepper
@@ -40,15 +42,31 @@ When: 2022-11-28 to 2022-12-02
 * CMake for NESTGPU (Jose, Guido, Dennis)
 
 ### Scheduled
+
 * NEST typedefs—remove? (Plenary)
 * versioning of NEST API: 2h discussion (Plenary)
 * Dict Replacement Plenary (Plenary / Håkon)
 * Performance benchmarking and integrating into the CI / Continuous benchmarking
 
 
-## Short report
+## Short reports
 
-- 
+Kernel architecture
+
+- Decision: typedefs without `_t`
+- Decision: unify internally used types to standard definitions, especially: `size_t` for everything used as an array index. Packing into bitfields for MPI transit or packed memory is an independent step and can raise exceptions when corresponding manager sees a problem.
+- Development branch of NEST kernel without SLI dependency is now available, paving the way for cleaned Python and C++ APIs
+
+Install / Infrastructure
+
+- separated_checks branch has been advanced to be almost feature-complete wrt. monolithic `ci_build.sh`
+- Decision: `cmake` for C++ and library installs, `pip` responsible for Python installs. Don't let CMake guess a pythonpath… will break.
+  * prototyping the setup with NEST GPU has reached a clean `pip install nestgpu` pathway, which is expected to be adopted by NEST Simulator.
+  * fixes issue with PyNEST install to `lib/…/site-packages` vs. `lib64/…/site-packages`. Affected Spack package library paths (`-DCMAKE_INSTALL_LIBDIR=lib`), conda-forge packaging, Docker container (`mv lib64/… lib/…`) and HPC installs due to different system defaults and symlink conventions.
+- Fix: CMake handling of install flags (`-Dwith-optimize=…`) was improved in various additional cases.
+
+
+
 
 
 ## PRs merged, issues closed
