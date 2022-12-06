@@ -7,7 +7,21 @@ When: 2022-11-28 to 2022-12-02
 
 ## Participants
 
-* ...
+* Abigail Morrison
+* Dennis Terhorst
+* Charl Linssen
+* Guido Trensch
+* Hans Ekkehard Plesser
+* Håkon Mørk
+* Jessica Mitchell
+* Jochen Eppler
+* Jose Villamar
+* Markus Diesmann
+* Pooja Babu
+* Robin De Schepper
+* Steffen Graber
+* Susanne Kunkel
+* ... ?
 
 
 ## The plan!
@@ -32,8 +46,13 @@ When: 2022-11-28 to 2022-12-02
 
 ## Short report
 
-- ...
+- 
 
 
 ## PRs merged, issues closed
+For PRs merged, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aclosed+closed%3A2022-11-28..2022-12-04+)
+
+For PRs opened, see [here](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aopen+created%3A2022-11-28..2022-12-04+)
+
+For issues closed, see [here](https://github.com/nest/nest-simulator/issues?q=is%3Aissue+is%3Aclosed+closed%3A2022-11-28..2022-12-04+)
 
