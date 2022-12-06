@@ -21,6 +21,7 @@ When: 2022-11-28 to 2022-12-02
 * Jose Villamar
 * Nicolai Haug
 * Markus Diesmann
+* Melissa Lober
 * Pooja Babu
 * Robin De Schepper
 * Steffen Graber
