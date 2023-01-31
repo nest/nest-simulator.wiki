@@ -31,4 +31,4 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
-* t.b.a.
+* mixed bag of discussion points on the e-prop implementation (by Jesús & Agnes)
