@@ -9,7 +9,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * NEAT – Neural Analysis Toolkit  (@WillemWybo)
+   * [NEAT – Neural Analysis Toolkit](https://neatdend.readthedocs.io)  (@WillemWybo)
    * Injector neuron naming ([#2622](https://github.com/nest/nest-simulator/pull/2622) @nicolossus)
    * Integrating "deliver events first" ([#2617](https://github.com/nest/nest-simulator/pull/2617) @heplesser)
 
