@@ -34,4 +34,8 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
-* t.b.a.
+### NEAT – Neural Analysis Toolkit  (@WillemWybo)
+
+### Injector neuron naming ([#2622](https://github.com/nest/nest-simulator/pull/2622) @nicolossus)
+
+### Integrating "deliver events first" ([#2617](https://github.com/nest/nest-simulator/pull/2617) @heplesser)
