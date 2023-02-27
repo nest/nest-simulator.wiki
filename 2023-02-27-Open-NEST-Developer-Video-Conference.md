@@ -25,6 +25,7 @@ Here we discuss topics that need broader attention, for example questions that c
 1. NEST GPU
 1. PyNEST
 1. NEST Desktop
+   * Next release planned in the coming days!
 1. Kernel
 1. Installation
 1. Infrastructure
