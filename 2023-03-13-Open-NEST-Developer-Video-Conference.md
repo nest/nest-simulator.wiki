@@ -5,6 +5,8 @@
 ### Agenda
 
 1. Welcome
+   * :tada: NEST 3.4 released :tada: 
+   * communication of release will be done in the next days
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
@@ -19,16 +21,32 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
+   * NESTML 5.2.0
+   * looking at language design considerations
+     * removing the `end` keyword to use indentation-only model
+     * discussion if input ports should have units – currently seems not.
+   * many user-support questions recently
+     * maybe need new keyword to integrate only specific ODEs
 1. NEST GPU
+   * work as usual
 1. PyNEST
+   * code with SONATA integration under testing, currently not scaling well
 1. NEST Desktop
+   * :tada: NEST Desktop release 3.2 :tada: (to update for changes in NEST3.4)
+   * updated to accomodate for changes in new `userdict` feature
+   * added support for PyNN code generation
 1. Kernel
+   * staring weekly meeting (time slot being decided)
 1. Installation
+   * nothing major to report
 1. Infrastructure
+   * nothing to report
 1. Documentation
+   * nothing major to report
 1. EBRAINS
+   * release 23.02 coming up
 
 
 ## In-depth discussion
 
-* t.b.a.
+Presentation of new feature **PyNN in NEST Desktop** by @babsey.
