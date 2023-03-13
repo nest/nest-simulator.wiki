@@ -28,14 +28,14 @@ Here we discuss topics that need broader attention, for example questions that c
    * many user-support questions recently
      * maybe need new keyword to integrate only specific ODEs
 1. NEST GPU
-   * work as usual
+   * working on NEST GPU paper
 1. PyNEST
    * code with SONATA integration under testing, currently not scaling well
 1. NEST Desktop
    * :tada: NEST Desktop release 3.2 :tada: (to update for changes in NEST3.4)
    * updated to accomodate for changes in new `userdict` feature
    * added support for PyNN code generation
-   * Snap packet prepared for Ubuntu (contains also nest-server in the package!)
+   * [Snap](https://snapcraft.io/nest-desktop) packet prepared for Ubuntu (contains also nest-server in the package!)
 1. Kernel
    * staring weekly meeting (time slot being decided)
 1. Installation
