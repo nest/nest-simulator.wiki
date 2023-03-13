@@ -6,7 +6,9 @@
 
 1. Welcome
    * :tada: NEST 3.4 released :tada: 
-   * communication of release will be done in the next days
+     * communication of release will be done in the next days
+   * :tada: NESTML 5.2.0 released :tada:
+   * :tada: NEST Desktop 3.2 released :tada:
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
@@ -21,7 +23,7 @@
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
-   * NESTML 5.2.0
+   * :tada: NESTML release 5.2.0 :tada:
    * looking at language design considerations
      * removing the `end` keyword to use indentation-only model
      * discussion if input ports should have units – currently seems not.
@@ -45,7 +47,7 @@ Here we discuss topics that need broader attention, for example questions that c
 1. Documentation
    * nothing major to report
 1. EBRAINS
-   * release 23.02 coming up
+   * release EBRAINS-23.02 coming up
 
 
 ## In-depth discussion
