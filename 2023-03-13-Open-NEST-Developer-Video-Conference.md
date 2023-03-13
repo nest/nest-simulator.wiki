@@ -50,3 +50,5 @@ Here we discuss topics that need broader attention, for example questions that c
 ## In-depth discussion
 
 Presentation of new feature **PyNN in NEST Desktop** by @babsey.
+* PyNN code generation requires some different units
+* userdict to label nodes for external services like co-sim and neuro-robotics
