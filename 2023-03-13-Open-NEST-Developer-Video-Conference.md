@@ -35,6 +35,7 @@ Here we discuss topics that need broader attention, for example questions that c
    * :tada: NEST Desktop release 3.2 :tada: (to update for changes in NEST3.4)
    * updated to accomodate for changes in new `userdict` feature
    * added support for PyNN code generation
+   * Snap packet prepared for Ubuntu (contains also nest-server in the package!)
 1. Kernel
    * staring weekly meeting (time slot being decided)
 1. Installation
