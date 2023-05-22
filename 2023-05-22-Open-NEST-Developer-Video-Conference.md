@@ -8,7 +8,8 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * Plans what needs to be done before next hackathon
+
 
 ## Mailing list
 
@@ -31,4 +32,6 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
-* t.b.a.
+### Plans what needs to be done before next hackathon
+
+* *moved here from last meeting*
