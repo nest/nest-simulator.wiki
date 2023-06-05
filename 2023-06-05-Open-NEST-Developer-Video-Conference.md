@@ -21,7 +21,7 @@ Here we discuss topics that need broader attention, for example questions that c
 
 1. Models / [NESTML](https://github.com/nest/nestml/pulls)
    * new prototype implementation for gap-junctions being tested by user
-   * testing numerical correctness NESTML vs. NEST models: one test case not possible iaf_exp: diverges quickly, update loop uses GSL with changing step-size, NESTML implements own choice of step-size
+   * testing numerical correctness NESTML vs. NEST models: one test case not possible iaf_exp: diverges quickly, update loop uses GSL with changing step-size, NESTML implements own choice of step-size (https://github.com/nest/nest-simulator/issues/2822)
 1. NEST GPU
    * working on paper
    * implemented hpc_benchmark and see same neuronal behaviour
