@@ -9,6 +9,6 @@ Where: Virtual / see [FZJ](https://jugit.fz-juelich.de/nest/inm-6/group-meetings
 
 ## Topics
 
-* Developer documentation
+* Developer documentationv (Ayssar, Jessica)
 
  
