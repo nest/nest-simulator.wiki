@@ -2,7 +2,7 @@ NEST's hackathons are organized either in person or digitally and take place ove
 
 ## Upcomming hackathon
 
-* [Hackathon 2023 pre-conference](https://github.com/nest/nest-simulator/wiki/NEST-pre-conference-hackathon)(hybrid)
+* [Hackathon 2023 pre-conference](https://github.com/nest/nest-simulator/wiki/NEST-pre-conference-hackathon-2023)(hybrid)
 
 
 ## Previous hackathons
