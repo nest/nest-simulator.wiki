@@ -32,7 +32,9 @@ Here we discuss topics that need broader attention, for example questions that c
 
 ## In-depth discussion
 
-###
+### Dependency Managment
+
+*postponed to next time*
 
 ### Stale-bot
 
