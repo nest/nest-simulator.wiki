@@ -8,6 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
+   * Stale-bot
    * Dependency management
 
 ## Mailing list
@@ -30,3 +31,16 @@ Here we discuss topics that need broader attention, for example questions that c
 
 
 ## In-depth discussion
+
+###
+
+### Stale-bot
+
+* does not seem to help, need to devise different strategy
+* will remove, but need to address the underlying problem
+* does not hurt, shows issues without are active
+
+**DECISION:** decide on Wednesday in NI Board meeting.
+
+* defined people to contact people directly
+
