@@ -32,6 +32,12 @@ Automatic "linting" of CI workflow by Step-Security bot:
 
 * [#2874](https://github.com/nest/nest-simulator/pull/2874) – GITHUB_TOKEN permissions
   * sensible, trivial, done.
+* [#2877](https://github.com/nest/nest-simulator/pull/2877) – Add CodeQL workflow
+  * yet another code chcker
+* [#2878](https://github.com/nest/nest-simulator/pull/2878) – Dependency review
+  * github action
+* [#2879](https://github.com/nest/nest-simulator/pull/2879) – Create OpenSSF Scorecard workflow
+  * https://github.com/ossf/scorecard (result see [here](https://api.securityscorecards.dev/projects/github.com/slsa-framework/slsa-verifier), lookup [CVEs here](https://osv.dev/list))
 * [#2875](https://github.com/nest/nest-simulator/pull/2875) – Harden Runner and pin Actions
   * dependency to [step-security/harden-runner](https://github.com/step-security/harden-runner) action (current [results](https://app.stepsecurity.io/github/nest/nest-simulator/actions/runs))
     * linting of CI workflows
@@ -40,12 +46,6 @@ Automatic "linting" of CI workflow by Step-Security bot:
   * procedure for version updates after pinning
 * [#2876](https://github.com/nest/nest-simulator/pull/2876) – Update Dependabot
   * might solve pinning
-* [#2877](https://github.com/nest/nest-simulator/pull/2877) – Add CodeQL workflow
-  * yet another code chcker
-* [#2878](https://github.com/nest/nest-simulator/pull/2878) – Dependency review
-  * github action
-* [#2879](https://github.com/nest/nest-simulator/pull/2879) – Create OpenSSF Scorecard workflow
-  * https://github.com/ossf/scorecard (result see [here](https://api.securityscorecards.dev/projects/github.com/slsa-framework/slsa-verifier), lookup [CVEs here](https://osv.dev/list))
 * [#2880](https://github.com/nest/nest-simulator/pull/2880) – Update `pre-commit` configuration
   * adding more developer-local checks/lints before PRs reduces annoying CI failures due to formatting, etc.
   * requires more setup for development environment
