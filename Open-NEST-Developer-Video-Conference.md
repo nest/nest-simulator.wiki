@@ -9,6 +9,8 @@ Below you find the minutes of past meetings.
 
 ## 2023
 
+* [Monday 11 September 2023, 11.30-12.30 CEST](2023-09-11-Open-NEST-Developer-Video-Conference)
+* [Monday 28 August 2023, 11.30-12.30 CEST](2023-08-28-Open-NEST-Developer-Video-Conference)
 * [Monday 14 August 2023, 11.30-12.30 CEST](2023-08-14-Open-NEST-Developer-Video-Conference)
 * [Monday 31 July 2023, 11.30-12.30 CEST](2023-07-31-Open-NEST-Developer-Video-Conference)
 * [Monday 17 July 2023, 11.30-12.30 CEST](2023-07-17-Open-NEST-Developer-Video-Conference)
