@@ -23,7 +23,10 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* https://slsa.dev
+Some "Salsa" for NEST: https://slsa.dev
+> **Supply-chain Levels for Software Artifacts,** or SLSA ("salsa").
+>
+>It’s a security framework, a checklist of standards and controls to prevent tampering, improve integrity, and secure packages and infrastructure. It’s how you get from "safe enough" to being as resilient as possible, at any link in the chain.
 
 Automatic "linting" of CI workflow by Step-Security bot:
 
