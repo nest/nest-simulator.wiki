@@ -37,7 +37,7 @@ Automatic "linting" of CI workflow by Step-Security bot:
 * [#2878](https://github.com/nest/nest-simulator/pull/2878) – Dependency review
   * github action
 * [#2879](https://github.com/nest/nest-simulator/pull/2879) – Create OpenSSF Scorecard workflow
-  * https://github.com/ossf/scorecard (result see [here](https://api.securityscorecards.dev/projects/github.com/slsa-framework/slsa-verifier), lookup [CVEs here](https://osv.dev/list))
+  * https://github.com/ossf/scorecard (result see [here](https://api.securityscorecards.dev/projects/github.com/nest/nest-simulator), lookup [CVEs here](https://osv.dev/list))
 * [#2875](https://github.com/nest/nest-simulator/pull/2875) – Harden Runner and pin Actions
   * dependency to [step-security/harden-runner](https://github.com/step-security/harden-runner) action (current [results](https://app.stepsecurity.io/github/nest/nest-simulator/actions/runs))
     * linting of CI workflows
