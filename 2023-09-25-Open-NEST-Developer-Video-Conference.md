@@ -11,7 +11,7 @@
    * NEST 3.6 Release
    * Next steps
    * Two hints for productive work
-   * Semantics of tripartite connections (https://github.com/nest/nest-simulator/pull/2955)
+   * Semantics of tripartite connections (https://github.com/nest/nest-simulator/pull/2955; see in particular [this proposal](https://github.com/nest/nest-simulator/pull/2955#issuecomment-1733030870))
    * New way of registering connections (https://github.com/nest/nest-simulator/pull/2956)
 
 ## Mailing list
