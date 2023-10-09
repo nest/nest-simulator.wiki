@@ -34,3 +34,6 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 * DECISION: Users must not be bothered with `ConstParameterDouble` and `ConstParameterInt`. Lower levels have to figure this out and behave as most expected.
 
 ### Tri-partite connections
+
+* require bump of minimum gcc version due to "C++17" requirement
+* jointly discussed code
