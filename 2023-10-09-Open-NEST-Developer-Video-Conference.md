@@ -23,4 +23,14 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* How to pass ConstantParameters
+### How to pass ConstantParameters
+
+* Tests require parameters to be INT or DOUBLE
+  * what do we want `const int` or `const double`
+  * currently nest infers from parameter usage if it should be `int` or `double`
+  * Test that is currently failing (all `const` parameters provided are `int`): https://github.com/nest/nest-simulator/blob/master/testsuite/pytests/test_parameter_operators.py 
+  * Issue is here: https://github.com/jougs/nest-simulator/blob/new-pynest/nestkernel/parameter.h#L153
+  * in new pynest, dict is much more strict
+* DECISION: Users must not be bothered with `ConstParameterDouble` and `ConstParameterInt`. Lower levels have to figure this out and behave as most expected.
+
+### Tri-partite connections
