@@ -32,6 +32,18 @@ Grid based integration and precise timing cause models to reach spike threshold 
 * Q: should we expect non-linar models to behave different?
 
 
-### tri-partite semantics (astrocyte models)
+### Tri-partite semantics (astrocyte models)
+
+Semantics of *conditional* probability `p_cond` may be confusing (see [Connection specifications](https://github.com/nest/nest-simulator/pull/2955#issuecomment-1733030870)) as `cond` usually indicates *conductance* based models
+
+Possible alternatives
+* `p_syn_third`
+* `p_primary_third`
+* `p_third`
+Or even more verbose
+* `p_neuron_connection_with_third`
+* `p_conditional_third`
+* `p_third_if_primary` (**DECISION**)
+
 
 ### accessing parameters of compartmental models
