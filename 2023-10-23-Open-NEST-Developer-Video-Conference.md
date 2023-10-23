@@ -8,7 +8,9 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * numerical integration in neuron models (nestml)
+   * tri-partite semantics (astrocyte models)
+   * accessing parameters of compartmental models
 
 ## Mailing list
 
@@ -23,4 +25,13 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* t.b.a.
+### Numerical integration in neuron models (NESTML)
+
+Grid based integration and precise timing cause models to reach spike threshold at different times
+* Q: should we expect robust timing?
+* Q: should we expect non-linar models to behave different?
+
+
+### tri-partite semantics (astrocyte models)
+
+### accessing parameters of compartmental models
