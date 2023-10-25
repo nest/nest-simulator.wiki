@@ -46,4 +46,7 @@ Or even more verbose
 * `p_third_if_primary` (**DECISION**)
 
 
-### accessing parameters of compartmental models
+### Accessing parameters of compartmental models
+
+How can we gain access to setting parameters in specific compartments (see [discussion here](https://github.com/nest/nest-simulator/issues/2789#issuecomment-1609767572))?
+* Which would be the best way to implement? Does something similar already exist in other areas?
