@@ -1,6 +1,6 @@
 This hackathon will result in the next time-based release: version 3.3.
 
-Where: Gathertown
+Where: FZ Jülich in-person & BBB/Zoom
 
 When: 2023-12-4 to 2023-12-8
 
