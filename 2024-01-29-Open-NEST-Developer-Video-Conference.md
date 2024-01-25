@@ -9,6 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * Changed Model registration for NEST Models (from last meeting)
+   * Proposed new model with an approximation for nonlinear NMDA receptors
 
 ## Mailing list
 
