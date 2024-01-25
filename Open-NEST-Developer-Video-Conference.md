@@ -10,8 +10,8 @@ Below you find the minutes of past meetings.
 ## 2024
 
 * [Monday 12 February 2024, 11.30-12.30 CEST](2024-02-12-Open-NEST-Developer-Video-Conference)
-* [Monday 29 January 2024, 11.30-12.30 CEST](2024-01-29-Open-NEST-Developer-Video-Conference)
-* **[Monday 15 January 2024, 11.30-12.30 CEST](2024-01-15-Open-NEST-Developer-Video-Conference)**
+* **[Monday 29 January 2024, 11.30-12.30 CEST](2024-01-29-Open-NEST-Developer-Video-Conference)**
+* [Monday 15 January 2024, 11.30-12.30 CEST](2024-01-15-Open-NEST-Developer-Video-Conference)
 
 ## 2023
 
