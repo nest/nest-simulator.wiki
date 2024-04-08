@@ -8,7 +8,10 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * [NEST Conference 2024](http://www.nest-initiative.org/conference): Submission Deadline 15 April 2024
+   * NEST 3.7 RC1 Status
+   * Reduce number of warnings (see, e.g., https://github.com/nest/nest-simulator/actions/runs/8566897766)
+   * Porting tests from SLI to Py
 
 ## Mailing list
 
@@ -23,4 +26,11 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* t.b.a.
+* [NEST Conference 2024](http://www.nest-initiative.org/conference): Submission Deadline 15 April 2024
+   - Remember to submit your exciting work!
+* NEST 3.7 RC1 Status
+   - Looks good
+* Reduce number of warnings (see, e.g., https://github.com/nest/nest-simulator/actions/runs/8566897766)
+   - Anyone who has some time to spare is encouraged to fix some of the warnings (files in the `sli` subdir can be left as they are)
+* Porting tests from SLI to Py
+   - Please pitch in to porting from SLI to Py!
