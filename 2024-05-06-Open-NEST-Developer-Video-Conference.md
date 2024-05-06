@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * tri-partite connectivity
 
 ## Mailing list
 
@@ -23,4 +23,6 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* t.b.a.
+### Tri-partite connectivity (HEP)
+
+@heplesser presented a concept for the specification of connection rules in case of higher order connectivity. With the addition of tri-partite (e.g. astrocytes) connection rules can become more complex and one could think of generalizations independent of order.
