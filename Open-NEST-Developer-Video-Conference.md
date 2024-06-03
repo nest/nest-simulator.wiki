@@ -8,6 +8,9 @@ Check out the [details how to join](Connection-Details)!
 Below you find the minutes of past meetings.
 
 ## 2024
+* [Monday 1 July 2024, 11.30-12.30 CEST](2024-07-01-Open-NEST-Developer-Video-Conference)
+* [Monday 17 June 2024, 11.30-12.30 CEST](2024-06-17-Open-NEST-Developer-Video-Conference)
+* [Monday 3 June 2024, 11.30-12.30 CEST](2024-06-03-Open-NEST-Developer-Video-Conference)
 * [Monday 20 May 2024, 11.30-12.30 CEST](2024-05-20-Open-NEST-Developer-Video-Conference)
 * [Monday 6 May 2024, 11.30-12.30 CEST](2024-05-06-Open-NEST-Developer-Video-Conference)
 * **[Monday 22 April 2024, 11.30-12.30 CEST](2024-04-22-Open-NEST-Developer-Video-Conference)**
