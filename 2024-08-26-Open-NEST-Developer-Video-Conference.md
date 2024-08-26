@@ -6,8 +6,9 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
-1. [Project team](https://github.com/nest/nest-simulator/projects) round
+1. [Project team](https://github.com/orgs/nest/projects?query=is%3Aopen) round
 1. In-depth discussion
+   * test cases
    * Building on MacOS
 
 ## Mailing list
@@ -23,4 +24,29 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* t.b.a.
+### Test cases
+
+Sometimes papers uncover a corner case that was not tested in NEST. 
+
+Always keep in mind: Including such an application of NEST as a test case into NEST is only possible if the corresponding code is contributed by the authors, or available under a compatible license.
+
+### Apple / MacOS
+
+On old Apple silicon libraries need to be built anyways. Now on Intel silicon the system libraries mix in and cause a strange error:
+```
+mpirun -np1 nest sim.sli
+mpirun -np1 python sim.py
+```
+works, but using more than one process
+```
+mpirun -np2 python sim.py
+```
+breaks.
+
+
+Basing everything on *Brew* installed tools and libraries solves the problem.
+Readline is problematic, as it needs `readline[ncurses]`.
+
+Brew apparently intentionally hides `readline`, `ncurses` and `omp` libraries from the compiler search paths.
+
+Updating installation instructions is probably necessary.
