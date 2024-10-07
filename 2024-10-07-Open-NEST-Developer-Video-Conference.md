@@ -11,7 +11,7 @@
    * Model example deployments
    * Updates for NEST's Python user interface
    * Representation of hierarchical models in the Python API
-   * Python 3.13 updates (?)
+   * Python 3.13 updates (will be tested in the coming days)
 
 ## Mailing list
 
@@ -26,4 +26,17 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* t.b.a.
+### Model example deployments
+
+* some astrocyte examples are currently failing due to a mismatch between deployed NEST versions and NEST examples.
+* dependencies require releases. referring to `master` is very unstable.
+
+### Updates for NEST's Python user interface
+
+* discussions at the [Bernstein Conference 2024](https://bernstein-network.de/bernstein-conference/) have advanced our idea of the next generation PyNEST API
+* some use-cases have been played through using a combination of more object orientation in NEST models and Python standard library features. This looks very promising.
+
+### Representation of hierarchical models in the Python API ([#3322](https://github.com/nest/nest-simulator/issues/3322))
+
+* @heplesser presented an example how to handle hierarchical model descriptions in `pandas.DataFrame`s and build the network by multi-level indexing into the array
+* Currently some output in Jupyter is hindered by a lookup in `NodeCollection.__getattr__()`
