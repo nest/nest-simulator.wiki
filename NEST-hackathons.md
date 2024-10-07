@@ -2,7 +2,7 @@ NEST's hackathons are organized either in person or digitally and take place ove
 
 ### 2025
 
-* [Hackathon 2025/06](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-2025-Q2) (Aas, Norway)
+* [Hackathon 2025/06](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-2025-Q2) (Ås, Norway)
 
 ### 2024
 
@@ -38,4 +38,4 @@ NEST's hackathons are organized either in person or digitally and take place ove
 * [Hackathon 2019/06](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-26.06---28.06-2019) (Aas)
 * [NESTival 2019/06](https://github.com/nest/nest-simulator/wiki/NESTival-2019) (Meßstetten)
 * [Hackathon 2019/04](https://github.com/nest/nest-simulator/wiki/Hackathon-2019-04) (Jülich)
-* Hackathon 2019/02 (Aas)
+* Hackathon 2019/02 (Ås)
