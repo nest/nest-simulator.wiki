@@ -1,6 +1,6 @@
 NEST's hackathons are organized either in person or digitally and take place over several days with both core developers and NEST users participating. Notes for upcoming and previous hackathons can be found below.
 
-### 2024
+### 2025
 
 * [Hackathon 2025/06](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-2025-Q2) (Aas, Norway)
 
