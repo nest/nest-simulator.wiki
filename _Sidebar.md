@@ -1,10 +1,10 @@
 Status
 
-* [![Build Status](https://travis-ci.org/nest/nest-simulator.svg?branch=master)](https://travis-ci.org/nest/nest-simulator)
+<!-- * [![Build Status](https://travis-ci.org/nest/nest-simulator.svg?branch=master)](https://travis-ci.org/nest/nest-simulator) -->
 
 * [![License](http://img.shields.io/:license-GPLv2+-green.svg)](http://www.gnu.org/licenses/gpl-2.0.html)
 
-* [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.8344932.svg)](https://doi.org/10.5281/zenodo.8344932)
+* [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.12624784.svg)](https://doi.org/10.5281/zenodo.12624784)
 
 
 [Documentation](http://www.nest-simulator.org/documentation/)
