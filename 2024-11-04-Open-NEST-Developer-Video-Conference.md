@@ -8,7 +8,12 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * NEST GPU Hackathon Results
+     * NESTML discussion on compartmental ADEX neuron
+     * were able to build and run an initial model during the hackathon
+       * planning to add more features to the model
+       * stay in touch.
+
 
 ## Mailing list
 
