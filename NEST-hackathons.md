@@ -3,7 +3,7 @@ NEST's hackathons are organized either in person or digitally and take place ove
 ### 2025
 
 * [Application-Oriented Hackathon 2025/06](https://events.hifis.net/event/1972/) (Ås, Norway)
-* [Maintenance Hackathon 2025/03]() (Jülich, Germany)
+* [Maintenance Hackathon 2025/03](https://events.hifis.net/event/1973/) (Jülich, Germany)
 
 ### 2024
 
