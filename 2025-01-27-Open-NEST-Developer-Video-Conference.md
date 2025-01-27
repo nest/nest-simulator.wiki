@@ -5,13 +5,13 @@
 ### Agenda
 
 1. Welcome
-   * Welcome :tada: :star2: [NEAT](https://github.com/nest/NEAT) :confetti_ball: :sparkles: 
+   * Welcome :tada: :star2: **[NEAT](https://github.com/nest/NEAT)** :confetti_ball: :sparkles: 
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * **PyNEST-NG**
-    * Branch mit Håkon/Jochen DAC: https://github.com/heplesser/nest-simulator/tree/pynest-ng
-    * Branch mit neuem DAC: https://github.com/heplesser/nest-simulator/tree/pynest-ng-adac
+   * **[PyNEST-NG](https://github.com/orgs/nest/projects/9)**
+      * Branch mit Håkon/Jochen DAC: https://github.com/heplesser/nest-simulator/tree/pynest-ng
+      * Branch mit neuem DAC: https://github.com/heplesser/nest-simulator/tree/pynest-ng-adac
 
 ## Mailing list
 
