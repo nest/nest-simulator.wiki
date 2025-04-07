@@ -9,6 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * SLI-2-Py test-suite conversion using LLMs
+   * NEST benchmark for SpecCPU
 
 ## Mailing list
 
