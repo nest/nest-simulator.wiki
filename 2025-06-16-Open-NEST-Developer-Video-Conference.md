@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * Discussion of benchmark results for NEST/NESTML
 
 ## Mailing list
 
@@ -23,4 +23,4 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* t.b.a.
+* Discussion of benchmark results for NEST/NESTML
