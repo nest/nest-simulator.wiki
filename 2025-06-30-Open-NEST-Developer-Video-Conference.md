@@ -6,7 +6,11 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
-1. [Project team](https://github.com/nest/nest-simulator/projects) round
+1. NEST software status review
+   1. [NEST PRs](https://github.com/nest/nest-simulator/pulls)
+   1. [NEST Issues](https://github.com/nest/nest-simulator/issues)
+   1. NESTML
+   1. Other NEST Software
 1. In-depth discussion
    * t.b.a.
 
@@ -14,12 +18,9 @@
 
 * <https://nest-simulator.org/mailinglist>
 
-## Project team round
+## NEST software status review
 
-Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
-
-Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
-
+We will look at open PRs and issues for NEST Simulator and other NEST softwares to ensure timely follow up.
 
 ## In-depth discussion
 
