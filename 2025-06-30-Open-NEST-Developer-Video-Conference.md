@@ -12,7 +12,7 @@
    1. NESTML
    1. Other NEST Software
 1. In-depth discussion
-   * t.b.a.
+   * PyNEST-NG: `mm = nest.Create("multimeter", params={"record_from": []})` cannot work
 
 ## Mailing list
 
