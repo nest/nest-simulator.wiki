@@ -12,7 +12,8 @@
    1. NESTML
    1. Other NEST Software
 1. In-depth discussion
-   * PyNEST-NG: `mm = nest.Create("multimeter", params={"record_from": []})` cannot work
+   * memory measurement
+   * PyNEST-NG: `mm = nest.Create("multimeter", params={"record_from": []})` cannot work—or can it?
 
 ## Mailing list
 
