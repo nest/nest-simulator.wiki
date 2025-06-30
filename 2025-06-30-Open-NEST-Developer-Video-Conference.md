@@ -13,7 +13,10 @@
    1. Other NEST Software
 1. In-depth discussion
    * memory measurement
+     - see https://github.com/heplesser/nest-simulator/blob/efbfe930a02a8861b78edcf21d27c89e4c99f8bc/nestkernel/kernel_manager.cpp#L358
    * PyNEST-NG: `mm = nest.Create("multimeter", params={"record_from": []})` cannot work—or can it?
+     - see https://github.com/heplesser/nest-simulator/blob/efbfe930a02a8861b78edcf21d27c89e4c99f8bc/pynest/nestkernel_api.pyx#L234
+     - see https://github.com/heplesser/nest-simulator/blob/efbfe930a02a8861b78edcf21d27c89e4c99f8bc/libnestutil/dictionary.h#L135
 
 ## Mailing list
 
