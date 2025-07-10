@@ -6,20 +6,17 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
-1. [Project team](https://github.com/nest/nest-simulator/projects) round
+1. PR and Issue Review
 1. In-depth discussion
-   * t.b.a.
+   * Please take a look at #3489, especially in light of https://github.com/nest/nest-simulator/issues/3489#issuecomment-3059311347; may be related to SP & MPI problems in #3394
 
 ## Mailing list
 
 * <https://nest-simulator.org/mailinglist>
 
-## Project team round
+## PR and issue review
 
-Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
-
-Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
-
+We look at open PRs and Issues for NEST Softwares.
 
 ## In-depth discussion
 
