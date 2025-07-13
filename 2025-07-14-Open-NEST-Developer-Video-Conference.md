@@ -8,7 +8,7 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. PR and Issue Review
 1. In-depth discussion
-   * Please take a look at #3489, especially in light of https://github.com/nest/nest-simulator/issues/3489#issuecomment-3059311347; may be related to SP & MPI problems in #3394
+   * Please take a look at #3489, especially in light of https://github.com/nest/nest-simulator/issues/3489#issuecomment-3059311347 and following. I have created a draft PR #3533 and a related bug report #3532; may be related to SP & MPI problems in #3394.
 
 ## Mailing list
 
