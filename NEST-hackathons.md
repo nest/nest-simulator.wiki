@@ -3,14 +3,14 @@ NEST's hackathons are organized either in person or digitally and take place ove
 ### 2025
 
 * [Maintenance Hackathon 2025/12](https://events.hifis.net/event/2909/) (Aachen, Germany)
-* [GPU-Focused Hackathon 2025/10]() (Cagliari, Italy)
+* [GPU-Focused Hackathon 2025/10](https://agenda.infn.it/event/47959/overview) (Cagliari, Italy)
 * [Application-Oriented Hackathon 2025/06](https://events.hifis.net/event/1972/) (Ås, Norway)
 * [Maintenance Hackathon 2025/03](https://events.hifis.net/event/1973/) (Jülich, Germany)
 
 ### 2024
 
 * [Application-Oriented Hackathon 2024/12](https://events.hifis.net/event/1961/) (Aachen, Germany)
-* [GPU-Focused Hackathon 2024/10](https://agenda.infn.it/event/42007/program) (Cagliari, Italy)
+* [GPU-Focused Hackathon 2024/10](https://agenda.infn.it/event/42007/overview) (Cagliari, Italy)
 * Maintenance Hackathon 2024/09 (Aachen/Jülich, Germany)
 
 ### 2023
