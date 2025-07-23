@@ -16,6 +16,7 @@ NEST's hackathons are organized either in person or digitally and take place ove
 ### 2023
 
 * [Application-Oriented Hackathon 2023/12](https://github.com/nest/nest-simulator/wiki/NEST-Hackathon-Q4-2023) (Aachen, Germany)
+* GPU-Focused Hackathon 2023/10 (Cagliari, Italy)
 * [Hackathon 2023/06](https://github.com/nest/nest-simulator/wiki/NEST-pre-conference-hackathon-2023) (pre-conference) (hybrid)
 
 ### 2022
