@@ -8,8 +8,12 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * AI inspired analysis of real-time spiking data from NEST
    * Updates on NEST Desktop
+     * new features of building code-graph and network-graph interactively
+     * Workshop about NEST-Desktop/NESTML at the EBRAINS workshop of the Swedish National Node
+   * AI inspired analysis of real-time spiking data from NEST
+     * possibilies and discussion
+
 
 ## Mailing list
 
