@@ -9,6 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * t.b.a.
+   * Report from NEST tutorials
 
 ## Mailing list
 
