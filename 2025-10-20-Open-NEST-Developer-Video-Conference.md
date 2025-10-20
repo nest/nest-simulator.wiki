@@ -10,6 +10,17 @@
 1. In-depth discussion
    * t.b.a.
 
+## Welcome
+
+### :tada: NEST 3.9 released :tada:
+* now in post release processing
+* will appear in [EBRAINS Software Distribution](https://ebrains.eu/esd) and with this be available inside [EBRAINS JupyterLab](https://lab.ebrains.eu)
+  * currently ESD is in it's release preparations; code-freeze was last Friday.
+
+### NEST Hackathon :computer: :nerd_face:  
+
+* …
+
 ## Mailing list
 
 * <https://nest-simulator.org/mailinglist>
