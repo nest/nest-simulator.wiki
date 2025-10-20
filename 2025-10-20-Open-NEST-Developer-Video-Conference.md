@@ -20,7 +20,9 @@
 ### NEST Hackathon :computer: :nerd_face:  
 
 * NESTML worked on model performance of few-compartment models
-* …
+* Discussed also
+   * integration of GPU codebase
+   * integration of plasticity
 
 ## Mailing list
 
