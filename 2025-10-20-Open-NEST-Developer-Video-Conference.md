@@ -12,8 +12,8 @@
 
 ## Welcome
 
-### :tada: NEST 3.9 released :tada:
-* now in post release processing
+### NEST 3.9 release post-release processing
+
 * will appear in [EBRAINS Software Distribution](https://ebrains.eu/esd) and with this be available inside [EBRAINS JupyterLab](https://lab.ebrains.eu)
   * currently ESD is in it's release preparations; code-freeze was last Friday.
 
