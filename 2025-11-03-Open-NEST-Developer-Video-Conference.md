@@ -9,6 +9,7 @@
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
    * Discussion of the state of NESTML model generation for SpiNNaker-2
+      * SpiNNaker2 software stack is still much in flux, discussions are ongoing.
 
 ## Mailing list
 
