@@ -14,6 +14,16 @@
 
 * <https://nest-simulator.org/mailinglist>
 
+## Focus Topics
+
+* [Current SLI-2-Py test migration](https://github.com/nest/nest-simulator/pulls?q=is%3Aopen+is%3Apr+label%3Afocus+)
+* [Non-focused "S:High" PRs](https://github.com/nest/nest-simulator/pulls?q=is%3Apr+is%3Aopen+label%3A%22S%3A+High%22+-label%3A%22focus%22+)
+* Basically done but stuck:
+  * [#2606](https://github.com/nest/nest-simulator/pull/2606) is basically done but draft.
+  * [#3616](https://github.com/nest/nest-simulator/pull/3616) docs
+  * [#3568](https://github.com/nest/nest-simulator/pull/3568) (no author response)
+  * [#3536](https://github.com/nest/nest-simulator/pull/3636) (see above)
+
 ## Project team round
 
 Here we discuss topics that need broader attention, for example questions that came up but are outside a single project's scope, larger planned changes/PRs that affect all teams or pending work that is blocked by external factors.
