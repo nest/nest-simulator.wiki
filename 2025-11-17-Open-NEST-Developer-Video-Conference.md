@@ -33,4 +33,4 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ## In-depth discussion
 
-* t.b.a.
+* Do we want to create a "Bernoulli spike generator" imitating the behaviour of [Brian2's `PoissonGroup`](https://brian2.readthedocs.io/en/latest/user/input.html#more-on-poisson-inputs), i.e., at most one spike per time step? Or does that better fit into an extension module?
