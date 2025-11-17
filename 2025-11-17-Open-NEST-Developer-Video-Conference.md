@@ -6,7 +6,7 @@
 
 1. Welcome
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
-1. [Project team](https://github.com/nest/nest-simulator/projects) round
+1. ~~[Project team](https://github.com/nest/nest-simulator/projects) round~~ Focus Topics
 1. In-depth discussion
    * t.b.a.
 
