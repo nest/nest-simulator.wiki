@@ -9,9 +9,10 @@ Below you find the minutes of past meetings.
 
 ## 2025
 
-* [Monday 15 December 2025, 11.30-12.30 CEST](2025-12-15-Open-NEST-Developer-Video-Conference)
+* *No VC on 29 December 2025*
+* **[Monday 15 December 2025, 11.30-12.30 CEST](2025-12-15-Open-NEST-Developer-Video-Conference)**
 * [Monday 1 December 2025, 11.30-12.30 CEST](2025-12-01-Open-NEST-Developer-Video-Conference)
-* **[Monday 17 November 2025, 11.30-12.30 CEST](2025-11-17-Open-NEST-Developer-Video-Conference)**
+* [Monday 17 November 2025, 11.30-12.30 CEST](2025-11-17-Open-NEST-Developer-Video-Conference)
 * [Monday 3 November 2025, 11.30-12.30 CEST](2025-11-03-Open-NEST-Developer-Video-Conference)
 * [Monday 20 October 2025, 11.30-12.30 CEST](2025-10-20-Open-NEST-Developer-Video-Conference)
 * [Monday 6 October 2025, 11.30-12.30 CEST](2025-10-06-Open-NEST-Developer-Video-Conference)
