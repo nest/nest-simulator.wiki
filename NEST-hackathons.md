@@ -1,5 +1,12 @@
 NEST's hackathons are organized either in person or digitally and take place over several days with both core developers and NEST users participating. Notes for upcoming and previous hackathons can be found below.
 
+### 2026
+
+* [Maintenance Hackathon 2026/12]() (Aachen, Germany)
+* [Application-Oriented Hackathon 2026/09]() (Ås, Norway)
+* [GPU-Focused Hackathon 2026/06](https://events.hifis.net/event/3366/) (Brighton, UK)
+* [Maintenance Hackathon 2026/03](https://events.hifis.net/event/3364/) (Jülich, Germany)
+
 ### 2025
 
 * [Maintenance Hackathon 2025/12](https://events.hifis.net/event/2909/) (Aachen, Germany)
