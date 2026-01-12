@@ -7,13 +7,17 @@ Check out the [details how to join](Connection-Details)!
 
 Below you find the minutes of past meetings.
 
+## 2026
+
+* **[Monday 12 January 2026, 11.30-12.30 CET](2026-01-12-Open-NEST-Developer-Video-Conference)**
+
 ## 2025
 
 * *No VC on 29 December 2025*
-* **[Monday 15 December 2025, 11.30-12.30 CEST](2025-12-15-Open-NEST-Developer-Video-Conference)**
+* [Monday 15 December 2025, 11.30-12.30 CET](2025-12-15-Open-NEST-Developer-Video-Conference)
 * *No VC on 1 December 2025*
-* [Monday 17 November 2025, 11.30-12.30 CEST](2025-11-17-Open-NEST-Developer-Video-Conference)
-* [Monday 3 November 2025, 11.30-12.30 CEST](2025-11-03-Open-NEST-Developer-Video-Conference)
+* [Monday 17 November 2025, 11.30-12.30 CET](2025-11-17-Open-NEST-Developer-Video-Conference)
+* [Monday 3 November 2025, 11.30-12.30 CET](2025-11-03-Open-NEST-Developer-Video-Conference)
 * [Monday 20 October 2025, 11.30-12.30 CEST](2025-10-20-Open-NEST-Developer-Video-Conference)
 * [Monday 6 October 2025, 11.30-12.30 CEST](2025-10-06-Open-NEST-Developer-Video-Conference)
 * [Monday 22 September 2025, 11.30-12.30 CEST](2025-09-22-Open-NEST-Developer-Video-Conference)
