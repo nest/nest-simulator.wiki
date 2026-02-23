@@ -25,3 +25,8 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 
 ### NESTML: Three factor learning synapse
 
+Discussion on VolumeTransmitters and possible extension to allow for sending signals to different receptor ports (rports).
+
+References
+* Potjans W, Morrison A and Diesmann M (2010) __Enabling Functional Neural Circuit Simulations with Distributed Computing of Neuromodulated Plasticity.__ Front. Comput. Neurosci. 4:141. [doi: 10.3389/fncom.2010.00141](https://doi.org/10.3389/fncom.2010.00141)
+* Morrison, A., Diesmann, M. & Gerstner, W. __Phenomenological models of synaptic plasticity based on spike timing.__ Biol Cybern 98, 459–478 (2008). [doi: 10.1007/s00422-008-0233-1](https://doi.org/10.1007/s00422-008-0233-1)
