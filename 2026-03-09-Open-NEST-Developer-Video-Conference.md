@@ -10,6 +10,7 @@
 1. In-depth discussion
    * Recent changes to NEST
    * Replacing boost::any by C++20 variants
+   * Developer documentation
 
 ## Mailing list
 
