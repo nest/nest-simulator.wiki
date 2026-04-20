@@ -8,7 +8,8 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * NEST 3.10 release status
+   * [AI policy discussion](https://iffmd.fz-juelich.de/y05vv95jQHiE4SDj4EfQdQ#) 
 
 ## Mailing list
 
