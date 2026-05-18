@@ -8,7 +8,10 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * `GetStatus()` issue
+   * Release update
+     * NEST 3.10-rc.3 in the making
+     * `GetStatus()` issue needs to be discussed
+   * Benchmark-procedure observations
 
 ## Mailing list
 
