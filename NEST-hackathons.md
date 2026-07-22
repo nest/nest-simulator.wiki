@@ -2,8 +2,8 @@ NEST's hackathons are organized either in person or digitally and take place ove
 
 ### 2026
 
-* [Maintenance Hackathon 2026/12]() (Aachen, Germany)
-* [Application-Oriented Hackathon 2026/09]() (Ås, Norway)
+* [Maintenance Hackathon 2026/12](https://events.hifis.net/event/4341/) (Aachen, Germany)
+* [Application-Oriented Hackathon 2026/09](https://events.hifis.net/event/4340/) (Ås, Norway)
 * [GPU-Focused Hackathon 2026/06](https://events.hifis.net/event/3366/) (Brighton, UK)
 * [Maintenance Hackathon 2026/03](https://events.hifis.net/event/3364/) (Jülich, Germany)
 
