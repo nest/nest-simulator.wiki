@@ -11,10 +11,10 @@ Below you find the minutes of past meetings.
 
 * [Monday 24 August 2026, 11.30-12.30 CEST](2026-08-24-Open-NEST-Developer-Video-Conference)
 * [Monday 10 August 2026, 11.30-12.30 CEST](2026-08-10-Open-NEST-Developer-Video-Conference)
-* [Monday 27 July 2026, 11.30-12.30 CEST](2026-07-27-Open-NEST-Developer-Video-Conference)
+* **[Monday 27 July 2026, 11.30-12.30 CEST](2026-07-27-Open-NEST-Developer-Video-Conference)**
 * [Monday 29 June 2026, 11.30-12.30 CEST](2026-06-29-Open-NEST-Developer-Video-Conference)
 * [Monday 15 June 2026, 11.30-12.30 CEST](2026-06-15-Open-NEST-Developer-Video-Conference)
-* **[Monday 1 June 2026, 11.30-12.30 CEST](2026-06-01-Open-NEST-Developer-Video-Conference)**
+* [Monday 1 June 2026, 11.30-12.30 CEST](2026-06-01-Open-NEST-Developer-Video-Conference)
 * [Monday 18 May 2026, 11.30-12.30 CEST](2026-05-18-Open-NEST-Developer-Video-Conference)
 * [Monday 4 May 2026, 11.30-12.30 CEST](2026-05-04-Open-NEST-Developer-Video-Conference)
 * [Monday 20 April 2026, 11.30-12.30 CEST](2026-04-20-Open-NEST-Developer-Video-Conference)
