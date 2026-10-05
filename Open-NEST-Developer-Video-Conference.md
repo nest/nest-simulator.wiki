@@ -8,7 +8,8 @@ Check out the [details how to join](Connection-Details)!
 Below you find the minutes of past meetings.
 
 ## 2026
-
+* [Monday 05 October 2026, 11.30-12.30 CEST](2026-10-05-Open-NEST-Developer-Video-Conference)
+* [Monday 21 September 2026, 11.30-12.30 CEST](2026-09-21-Open-NEST-Developer-Video-Conference)
 * [Monday 7 September 2026, 11.30-12.30 CEST](2026-09-07-Open-NEST-Developer-Video-Conference)
 * [Monday 24 August 2026, 11.30-12.30 CEST](2026-08-24-Open-NEST-Developer-Video-Conference)
 * **[Monday 10 August 2026, 11.30-12.30 CEST](2026-08-10-Open-NEST-Developer-Video-Conference)**
