@@ -24,3 +24,4 @@ Go to the [Project boards](https://github.com/nest/nest-simulator/projects).
 ## In-depth discussion
 
 * NEST Release - PR discussion
+* Feature from Carlo tripartie synapse
