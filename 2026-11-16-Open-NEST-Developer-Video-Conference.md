@@ -8,7 +8,8 @@
 1. Review of [NEST User Mailing List](https://www.nest-simulator.org/mailinglist/hyperkitty/list/users@nest-simulator.org/)
 1. [Project team](https://github.com/nest/nest-simulator/projects) round
 1. In-depth discussion
-   * t.b.a.
+   * nest pypi - pool nest projects
+   * need nest-simulator.org email, should use release@nest-simulator.org
 
 ## Mailing list
 
